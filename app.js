@@ -48,7 +48,7 @@ const LS = {
   saved: 'amrihek.saved',
   muted: 'amrihek.muted',
   seen: 'amrihek.seen',
-  theme: 'amrihek.theme',
+  theme: 'amrihek.tema',
   feedSeen: 'amrihek.feedSeen',
 };
 
