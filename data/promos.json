@@ -1285,7 +1285,8 @@
       "cities": [
         "purwokerto"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp99rb s.d. Rp150rb/orang"
     },
     {
       "id": "cgv-kb-bank-buy1get2",
@@ -1338,7 +1339,8 @@
       "cities": [
         "malang"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp250rb/orang"
     },
     {
       "id": "savana-malang-nye-hawaiian",
@@ -1355,7 +1357,8 @@
       "cities": [
         "malang"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp300rb/orang"
     },
     {
       "id": "grand-mercure-mirama-nye-early-bird",
@@ -1372,7 +1375,8 @@
       "cities": [
         "malang"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Mulai Rp555rb/orang"
     },
     {
       "id": "jtp-1212-megasale",
@@ -1459,7 +1463,8 @@
       "cities": [
         "yogyakarta"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp101rb/orang (Natal)"
     },
     {
       "id": "alana-jogja-christmas-buffet",
@@ -1476,7 +1481,8 @@
       "cities": [
         "yogyakarta"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp125rb s.d. Rp150rb/orang"
     },
     {
       "id": "grand-senyum-jogja-christmas-b5g1",
@@ -1493,7 +1499,8 @@
       "cities": [
         "yogyakarta"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp150rb/orang"
     },
     {
       "id": "satoria-jogja-christmas-buy5get6",
@@ -1510,7 +1517,8 @@
       "cities": [
         "yogyakarta"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp125rb/orang"
     },
     {
       "id": "wyndham-garden-jogja-nye-buffet",
@@ -1527,7 +1535,8 @@
       "cities": [
         "yogyakarta"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp199rb/orang"
     },
     {
       "id": "innside-jogja-nye-buy5get1",
@@ -1561,7 +1570,8 @@
       "cities": [
         "yogyakarta"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp314rb/orang (Rp628rb berdua)"
     },
     {
       "id": "atrium-premiere-jogja-nye-ayce",
@@ -1578,7 +1588,8 @@
       "cities": [
         "yogyakarta"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp150rb/orang"
     },
     {
       "id": "airasia-megamove-1212-2026",
@@ -1812,7 +1823,8 @@
       "addedAt": "2026-12-12",
       "cities": [
         "bali"
-      ]
+      ],
+      "price": "Harga menu resto, diskon 20%"
     },
     {
       "id": "mandiri-gyukaku-livin-poin",
@@ -1902,7 +1914,8 @@
       "cities": [
         "malang"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp150rb/orang"
     },
     {
       "id": "grand-mercure-mirama-christmas-268",
@@ -1919,7 +1932,8 @@
       "cities": [
         "malang"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Mulai Rp268rb/orang"
     },
     {
       "id": "atria-malang-taste-of-asia",
@@ -1936,7 +1950,8 @@
       "cities": [
         "malang"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp150rb/orang"
     },
     {
       "id": "golden-tulip-batu-christmas-eve",
@@ -1953,7 +1968,8 @@
       "cities": [
         "malang"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Harga belum diumumkan"
     },
     {
       "id": "trans-resort-bali-christmas-megacc",
@@ -1970,7 +1986,8 @@
       "cities": [
         "bali"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp750rb-800rb++/orang"
     },
     {
       "id": "pullman-legian-captains-christmas",
@@ -1987,7 +2004,8 @@
       "cities": [
         "bali"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp600rb++/orang"
     },
     {
       "id": "sofitel-nusa-dua-christmas-eve",
@@ -2004,7 +2022,8 @@
       "cities": [
         "bali"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp899rb/orang"
     },
     {
       "id": "apurva-kempinski-christmas-eve",
@@ -2021,7 +2040,8 @@
       "cities": [
         "bali"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp1,25jt/orang"
     },
     {
       "id": "paradisus-bali-christmas-buffet",
@@ -2038,7 +2058,8 @@
       "cities": [
         "bali"
       ],
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "price": "Rp1,32jt/orang"
     },
     {
       "id": "auto-lo37lh",
@@ -2189,7 +2210,8 @@
       "addedAt": "2026-12-13",
       "cities": [
         "malang"
-      ]
+      ],
+      "price": "Rp98rb/orang"
     },
     {
       "id": "savana-malang-breakfast-after-nine",
@@ -2206,7 +2228,8 @@
       "addedAt": "2026-12-13",
       "cities": [
         "malang"
-      ]
+      ],
+      "price": "Rp98rb/orang"
     },
     {
       "id": "favehotel-malioboro-hemat-sarapan-berdua",
@@ -2223,7 +2246,8 @@
       "addedAt": "2026-12-13",
       "cities": [
         "yogyakarta"
-      ]
+      ],
+      "price": "Rp90rb/orang, Rp150rb berdua"
     },
     {
       "id": "holiday-inn-sanur-walkin-breakfast",
@@ -2240,7 +2264,8 @@
       "addedAt": "2026-12-13",
       "cities": [
         "bali"
-      ]
+      ],
+      "price": "Rp150rb++/orang"
     },
     {
       "id": "watujimbar-sanur-walkin-breakfast",
@@ -2257,7 +2282,8 @@
       "addedAt": "2026-12-13",
       "cities": [
         "bali"
-      ]
+      ],
+      "price": "Rp165rb++/orang"
     },
     {
       "id": "boutique-b21-malang-ayce-breakfast",
@@ -2274,7 +2300,8 @@
       "addedAt": "2026-12-13",
       "cities": [
         "malang"
-      ]
+      ],
+      "price": "Rp45rb/orang"
     },
     {
       "id": "aston-malang-splash-breakfast",
@@ -2291,7 +2318,8 @@
       "addedAt": "2026-12-13",
       "cities": [
         "malang"
-      ]
+      ],
+      "price": "Rp100rb/orang"
     }
   ],
   "sources": [

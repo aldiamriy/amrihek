@@ -206,7 +206,7 @@ function rowHTML(p) {
     !p.mine && !p.auto && !p.verified ? '<span class="tag tag--unv">Belum terverifikasi</span>' : '',
   ].join('');
   // Ringkasan dan kode langsung di daftar, supaya promo bisa dipakai tanpa membuka detail.
-  const gist = summary(p.detail, p.discount);
+  const gist = summary(p.detail, p.price || p.discount);
   const codeBar = p.code
     ? `<div class="row__code">
         <span class="row__code-lbl">Kode</span>
@@ -223,7 +223,10 @@ function rowHTML(p) {
         ${gist ? `<span class="row__gist">${esc(gist)}</span>` : ''}
       </span>
       <span class="row__meta">
-        <span class="row__disc">${esc(p.discount || 'Lihat syarat')}</span>
+        ${p.price
+          // Buffet: harga per orang ditampilkan paling depan; promo seperti "beli 5 gratis 1" jadi label kecil.
+          ? `<span class="row__price">${esc(p.price)}</span>${p.discount && !/^(mulai\s)?rp/i.test(p.discount) ? `<span class="row__deal">${esc(p.discount)}</span>` : ''}`
+          : `<span class="row__disc">${esc(p.discount || 'Lihat syarat')}</span>`}
         ${p.minSpend ? `<span class="row__min">min ${esc(shortRp(p.minSpend))}</span>` : ''}
         ${!p.code ? '<span class="row__nocode">Tanpa kode</span>' : ''}
         <span class="row__date">${p.validUntil ? 's/d ' + fmtDate.format(new Date(p.validUntil + 'T00:00:00')) : 'Periode di aplikasi'}</span>
@@ -276,6 +279,7 @@ function renderBoard() {
   renderStays();
   renderGoshow();
   renderIntl();
+  renderTips();
   rows.innerHTML = list.map(rowHTML).join('');
   if (list.length) { box.innerHTML = ''; return; }
   const catLabel = (state.cat === 'all' ? '' : ' ' + CAT[state.cat].label) + (state.big ? ' besar' : '') + (state.route ? ' untuk rute Anda' : '');
@@ -381,6 +385,33 @@ function renderIntl() {
         <span class="gs__fare"><span>PP mulai <b>${rp(r.price)}</b></span></span>
       </a></li>`).join('')}
     </ul>`;
+}
+
+// Tips waktu berkunjung (antre, macet) dari laporan libur tahun lalu, tampil di kategori Hiburan atau saat "Rute & kota saya" aktif.
+function renderTips() {
+  const el = $('#tipsBoard');
+  const t = state.data?.tips;
+  el.hidden = !(state.cat === 'hiburan' || state.route) || !t?.days?.length;
+  if (el.hidden) return;
+  const LVL = { padat: 'Paling padat', ramai: 'Ramai', longgar: 'Lebih longgar' };
+  const link = (s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`;
+  el.innerHTML = `<h2 class="route__name">${flapHTML('hiburan')} ${esc(t.title)}</h2>
+    <p class="stay__note">${esc(t.note)}</p>
+    <h3 class="stay__city">Kalender keramaian</h3>
+    <ul class="tips__days">${t.days.map((d) => `
+      <li class="tips__day tips__day--${esc(d.level)}">
+        <span class="tips__date">${esc(d.date)}</span>
+        <span class="tips__lvl">${esc(LVL[d.level] || d.level)}</span>
+        <span class="tips__why">${esc(d.why)}</span>
+      </li>`).join('')}
+    </ul>
+    <h3 class="stay__city">Cara menghindari antre dan macet</h3>
+    <ul class="gs__rules tips__rules">${t.rules.map((r) => `<li><b>${esc(r.head)}.</b> ${esc(r.text)}</li>`).join('')}</ul>
+    ${t.places?.length ? `<h3 class="stay__city">Per tempat wisata</h3>
+    <ul class="stay__list">${t.places.map((pl) => `
+      <li class="stay__item"><span class="stay__name">${esc(pl.name)}</span><span class="tips__tip">${esc(pl.tip)}</span></li>`).join('')}
+    </ul>` : ''}
+    <p class="stay__note tips__src">Sumber: ${t.sources.map(link).join(', ')}.</p>`;
 }
 
 /* ---------- Render: pantau ---------- */

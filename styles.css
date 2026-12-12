@@ -256,8 +256,10 @@ main { padding: var(--gap); outline: none; }
 .row__title { display: block; font: 600 1.15rem/1.25 var(--f-display); overflow-wrap: anywhere; }
 .row__meta { grid-area: meta; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; font-size: .9rem; }
 .row__disc { font-weight: 600; }
+.row__price { font: 700 1.02rem/1.25 var(--f-mono); }
+.row__deal { font-size: .82rem; font-weight: 600; padding: 1px 7px; border-radius: var(--r-sm); background: var(--c-ayce); color: var(--flap-ink); }
 .row__date { font-family: var(--f-mono); font-size: .82rem; color: var(--muted); }
-.row--expired .row__title, .row--expired .row__disc { text-decoration: line-through; color: var(--muted); }
+.row--expired .row__title, .row--expired .row__disc, .row--expired .row__price { text-decoration: line-through; color: var(--muted); }
 
 .status {
   display: inline-flex; align-items: center; min-height: 26px; padding: 0 8px;
@@ -455,6 +457,20 @@ body { max-width: var(--app-w); margin: 0 auto; min-height: 100dvh; box-shadow: 
 .intl__item { text-decoration: none; color: inherit; }
 .intl__item:hover { border-color: var(--muted); }
 .gs__list > li { list-style: none; }
+/* Kalender keramaian: tingkat ramai dibedakan warna DAN teks, jadi tidak bergantung pada warna saja. */
+.tips__days { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+.tips__day { display: grid; gap: 2px; padding: 10px 12px; border-radius: var(--r-md); border: 1.5px solid var(--line); background: var(--surface); }
+.tips__date { font: 700 1rem/1.2 var(--f-mono); }
+.tips__lvl { justify-self: start; font-size: .8rem; font-weight: 600; padding: 2px 8px; border-radius: var(--r-sm); }
+.tips__day--padat .tips__lvl { background: var(--accent); color: var(--on-accent); }
+.tips__day--padat { border-color: var(--accent); }
+.tips__day--ramai .tips__lvl { background: var(--c-hiburan); color: var(--flap-ink); }
+.tips__day--longgar .tips__lvl { border: 1px solid var(--line); color: var(--ink); }
+.tips__why { color: var(--muted); font-size: .88rem; }
+.tips__rules { color: var(--ink); }
+.tips__rules b { font-weight: 700; }
+.tips__tip { font-size: .9rem; color: var(--muted); }
+.tips__src a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Sumber harga penginapan: Agoda didahulukan pemilik, Booking.com sebagai pembanding. */
 .stay__name a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
