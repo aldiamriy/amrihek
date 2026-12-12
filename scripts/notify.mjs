@@ -3,6 +3,8 @@
 //
 //   FONNTE_TOKEN, WA_TARGET     -> WhatsApp, langsung untuk promo penting
 //   CALLMEBOT_KEY, WA_TARGET    -> WhatsApp gratis cadangan bila Fonnte tidak dipakai (hanya ke nomor sendiri)
+//   TELEGRAM_BOT_TOKEN          -> Telegram; ID chat dikenali otomatis dari pesan /start ke bot (atau isi TELEGRAM_CHAT_ID)
+//   NTFY_TOPIC                  -> notifikasi push aplikasi ntfy, tanpa akun
 //   RESEND_API_KEY, EMAIL_TO    -> email ringkasan semua promo baru, paling sering 1 kali per jam
 //   SITE (opsional)             -> alamat app, bawaan https://amrihek.vercel.app
 
@@ -16,7 +18,7 @@ const KEEP = 10 * 24 * 60 * 60 * 1000;
 const WA_MAX = 12;
 const TEST = process.env.NOTIFY_TEST === 'true';
 
-const CODE = { pesawat: 'PSW', kereta: 'KA', bus: 'BUS', makanan: 'MKN', minuman: 'MNM', barang: 'BRG', pakaian: 'PKN', penginapan: 'INP', hiburan: 'HBR' };
+const CODE = { ayce: 'AYC', pesawat: 'PSW', kereta: 'KA', bus: 'BUS', makanan: 'MKN', minuman: 'MNM', barang: 'BRG', pakaian: 'PKN', penginapan: 'INP', hiburan: 'HBR' };
 const MY_ROUTES = [
   [/bali|denpasar|ngurah rai|\bdps\b/i, /merauke|\bmkq\b/i, 'Bali ⇄ Merauke'],
   [/merauke|\bmkq\b/i, /jayapura|sentani|\bdjj\b/i, 'Merauke ⇄ Jayapura'],
@@ -154,9 +156,40 @@ async function sendNtfy(items, headline) {
   if (!r.ok) throw new Error('ntfy gagal');
 }
 
+// Telegram: format tebal WhatsApp (*teks*) diubah ke HTML Telegram; pratinjau tautan dimatikan supaya pesan ringkas.
+const TG = 'https://api.telegram.org/bot';
+let tgChat = process.env.TELEGRAM_CHAT_ID || null;
+async function findTelegramChat(state) {
+  const token = process.env.TELEGRAM_BOT_TOKEN;
+  if (!token || tgChat) return;
+  if (state.tgChat) { tgChat = state.tgChat; return; }
+  // Pemilik cukup mengirim /start ke bot; chat pribadi pertama yang menyapa bot dipakai sebagai penerima.
+  const j = await getJSON(`${TG}${token}/getUpdates?allowed_updates=%5B%22message%22%5D`).catch((e) => ({ error: e.message }));
+  const chat = (j.result || []).map((u) => u.message?.chat).find((c) => c?.type === 'private');
+  if (chat) { tgChat = String(chat.id); state.tgChat = tgChat; console.log('Telegram: chat penerima ditemukan'); }
+  else console.log('Telegram: belum ada pesan /start ke bot, kirim /start dulu dari Telegram Anda');
+}
+async function sendTelegram(text) {
+  const token = process.env.TELEGRAM_BOT_TOKEN;
+  if (DRY) return console.log('--- Telegram (uji kering)\n' + text.slice(0, 300));
+  if (!token) return console.log('Telegram dilewati: secret TELEGRAM_BOT_TOKEN belum diisi');
+  if (!tgChat) return;
+  let html = escH(text).replace(/\*([^*\n]+)\*/g, '<b>$1</b>');
+  if (html.length > 4000) html = html.slice(0, 3980) + '\n...';
+  const r = await fetch(`${TG}${token}/sendMessage`, {
+    method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ chat_id: tgChat, text: html, parse_mode: 'HTML', link_preview_options: { is_disabled: true } }),
+  });
+  const j = await r.json().catch(() => ({}));
+  console.log('Telegram:', r.status, j.ok ? 'terkirim' : (j.description || '').slice(0, 160));
+  if (!j.ok) throw new Error('Telegram gagal');
+}
+
 // Kirim ke HP lewat semua saluran yang aktif; satu saluran gagal tidak menghentikan yang lain.
 async function notifyPhone(items, headline) {
-  await sendWA(waMessage(items, headline)).catch((e) => console.log(e.message));
+  const text = waMessage(items, headline);
+  await sendWA(text).catch((e) => console.log(e.message));
+  await sendTelegram(text).catch((e) => console.log(e.message));
   await sendNtfy(items, headline).catch((e) => console.log(e.message));
 }
 
@@ -183,6 +216,7 @@ async function main() {
   const fresh = all.filter((it) => !(it.id in state.seen));
   for (const it of fresh) state.seen[it.id] = now;
   const byPrio = (a, b) => priority(b) - priority(a);
+  await findTelegramChat(state);
 
   if (TEST || !prev) {
     // Uji kirim, atau jalan pertama: jangan banjiri dengan semua isi papan, cukup kirim 5 teratas sebagai tanda pantauan aktif.
