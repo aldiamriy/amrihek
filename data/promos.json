@@ -1902,154 +1902,159 @@
     }
   ],
   "stays": {
-    "note": "Harga terendah per malam yang tampil di halaman kota Traveloka, dilihat 12 Des 2026. Harga berubah per tanggal; 22 Des sampai 4 Jan biasanya lebih mahal (PHRI DIY menyepakati kenaikan hingga 40%).",
     "budget": 500000,
+    "dates": "25 Des 2026 sampai 5 Jan 2027",
+    "note": "Booking.com, menginap 25 Des 2026 sampai 5 Jan 2027 (11 malam), 2 dewasa 1 kamar, dicek 12 Des 2026 malam. Harga per malam = total dibagi 11, sudah termasuk pajak, bisa berubah sewaktu-waktu. Untuk tanggal ini hotel berbintang hampir tidak ada di bawah Rp500 ribu; pilihan di Malang dan Yogyakarta sedikit, jadi pesan lebih awal.",
     "cities": [
       {
         "city": "Purwokerto",
+        "url": "https://www.booking.com/searchresults.id.html?ss=Purwokerto&checkin=2026-12-25&checkout=2027-01-05&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70",
         "hotels": [
           {
-            "name": "Nava Hotel Purwokerto",
-            "area": "Purwokerto Selatan",
-            "priceFrom": "Rp260.000"
+            "name": "Cahya Nirwana Hotel Purwokerto",
+            "area": "Standard Twin · 0,5 km dari pusat",
+            "priceFrom": "Rp271.818/malam",
+            "deal": "Total 11 malam Rp2.990.000 · skor 10 (1 ulasan)"
           },
           {
-            "name": "Hotel Besar Purwokerto",
-            "area": "Purwokerto Selatan",
-            "priceFrom": "Rp278.262"
+            "name": "RedDoorz Syariah near UNSOED",
+            "area": "Standard Double · 4,3 km dari pusat",
+            "priceFrom": "Rp326.544/malam",
+            "deal": "Total 11 malam Rp3.591.981 · skor 9,0 (5 ulasan) · Promo Akhir Tahun"
           },
           {
-            "name": "Hotel Verde Purwokerto",
-            "area": "Purwokerto Timur",
-            "priceFrom": "Rp278.998"
+            "name": "RedDoorz at Syariah House Purwokerto",
+            "area": "Standard Double · 1,6 km dari pusat",
+            "priceFrom": "Rp335.810/malam",
+            "deal": "Total 11 malam Rp3.693.909 · skor 8,4 (25 ulasan) · Promo Akhir Tahun"
           },
           {
-            "name": "Kenz Hotel Purwokerto",
-            "area": "Purwokerto Timur",
-            "priceFrom": "Rp283.671"
+            "name": "RedDoorz Syariah near Alun Alun Purwokerto 2",
+            "area": "Twin · 2,4 km dari pusat",
+            "priceFrom": "Rp352.652/malam",
+            "deal": "Total 11 malam Rp3.879.174 · skor 8,3 (3 ulasan) · Promo Akhir Tahun"
           },
           {
-            "name": "ARON Hotel Purwokerto",
-            "area": "dekat Stasiun Purwokerto",
-            "priceFrom": "Rp360.003"
+            "name": "Urbanview Hotel Subali Purwokerto",
+            "area": "Superior Twin, bintang 3 · 2,2 km dari pusat",
+            "priceFrom": "Rp382.562/malam",
+            "deal": "Total 11 malam Rp4.208.181 · skor 9,0 (3 ulasan) · Promo Akhir Tahun"
           },
           {
-            "name": "Hotel Santika Purwokerto",
-            "area": "Jl. Gerilya Barat",
-            "priceFrom": "Rp459.052",
-            "deal": "Cek Santika Year End Sale s.d. 45%, booking s.d. 23 Des"
+            "name": "Sans Stay Syariah Asyifa Purwokerto",
+            "area": "Superior Double · 1,2 km dari pusat",
+            "priceFrom": "Rp429.167/malam",
+            "deal": "Total 11 malam Rp4.720.833 · skor 10 (1 ulasan) · Promo Akhir Tahun"
           }
-        ],
-        "url": "https://www.traveloka.com/en-id/hotel/indonesia/area/purwokerto-107858/cheap-hotels-in-purwokerto"
+        ]
       },
       {
         "city": "Malang",
+        "url": "https://www.booking.com/searchresults.id.html?ss=Malang&checkin=2026-12-25&checkout=2027-01-05&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70",
         "hotels": [
           {
-            "name": "Urbanview Hotel de Kopen by RedDoorz",
-            "area": "Klojen",
-            "priceFrom": "Rp199.499"
+            "name": "Nafaka Hostel and Tours",
+            "area": "Double, kamar mandi bersama · 4,1 km dari pusat",
+            "priceFrom": "Rp225.818/malam",
+            "deal": "Total 11 malam Rp2.484.000 · skor 9,7 (27 ulasan)"
           },
           {
-            "name": "Riche Heritage Hotel Kayutangan",
-            "area": "Kayutangan",
-            "priceFrom": "Rp247.918"
+            "name": "MADOR Malang Dorm Hostel",
+            "area": "Deluxe Double (kamar pribadi) · 1,2 km dari pusat",
+            "priceFrom": "Rp330.818/malam",
+            "deal": "Total 11 malam Rp3.639.000 · skor 8,5 (770 ulasan)"
           },
           {
-            "name": "Everyday Smart Hotel Malang",
-            "area": "Lowokwaru",
-            "priceFrom": "Rp287.564"
+            "name": "Smart Tlogomas Syariah",
+            "area": "Standard Double · 5,8 km dari pusat",
+            "priceFrom": "Rp363.682/malam",
+            "deal": "Total 11 malam Rp4.000.500 · skor 8,0 (2 ulasan)"
           },
           {
-            "name": "Boutique B21 Malang",
-            "area": "Klojen",
-            "priceFrom": "Rp295.917"
+            "name": "Bobopod Alun-Alun Malang",
+            "area": "Sky Double (kapsul) · 0,8 km dari pusat",
+            "priceFrom": "Rp385.495/malam",
+            "deal": "Total 11 malam Rp4.240.446 · skor 8,7 (328 ulasan)"
           },
           {
-            "name": "Amaris Hotel Malang",
-            "area": "Klojen",
-            "priceFrom": "Rp399.242"
+            "name": "Terima Kasih Malang Hostel",
+            "area": "Kamar Double · 2 km dari pusat",
+            "priceFrom": "Rp399.584/malam",
+            "deal": "Total 11 malam Rp4.395.426 · skor 9,5 (223 ulasan) · Promo Akhir Tahun"
           },
           {
-            "name": "The Alana Hotel Malang",
-            "area": "Jl. Ahmad Yani",
-            "priceFrom": null,
-            "deal": "Diskon s.d. 47% dengan BNI, kecuali Natal dan Tahun Baru"
+            "name": "Tidar Hotel & Cottages Malang",
+            "area": "Superior Twin, bintang 3 · 5,4 km dari pusat",
+            "priceFrom": "Rp474.545/malam",
+            "deal": "Total 11 malam Rp5.220.000 · skor 8,0 (13 ulasan)"
           }
-        ],
-        "url": "https://www.traveloka.com/en-id/hotel/indonesia/city/malang-103760/cheap-hotels-in-malang"
+        ]
       },
       {
         "city": "Yogyakarta",
+        "url": "https://www.booking.com/searchresults.id.html?ss=Yogyakarta&checkin=2026-12-25&checkout=2027-01-05&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70",
         "hotels": [
           {
-            "name": "Malioboro Garden Hotel",
-            "area": "Malioboro",
-            "priceFrom": "Rp285.686"
+            "name": "Omah Guyub 2",
+            "area": "Twin, kamar mandi pribadi · 5,3 km dari pusat",
+            "priceFrom": "Rp265.500/malam",
+            "deal": "Total 11 malam Rp2.920.500 · skor 10 (5 ulasan)"
           },
           {
-            "name": "POP! Hotel Timoho",
-            "area": "Umbulharjo",
-            "priceFrom": "Rp301.758"
+            "name": "Hof Warna Guesthouse",
+            "area": "Economy Double · 2,2 km dari pusat",
+            "priceFrom": "Rp327.273/malam",
+            "deal": "Total 11 malam Rp3.600.000 · skor 8,5 (8 ulasan)"
           },
           {
-            "name": "Hotel Citradream Tugu",
-            "area": "Tugu",
-            "priceFrom": "Rp350.766"
+            "name": "Hotel Omah Cepit",
+            "area": "Deluxe · 7,8 km dari pusat",
+            "priceFrom": "Rp340.000/malam",
+            "deal": "Total 11 malam Rp3.740.000 · skor 9,3 (3 ulasan)"
           },
           {
-            "name": "Swiss-Belexpress Yogyakarta",
-            "area": "Umbulharjo",
-            "priceFrom": "Rp425.444"
+            "name": "White Gloves",
+            "area": "Rumah 1 kamar tidur · 7,7 km dari pusat",
+            "priceFrom": "Rp373.091/malam",
+            "deal": "Total 11 malam Rp4.104.000 · skor 8,0 (20 ulasan)"
           },
           {
-            "name": "POP! Hotel Malioboro",
-            "area": "Malioboro",
-            "priceFrom": "Rp425.597"
+            "name": "Reddoorz Syariah near Terminal Giwangan",
+            "area": "Standard Queen · 5,9 km dari pusat",
+            "priceFrom": "Rp419.121/malam",
+            "deal": "Total 11 malam Rp4.610.331 · skor 8,8 (5 ulasan) · Promo Akhir Tahun"
           },
           {
-            "name": "Whiz Hotel Malioboro",
-            "area": "Malioboro",
-            "priceFrom": "Rp444.996"
+            "name": "Ki Agung Prestise Hotel",
+            "area": "Superior Double · 2,1 km dari pusat",
+            "priceFrom": "Rp422.836/malam",
+            "deal": "Total 11 malam Rp4.651.200 · skor 7,2 (4 ulasan)"
           }
-        ],
-        "url": "https://www.traveloka.com/en-id/hotel/indonesia/city/yogyakarta-107442/cheap-hotels-in-yogyakarta"
+        ]
       },
       {
         "city": "Kroya dan Cilacap",
+        "url": "https://www.booking.com/searchresults.id.html?ss=Kroya&checkin=2026-12-25&checkout=2027-01-05&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70",
         "hotels": [
           {
-            "name": "Vins Homestay Kroya Mitra RedDoorz",
-            "area": "Kroya",
-            "priceFrom": "Rp216.449"
+            "name": "RedDoorz Sena Home near Stasiun Kroya",
+            "area": "Kamar Double · 1,9 km dari pusat Kroya",
+            "priceFrom": "Rp261.198/malam",
+            "deal": "Total 11 malam Rp2.873.182 · skor 7,0 (1 ulasan) · Promo Akhir Tahun"
           },
           {
-            "name": "RedDoorz Sena Home dekat Stasiun Kroya",
-            "area": "Kroya",
-            "priceFrom": "Rp286.474"
+            "name": "RedDoorz Plus near Stadion Wijaya Kusuma",
+            "area": "Kamar Double · Cilacap, sekitar 23 km dari Kroya",
+            "priceFrom": "Rp223.529/malam",
+            "deal": "Total 11 malam Rp2.458.824 · skor 10 (1 ulasan) · Promo Akhir Tahun"
           },
           {
-            "name": "Hotel Dafam Cilacap",
-            "area": "Cilacap, sekitar 25 km",
-            "priceFrom": "Rp265.001"
-          },
-          {
-            "name": "Sindoro Hotel Cilacap",
-            "area": "Cilacap, sekitar 25 km",
-            "priceFrom": "Rp281.597"
-          },
-          {
-            "name": "Whiz Prime Hotel Sudirman Cilacap",
-            "area": "Cilacap, sekitar 25 km",
-            "priceFrom": "Rp303.684"
-          },
-          {
-            "name": "favehotel Cilacap",
-            "area": "Cilacap, sekitar 25 km",
-            "priceFrom": "Rp339.353"
+            "name": "Cilacap Guest House depan terminal bus",
+            "area": "cek tipe kamar · Cilacap, sekitar 24 km dari Kroya",
+            "priceFrom": "Rp105.000/malam",
+            "deal": "Total 11 malam Rp1.155.000 · skor 8,1"
           }
-        ],
-        "url": "https://www.traveloka.com/id-id/hotel/indonesia/area/kroya-106781"
+        ]
       }
     ]
   }

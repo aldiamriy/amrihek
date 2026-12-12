@@ -250,7 +250,7 @@ function renderStays() {
   el.hidden = !(state.cat === 'penginapan' || state.route) || !st?.cities?.length;
   if (el.hidden) return;
   const budget = new Intl.NumberFormat('id-ID').format(st.budget);
-  el.innerHTML = `<h2 class="route__name">Penginapan di bawah Rp${budget} per malam</h2>
+  el.innerHTML = `<h2 class="route__name">Penginapan di bawah Rp${budget} per malam${st.dates ? ', ' + esc(st.dates) : ''}</h2>
     <p class="stay__note">${esc(st.note)}</p>
     ${st.cities.map((c) => `
     <section class="route__trip" aria-label="Penginapan ${esc(c.city)}">
@@ -259,11 +259,11 @@ function renderStays() {
         <li class="stay__item">
           <span class="stay__name">${esc(h.name)}</span>
           <span class="stay__area">${esc(h.area || '')}</span>
-          <span class="stay__price">${h.priceFrom ? 'sekitar ' + esc(h.priceFrom) : 'cek harga'}</span>
+          <span class="stay__price">${h.priceFrom ? esc(h.priceFrom) : 'cek harga'}</span>
           ${h.deal ? `<span class="stay__deal">${esc(h.deal)}</span>` : ''}
         </li>`).join('')}
       </ul>
-      <p class="route__links"><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Lihat harga terbaru di ${esc(c.city)}</a></p>
+      <p class="route__links"><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Cek ketersediaan di ${esc(c.city)}</a></p>
     </section>`).join('')}`;
 }
 
