@@ -42,6 +42,8 @@ function discountOf(title) {
   const m = title.match(new RegExp(`(?:diskon|cashback|potongan|hemat|voucher)(?:\\s+[a-z]+){0,2}?\\s+(?:hingga\\s+|sampai\\s+|s\\.?d\\.?\\s+|up to\\s+)?${VAL}`, 'i'))
     || title.match(/(\d{1,3}\s?(?:%|persen))/i);
   if (!m && /buy 1 get 1|b1g1|beli 1 gratis 1/i.test(title)) return 'Beli 1 gratis 1';
+  const price = !m && title.match(/(?:cuma|hanya|mulai|seharga)\s+(rp\s?\d[\d.,]*\s?(?:ribu|rb|juta|jt)?)/i);
+  if (price) return 'Cuma ' + price[1].replace(/^rp\s?/i, 'Rp').replace(/[.,]+$/, '');
   if (!m) return /gratis|free/i.test(title) ? 'Gratis (cek syarat)' : null;
   const v = m[1].replace(/^rp\s?/i, 'Rp').replace(/\s?persen/i, '%').replace(/\s+%/, '%').replace(/[.,]+$/, '').trim();
   const lead = /cashback/i.test(m[0]) ? 'Cashback ' : /hingga|sampai|s\.?d|up to/i.test(m[0]) ? 'Hingga ' : 'Diskon ';
