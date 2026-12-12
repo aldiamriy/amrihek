@@ -8,11 +8,14 @@
   <meta name="theme-color" content="#FBF7F1">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <!-- PNG 32px untuk browser yang belum memakai favicon SVG. -->
+  <link rel="icon" href="icons/icon-32.png" sizes="32x32" type="image/png">
+  <!-- Ikon iOS tanpa sudut transparan: iOS membulatkan sendiri dan mengisi sudut transparan dengan hitam. -->
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=19">
+  <link rel="stylesheet" href="styles.css?v=20">
   <script>
     (function () {
       // Kunci baru sejak tema pastel: pilihan gelap lama dibuang supaya semua mulai dari terang.
@@ -27,6 +30,8 @@
 
   <header class="masthead">
     <div class="masthead__brand">
+      <!-- Logo ubin flap; alt kosong karena nama "amrihek" sudah tertulis di sebelahnya. -->
+      <img class="brand-mark" src="icons/icon.svg" alt="" width="32" height="32">
       <span class="wordmark">amrihek</span>
       <span class="masthead__sub">Papan Promo</span>
     </div>
@@ -255,6 +260,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=19" defer></script>
+  <script src="app.js?v=20" defer></script>
 </body>
 </html>

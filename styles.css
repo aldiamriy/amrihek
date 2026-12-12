@@ -105,6 +105,8 @@ a { color: inherit; }
   background-size: 100% 5px; background-repeat: no-repeat; background-position: bottom;
 }
 .masthead__brand { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+/* Logo duduk di tengah baris (bukan baseline) agar sejajar dengan tinggi huruf wordmark. */
+.brand-mark { align-self: center; flex: none; display: block; border-radius: 7px; }
 .wordmark { font: 700 1.6rem/1 var(--f-display); letter-spacing: .01em; }
 .masthead__sub { font: 600 1rem/1 var(--f-display); color: var(--muted); white-space: nowrap; }
 .clock { display: flex; align-items: center; gap: 6px; }
