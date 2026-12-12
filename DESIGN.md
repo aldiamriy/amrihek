@@ -13,11 +13,11 @@ Ditranskripsi dari jawaban pemilik (12 Des 2026). Pemilik memilih arah; agen han
 | Keputusan | Alasan satu baris |
 |---|---|
 | Kertas `#FBF7F1`, permukaan putih, tinta `#1E2230` (terang, bawaan) | Arahan pemilik: terang. Tinta biru-tua lebih lembut dari hitam murni di atas pastel; kontras 14:1 lebih. |
-| Tujuh pastel kategori: pesawat `#CFE4FF`, kereta `#C9EFD8`, bus `#FFD9BF`, makanan `#F5D0E8`, minuman `#FFEFA8`, barang `#DCD6FF`, pakaian `#BDE6EE` | Pastel bukan hiasan: tiap kategori punya warna ubin sendiri supaya baris bisa dipindai sekilas. Semua memakai teks tinta, kontras 11:1 ke atas. |
+| Sembilan pastel kategori: pesawat `#CFE4FF`, kereta `#C9EFD8`, bus `#FFD9BF`, makanan `#F5D0E8`, minuman `#FFEFA8`, barang `#DCD6FF`, pakaian `#BDE6EE`, penginapan `#E2F3B6`, hiburan `#FFD0D9` | Pastel bukan hiasan: tiap kategori punya warna ubin sendiri supaya baris bisa dipindai sekilas. Semua memakai teks tinta, kontras 11:1 ke atas. |
 | Aksen koral `#FF8A73` | Satu aksen untuk "segera berakhir" dan label "Besar": hal yang menuntut tindakan cepat. Kontras tinta di atasnya 6,9:1. |
 | Ubin jam tetap gelap `#1E2230` dengan angka kuning `#FFC94A` | Satu-satunya ubin gelap: jam papan keberangkatan, titik fokus masthead. |
 | Garis empat warna di bawah masthead | Legenda warna kategori sekaligus motif rel; menggantikan garis kuning lama. |
-| Ikon kategori digambar sendiri (pesawat, kereta, bus, sendok-garpu, gelas, tas belanja, kaos) | Bentuk isi penuh supaya terbaca di ubin kecil; tiap ikon menggambarkan isi kategorinya, bukan pustaka ikon generik. |
+| Ikon kategori digambar sendiri (pesawat, kereta, bus, sendok-garpu, gelas, tas belanja, kaos, tempat tidur, karcis) | Bentuk isi penuh supaya terbaca di ubin kecil; tiap ikon menggambarkan isi kategorinya, bukan pustaka ikon generik. |
 | Tema gelap tetap ada lewat tombol | R-21/R-34: pilihan pengguna, bukan bawaan. |
 | Barlow Condensed untuk judul, Barlow untuk teks | Barlow berakar pada huruf rambu jalan; versi condensed muat banyak info dalam satu baris papan. |
 | IBM Plex Mono untuk kode promo dan jam | Kode promo harus membedakan 0/O dan 1/l; angka jam harus lebar sama. |

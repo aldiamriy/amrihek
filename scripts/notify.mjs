@@ -16,7 +16,7 @@ const KEEP = 10 * 24 * 60 * 60 * 1000;
 const WA_MAX = 12;
 const TEST = process.env.NOTIFY_TEST === 'true';
 
-const CODE = { pesawat: 'PSW', kereta: 'KA', bus: 'BUS', makanan: 'MKN', minuman: 'MNM', barang: 'BRG', pakaian: 'PKN' };
+const CODE = { pesawat: 'PSW', kereta: 'KA', bus: 'BUS', makanan: 'MKN', minuman: 'MNM', barang: 'BRG', pakaian: 'PKN', penginapan: 'INP', hiburan: 'HBR' };
 const MY_ROUTES = [
   [/bali|denpasar|ngurah rai|\bdps\b/i, /merauke|\bmkq\b/i, 'Bali ⇄ Merauke'],
   [/merauke|\bmkq\b/i, /jayapura|sentani|\bdjj\b/i, 'Merauke ⇄ Jayapura'],
@@ -57,7 +57,7 @@ async function boardItems() {
       id: 'papan:' + p.id, source: 'Papan', category: p.category, app: p.app, title: p.title,
       code: p.code, link: p.url, validUntil: p.validUntil, discount: p.discount,
       big: /([4-9]\d|100)\s*%|gratis|rp\s?\d{3}\.\d{3}|juta/i.test([p.title, p.discount].join(' ')),
-      route: p.routes?.length ? p.routes.join(', ') : routeOf([p.title, p.detail].join(' ')),
+      route: p.routes?.length ? p.routes.join(', ') : p.cities?.length ? p.cities.join(', ') : routeOf([p.title, p.detail].join(' ')),
     }));
   } catch (e) { console.log('papan gagal:', e.message); return []; }
 }

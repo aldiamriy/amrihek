@@ -9,6 +9,8 @@ const CAT = {
   minuman: { code: 'MNM', label: 'Minuman', icon: 'M5 6h14v2H5zm1 3h12l-1.5 13h-9zm6.4-7.6 4 .9-.4 1.9-2.2-.5-.3 1.3h-2z' },
   barang: { code: 'BRG', label: 'Barang', icon: 'M12 1a5 5 0 0 0-5 5v1H3v15h18V7h-4V6a5 5 0 0 0-5-5zm0 2a3 3 0 0 1 3 3v1H9V6a3 3 0 0 1 3-3z', evenodd: true },
   pakaian: { code: 'PKN', label: 'Pakaian', icon: 'M8 2 2 5.5 4 10l2.5-1V22h11V9l2.5 1 2-4.5L16 2c-.5 1.7-2.1 3-4 3S8.5 3.7 8 2z' },
+  hiburan: { code: 'HBR', label: 'Hiburan', icon: 'M2 6h20v4a2 2 0 0 0 0 4v4H2v-4a2 2 0 0 0 0-4zm13 2v2h1.5V8zm0 3v2h1.5v-2zm0 3v2h1.5v-2z', evenodd: true },
+  penginapan: { code: 'INP', label: 'Penginapan', icon: 'M2 5h2.5v8.5H11V8h7.5A3.5 3.5 0 0 1 22 11.5V20h-2.5v-3h-15v3H2zm5.5 2.5a2.25 2.25 0 1 1 0 4.5 2.25 2.25 0 0 1 0-4.5z' },
 };
 const catIcon = (k) => CAT[k] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path ${CAT[k].evenodd ? 'fill-rule="evenodd" ' : ''}d="${CAT[k].icon}"/></svg>` : '';
 const flapHTML = (k, extra = '') => `<span class="flap flap--${esc(k)}${extra}">${catIcon(k)}${CAT[k]?.code ?? '?'}</span>`;
@@ -23,8 +25,11 @@ const MY_ROUTES = [
   { a: /merauke|\bmkq\b/i, b: /jayapura|sentani|\bdjj\b/i },
   { a: /bali|denpasar|ngurah rai|\bdps\b/i, b: /yogyakarta|jogja|yogya|\byia\b/i },
 ];
+// Kota penginapan yang dipantau pemilik.
+const MY_CITIES = /purwokerto|banyumas|baturraden|malang|\bbatu\b|yogyakarta|jogja|yogya|sleman|bantul|kroya|cilacap/i;
 function onMyRoute(p) {
-  if (p.routes?.length) return true;
+  if (p.routes?.length || p.cities?.length) return true;
+  if (['penginapan', 'hiburan', 'makanan'].includes(p.category) && MY_CITIES.test([p.title, p.detail].join(' '))) return true;
   const t = [p.title, p.detail].join(' ');
   return MY_ROUTES.some((r) => r.a.test(t) && r.b.test(t));
 }
@@ -358,6 +363,8 @@ const SOCIAL_Q = {
   minuman: ['promo kopi', 'promo Mixue'],
   barang: ['kode voucher Shopee', 'promo Tokopedia'],
   pakaian: ['promo baju diskon', 'diskon sepatu'],
+  hiburan: ['promo Jatim Park', 'promo wisata Jogja', 'promo Baturraden', 'promo bioskop'],
+  penginapan: ['promo hotel Purwokerto', 'promo hotel Malang', 'promo hotel Jogja', 'promo hotel Cilacap'],
 };
 function renderSocial() {
   const qs = SOCIAL_Q[feed.cat] || SOCIAL_Q.all;

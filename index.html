@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>amrihek · Papan Promo</title>
-  <meta name="description" content="Papan pantau promo tiket pesawat, kereta, bus, makanan, minuman, barang, dan pakaian dari berbagai aplikasi.">
+  <meta name="description" content="Papan pantau promo tiket pesawat, kereta, bus, makanan, minuman, barang, pakaian, penginapan, dan hiburan dari berbagai aplikasi.">
   <meta name="theme-color" content="#FBF7F1">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script>
     (function () {
       // Kunci baru sejak tema pastel: pilihan gelap lama dibuang supaya semua mulai dari terang.
@@ -93,7 +93,7 @@
             </select>
           </label>
           <button type="button" class="chip chip--toggle" data-toggle="board.big" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Promo besar</button>
-          <button type="button" class="chip chip--toggle" data-toggle="board.route" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Rute saya</button>
+          <button type="button" class="chip chip--toggle" data-toggle="board.route" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Rute &amp; kota saya</button>
           <label class="check">
             <input type="checkbox" id="showExpired">
             <span>Tampilkan yang sudah berakhir</span>
@@ -124,7 +124,7 @@
       <div class="seg" role="radiogroup" aria-label="Kategori kabar" id="feedSeg"></div>
       <div class="quick" aria-label="Saring kabar">
         <button type="button" class="chip chip--toggle" data-toggle="feed.big" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Promo besar</button>
-        <button type="button" class="chip chip--toggle" data-toggle="feed.route" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Rute saya</button>
+        <button type="button" class="chip chip--toggle" data-toggle="feed.route" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Rute &amp; kota saya</button>
       </div>
       <p class="social" id="socialLinks"></p>
       <div class="board board--feed" aria-live="polite">
@@ -206,6 +206,8 @@
           <option value="minuman">Minuman</option>
           <option value="barang">Barang</option>
           <option value="pakaian">Pakaian</option>
+          <option value="penginapan">Penginapan</option>
+          <option value="hiburan">Hiburan</option>
         </select>
       </label>
       <label class="field">
@@ -248,6 +250,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=6" defer></script>
+  <script src="app.js?v=7" defer></script>
 </body>
 </html>
