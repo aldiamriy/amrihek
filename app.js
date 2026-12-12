@@ -205,35 +205,27 @@ function rowHTML(p) {
     p.auto ? '<span class="tag tag--unv">Otomatis dari berita</span>' : '',
     !p.mine && !p.auto && !p.verified ? '<span class="tag tag--unv">Belum terverifikasi</span>' : '',
   ].join('');
-  // Ringkasan dan kode langsung di daftar, supaya promo bisa dipakai tanpa membuka detail.
+  // Harga/potongan dan kode langsung di bawah judul, supaya promo bisa dipakai tanpa membuka detail.
   const gist = summary(p.detail, p.price || p.discount);
-  const codeBar = p.code
-    ? `<div class="row__code">
-        <span class="row__code-lbl">Kode</span>
-        <span class="row__code-val">${esc(p.code)}</span>
-        <button class="btn btn--ghost row__copy" type="button" data-copy="${esc(p.code)}" aria-label="Salin kode ${esc(p.code)}">Salin</button>
-      </div>`
-    : '';
-  return `<li class="row${st.key === 'expired' ? ' row--expired' : ''}">
+  const value = p.price
+    ? `<span class="row__price">${esc(p.price)}</span>${p.discount && !/^(mulai\s)?rp/i.test(p.discount) ? `<span class="row__deal">${esc(p.discount)}</span>` : ''}`
+    : `<span class="row__disc">${esc(p.discount || 'Lihat syarat')}</span>`;
+  const code = p.code
+    ? `<span class="row__code"><span class="row__code-val">${esc(p.code)}</span><button class="btn btn--ghost row__copy" type="button" data-copy="${esc(p.code)}" aria-label="Salin kode ${esc(p.code)}">Salin</button></span>`
+    : '<span class="row__nocode">Tanpa kode</span>';
+  // Hanya judul yang berupa tombol (untuk keyboard); klik di bagian lain baris juga membuka detail lewat handler di li.
+  return `<li class="row${st.key === 'expired' ? ' row--expired' : ''}" data-row="${esc(p.id)}">
+    <span class="row__flap" aria-hidden="true">${flapHTML(p.category)}</span>
     <button class="row__btn" type="button" data-id="${esc(p.id)}" aria-label="${esc(p.app)}: ${esc(p.title)}. ${esc(st.text)}">
-      <span class="row__flap">${flapHTML(p.category)}</span>
-      <span class="row__main">
-        <span class="row__app">${esc(p.app)} ${tags}</span>
-        <span class="row__title">${esc(p.title)}</span>
-        ${gist ? `<span class="row__gist">${esc(gist)}</span>` : ''}
-      </span>
-      <span class="row__meta">
-        ${p.price
-          // Buffet: harga per orang ditampilkan paling depan; promo seperti "beli 5 gratis 1" jadi label kecil.
-          ? `<span class="row__price">${esc(p.price)}</span>${p.discount && !/^(mulai\s)?rp/i.test(p.discount) ? `<span class="row__deal">${esc(p.discount)}</span>` : ''}`
-          : `<span class="row__disc">${esc(p.discount || 'Lihat syarat')}</span>`}
-        ${p.minSpend ? `<span class="row__min">min ${esc(shortRp(p.minSpend))}</span>` : ''}
-        ${!p.code ? '<span class="row__nocode">Tanpa kode</span>' : ''}
-        <span class="row__date">${p.validUntil ? 's/d ' + fmtDate.format(new Date(p.validUntil + 'T00:00:00')) : 'Periode di aplikasi'}</span>
-        <span><span class="status ${st.cls}">${esc(st.text)}</span></span>
-      </span>
+      <span class="row__app">${esc(p.app)} ${tags}</span>
+      <span class="row__title">${esc(p.title)}</span>
     </button>
-    ${codeBar}
+    <div class="row__key">${value}${code}${p.minSpend ? `<span class="row__min">min ${esc(shortRp(p.minSpend))}</span>` : ''}</div>
+    ${gist ? `<p class="row__gist">${esc(gist)}</p>` : ''}
+    <div class="row__meta">
+      <span class="row__date">${p.validUntil ? 's/d ' + fmtDate.format(new Date(p.validUntil + 'T00:00:00')) : 'Periode di aplikasi'}</span>
+      <span class="status ${st.cls}">${esc(st.text)}</span>
+    </div>
   </li>`;
 }
 
@@ -826,8 +818,8 @@ function bind() {
       });
       return;
     }
-    const row = e.target.closest('.row__btn');
-    if (row) return openDetail(row.dataset.id);
+    const row = e.target.closest('.row__btn') || (!e.target.closest('a, button, input, select, .row__code') && e.target.closest('[data-row]'));
+    if (row) return openDetail(row.dataset.id || row.dataset.row);
     const act = e.target.closest('[data-act]')?.dataset.act;
     if (act === 'retry') loadData();
     if (act === 'feed-retry') loadFeed();

@@ -2320,6 +2320,42 @@
         "malang"
       ],
       "price": "Rp100rb/orang"
+    },
+    {
+      "id": "santika-premiere-malang-breakfast-after-eight",
+      "category": "ayce",
+      "app": "Santika Premiere Malang",
+      "title": "Breakfast After Eight: sarapan sepuasnya Rp100 ribu, jam 08.00 sampai 10.00",
+      "detail": "Terbuka untuk umum tanpa menginap, harga normal Rp145.000. Datang setelah jam 08.00 sampai restoran tutup 10.00. Diumumkan Desember 2025, tanyakan dulu ke hotel apakah masih berlaku.",
+      "code": null,
+      "discount": "Normal Rp145.000",
+      "price": "Rp100rb/orang",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://malangposcomedia.id/all-you-can-eat-hanya-rp-100-ribu-santika-bawa-breakfast-after-eight/",
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "cities": [
+        "malang"
+      ]
+    },
+    {
+      "id": "alana-malang-rolasan-lunch",
+      "category": "ayce",
+      "app": "The Alana Hotel Malang",
+      "title": "Makan siang Rolasan sepuasnya Rp58 ribu, Senin sampai Jumat",
+      "detail": "Prasmanan makan siang menu Malangan di Ken Dedes Restaurant, jam 12.00 sampai 15.00, terbuka untuk umum. Menu ganti tiap hari, es campur dan puding selalu ada. Pengunjung menyarankan booking H-1 karena ramai keluarga dan kantor. Harga dari ulasan pengunjung di Threads, 25 Des 2025.",
+      "code": null,
+      "discount": null,
+      "price": "Rp58rb/orang",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://www.threads.com/@puji_wulandarii/post/DStYMwijyUw/lah-murah-banget-aku-sering-ke-malang-ntar-kalo-kesana-lagi-maksi-di-alana-aja",
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "cities": [
+        "malang"
+      ]
     }
   ],
   "sources": [
