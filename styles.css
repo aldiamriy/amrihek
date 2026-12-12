@@ -38,11 +38,13 @@
   color-scheme: light;
 }
 
+/* Latar di luar kolom aplikasi saat dibuka di laptop. */
+:root { --app-w: 480px; --backdrop: #EDE6DA; }
 /* Tema gelap tetap ada lewat tombol, tapi bukan bawaan. */
 :root[data-theme="dark"] {
   --paper: #15171F; --surface: #1D2029; --ink: #EEEAF2; --muted: #B0B3C2;
   --line: #30343F; --tile: #0E1016; --tile-hinge: #262A35; --focus: #FFC94A;
-  --danger: #FF9A8B; --scrim: rgba(0, 0, 0, .6); color-scheme: dark;
+  --danger: #FF9A8B; --scrim: rgba(0, 0, 0, .6); color-scheme: dark; --backdrop: #0B0C11;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -106,10 +108,8 @@ a { color: inherit; }
 .clock { display: flex; align-items: center; gap: 6px; }
 .clock__tiles { display: flex; gap: 3px; }
 .clock__tiles .flap { min-width: 1.5em; padding: 0; font-size: 1rem; height: 1.8em; }
-@media (max-width: 479px) {
-  .masthead__sub { display: none; }
-  .clock__tiles .flap { font-size: .9rem; }
-}
+.masthead__sub { display: none; }
+.clock__tiles .flap { font-size: .9rem; }
 .clock__sep { color: var(--ink); font: 600 1rem var(--f-mono); }
 .clock__zone { font: 600 .75rem var(--f-mono); color: var(--muted); }
 .masthead__actions { display: flex; gap: 6px; }
@@ -154,7 +154,7 @@ a { color: inherit; }
   background: var(--accent); color: var(--on-accent); font: 600 .72rem/20px var(--f-mono); text-align: center;
 }
 
-main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
+main { padding: var(--gap); outline: none; }
 .view { padding-bottom: 24px; }
 
 .board-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 8px 0 16px; }
@@ -189,16 +189,14 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .seg__btn[data-cat="all"], .seg__btn[data-fcat="all"] { padding-left: 16px; }
 .seg__ico--all { background: transparent; color: currentColor; }
 /* HP: grid 5 kolom, ikon di atas label, jadi 10 kategori muat dalam 2 baris. */
-@media (max-width: 599px) {
-  .seg { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
-  .seg .seg__btn, .seg .seg__btn[data-cat="all"], .seg .seg__btn[data-fcat="all"] {
-    flex-direction: column; justify-content: center; gap: 4px;
-    min-height: 66px; padding: 8px 0; min-width: 0;
-    font-size: .7rem; letter-spacing: -.01em; line-height: 1.1; text-align: center;
-  }
-  .seg .seg__ico { margin: 0; }
-  .seg__lbl { white-space: nowrap; }
+.seg { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.seg .seg__btn, .seg .seg__btn[data-cat="all"], .seg .seg__btn[data-fcat="all"] {
+  flex-direction: column; justify-content: center; gap: 4px;
+  min-height: 66px; padding: 8px 0; min-width: 0;
+  font-size: .7rem; letter-spacing: -.01em; line-height: 1.1; text-align: center;
 }
+.seg .seg__ico { margin: 0; }
+.seg__lbl { white-space: nowrap; }
 @media (max-width: 359px) {
   .seg { gap: 4px; }
   .seg .seg__btn, .seg .seg__btn[data-cat="all"], .seg .seg__btn[data-fcat="all"] { font-size: .62rem; letter-spacing: -.02em; }
@@ -251,21 +249,6 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .tag--mine { border: 1px solid var(--muted); color: var(--muted); }
 .tag--unv { border: 1px dashed var(--muted); color: var(--muted); }
 
-@media (min-width: 900px) {
-  body { padding-bottom: 0; }
-  .tabs {
-    position: sticky; top: 0; bottom: auto; height: auto; padding: 0 var(--gap);
-    display: flex; gap: 4px; border-top: 0; border-bottom: 1px solid var(--line); background: var(--paper);
-  }
-  .tabs__link { flex-direction: row; gap: 8px; min-height: 48px; padding: 0 14px; font-size: .95rem; }
-  .tabs__link svg { width: 18px; height: 18px; }
-  .tabs__link[aria-current="page"]::before { top: auto; bottom: 0; left: 8px; right: 8px; }
-  .tabs__count { position: static; }
-  .board__cols { display: grid; }
-  .row__btn { grid-template-columns: 64px 1fr 170px 130px 140px; grid-template-areas: none; column-gap: 16px; align-items: center; padding: 14px 12px; }
-  .row__flap, .row__main { grid-area: auto; }
-  .row__meta { display: contents; }
-}
 
 /* States */
 .state:empty { display: none; }
@@ -300,7 +283,6 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 
 /* Sumber */
 .sources { display: grid; gap: 28px; }
-@media (min-width: 720px) { .sources { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); } }
 .src h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font: 700 1.3rem var(--f-display); }
 .src ul { list-style: none; padding: 0; margin: 0; border-top: 3px solid var(--ink); }
 .src li { border-bottom: 1px solid var(--line); }
@@ -317,9 +299,7 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 }
 .sheet::backdrop { background: var(--scrim); }
 .sheet__close { position: absolute; top: 10px; right: 10px; margin: 0; }
-@media (max-width: 599px) {
-  .sheet { width: 100vw; max-width: 100vw; margin: auto 0 0; border-radius: var(--r-md) var(--r-md) 0 0; padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
-}
+.sheet { width: 100vw; max-width: 100vw; margin: auto 0 0; border-radius: var(--r-md) var(--r-md) 0 0; padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
 
 .ticket { display: grid; margin-top: 28px; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r-md); }
 .ticket__main { padding: 16px; min-width: 0; }
@@ -340,16 +320,10 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .ticket__stub::before { left: -11px; } .ticket__stub::after { right: -11px; }
 .ticket__stub-label { font-size: .85rem; color: var(--muted); }
 .ticket__code { font: 600 1.35rem/1.2 var(--f-mono); letter-spacing: .04em; background: var(--tile); color: var(--tile-ink); padding: 8px 12px; border-radius: var(--r-sm); overflow-wrap: anywhere; user-select: all; }
-@media (min-width: 600px) {
-  .ticket { grid-template-columns: 1fr 210px; }
-  .ticket__stub { border-top: 0; border-left: 2px dashed var(--line); }
-  .ticket__stub::before { top: -11px; left: -11px; } .ticket__stub::after { top: auto; bottom: -11px; left: -11px; right: auto; }
-}
 .sheet__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 
 /* Form */
 .form { display: grid; gap: 12px; }
-@media (min-width: 600px) { .form { grid-template-columns: 1fr 1fr; } .field--wide, .form__actions { grid-column: 1 / -1; } }
 .field { display: grid; gap: 4px; font-weight: 600; font-size: .92rem; }
 .field input, .field select, .field textarea {
   min-height: 44px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--surface); font-weight: 400;
@@ -366,7 +340,6 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
   background: var(--ink); color: var(--paper); font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .15s; z-index: 60;
 }
 .toast.is-on { opacity: 1; }
-@media (min-width: 900px) { .toast { bottom: 24px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
 /* Papan rute pesawat: satu baris per kaki perjalanan, kode bandara di ubin flap */
@@ -375,7 +348,6 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .route__name { font: 700 1.3rem/1.2 var(--f-display); margin: 0 0 10px; }
 .route__legs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .route__leg { display: grid; gap: 8px; padding: 12px; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r-md); }
-@media (min-width: 720px) { .route__leg { grid-template-columns: 210px 1fr; align-items: start; } }
 .route__iata { display: flex; align-items: center; gap: 8px; margin: 0; }
 .route__iata .flap { font-size: 1.05rem; min-width: 3.4em; height: 2em; }
 .route__arrow { color: var(--muted); font-size: .85rem; }
@@ -401,7 +373,6 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .feed__time { flex: none; white-space: nowrap; }
 .tag--app { border: 1px solid var(--line); color: var(--ink); }
 .tag--code { background: var(--tile); color: var(--tile-ink); font-family: var(--f-mono); }
-@media (min-width: 900px) { .feed__link { padding: 14px 12px; grid-template-columns: 64px 1fr; } }
 
 /* Saklar cepat dan label jenis promo */
 .quick { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
@@ -431,3 +402,35 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .stay__chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .stay__score { font-size: .82rem; font-weight: 600; background: var(--c-penginapan); color: var(--flap-ink); padding: 2px 8px; border-radius: var(--r-sm); }
 .stay__chips .tag { height: auto; padding: 3px 8px; }
+
+/* Papan go show kereta */
+.gs__rules { margin: 0 0 12px; padding-left: 1.2em; color: var(--muted); font-size: .92rem; display: grid; gap: 4px; }
+.gs__list { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.gs__item { display: grid; gap: 4px; padding: 10px 12px; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r-md); }
+.gs__item--mine { border-color: var(--ink); }
+.gs__rel { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 700; }
+.gs__trains { color: var(--muted); font-size: .88rem; }
+.gs__fare { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .9rem; }
+.gs__fare b { font-family: var(--f-mono); }
+
+/* Laptop dan tablet: aplikasi tampil sebagai kolom selebar HP di tengah layar, sama seperti PWA di ponsel. */
+html { background: var(--backdrop); }
+body { max-width: var(--app-w); margin: 0 auto; min-height: 100dvh; box-shadow: 0 0 0 1px var(--line); }
+.tabs { left: 50%; right: auto; width: min(100%, var(--app-w)); transform: translateX(-50%); }
+.sheet { width: min(100vw, var(--app-w)); max-width: min(100vw, var(--app-w)); margin: auto auto 0; }
+.toast { max-width: min(calc(100vw - 32px), calc(var(--app-w) - 32px)); }
+
+/* Ringkasan dan kode langsung di baris papan: kode memakai ubin flap gelap seperti tiket. */
+.row__gist { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 4px; font-size: .9rem; line-height: 1.4; color: var(--muted); }
+.row__min, .row__nocode { font-size: .82rem; padding: 1px 7px; border: 1px solid var(--line); border-radius: var(--r-sm); color: var(--muted); }
+.row__code {
+  display: flex; align-items: center; gap: 10px; margin: -4px 8px 14px; padding: 6px 6px 6px 12px;
+  border: 1.5px dashed var(--line); border-radius: var(--r-md); background: var(--surface);
+}
+.row__code-lbl { font-size: .78rem; font-weight: 600; color: var(--muted); }
+.row__code-val { flex: 1; min-width: 0; overflow-wrap: anywhere; font: 600 1rem/1.2 var(--f-mono); letter-spacing: .03em; background: var(--tile); color: var(--tile-ink); padding: 6px 10px; border-radius: var(--r-sm); user-select: all; }
+.row__copy { flex: none; min-height: 40px; padding: 0 14px; }
+
+.intl__item { text-decoration: none; color: inherit; }
+.intl__item:hover { border-color: var(--muted); }
+.gs__list > li { list-style: none; }

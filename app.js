@@ -27,9 +27,10 @@ const MY_ROUTES = [
   { a: /bali|denpasar|ngurah rai|\bdps\b/i, b: /merauke|\bmkq\b/i },
   { a: /merauke|\bmkq\b/i, b: /jayapura|sentani|\bdjj\b/i },
   { a: /bali|denpasar|ngurah rai|\bdps\b/i, b: /yogyakarta|jogja|yogya|\byia\b/i },
+  { a: /bali|denpasar|ngurah rai|\bdps\b/i, b: /singapura|singapore|kuala lumpur|malaysia|penang|bangkok|thailand|phuket|vietnam|ho chi minh|hanoi|manila|tokyo|osaka|jepang|japan|seoul|korea|hong kong|taipei|taiwan|shanghai|guangzhou|china|tiongkok|australia|sydney|melbourne|perth|darwin|brisbane|dili|timor leste|luar negeri|internasional|abroad/i },
 ];
 // Kota penginapan yang dipantau pemilik.
-const MY_CITIES = /purwokerto|banyumas|baturraden|malang|\bbatu\b|yogyakarta|jogja|yogya|sleman|bantul|kroya|cilacap/i;
+const MY_CITIES = /purwokerto|banyumas|baturraden|malang|\bbatu\b|yogyakarta|jogja|yogya|sleman|bantul|kroya|cilacap|\bbali\b|denpasar|ubud|kuta|ambarawa|salatiga|bandungan/i;
 function onMyRoute(p) {
   if (p.routes?.length || p.cities?.length) return true;
   if (['penginapan', 'hiburan', 'makanan'].includes(p.category) && MY_CITIES.test([p.title, p.detail].join(' '))) return true;
@@ -153,6 +154,37 @@ function sorter(a, b) {
   return ka - kb;
 }
 
+// Kalimat pertama detail, dipotong rapi agar muat dua baris di HP.
+function summary(text = '', skip = '') {
+  // Titik setelah singkatan (min., maks., s.d.) bukan akhir kalimat.
+  let first = (text.match(/^.*?(?<!\b(?:min|maks|s\.d|dll|dst|no|tgl|jl|rp|ca|sd))[.!?](?=\s|$)/i)?.[0] || text).trim();
+  // Jangan ulangi baris diskon; pakai kalimat berikutnya bila kalimat pertama hanya menyalinnya.
+  if (skip && first.toLowerCase().startsWith(skip.toLowerCase().slice(0, 10))) first = summary(text.slice(first.length).trim());
+  return first.length > 130 ? first.slice(0, 127).replace(/\s+\S*$/, '') + '…' : first;
+}
+// "Rp2.500.000 (debit)" menjadi "Rp2,5 jt (debit)".
+function shortRp(v) {
+  return String(v).replace(/Rp\s?([\d.]+)/g, (m, n) => {
+    const x = Number(n.replace(/\./g, ''));
+    if (x >= 1e6) return 'Rp' + String(+(x / 1e6).toFixed(1)).replace('.', ',') + ' jt';
+    if (x >= 1e3) return 'Rp' + Math.round(x / 1e3) + ' rb';
+    return m;
+  });
+}
+async function copyCode(code, node) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(code); ok = true; } catch { /* coba cara lama di bawah */ }
+  if (!ok && node) {
+    const sel = getSelection(), range = document.createRange();
+    range.selectNodeContents(node);
+    sel.removeAllRanges(); sel.addRange(range);
+    try { ok = document.execCommand('copy'); } catch { ok = false; }
+    if (ok) sel.removeAllRanges();
+  }
+  toast(ok ? `Kode ${code} disalin` : 'Kode sudah diblok, salin manual dengan tekan lama.');
+  return ok;
+}
+
 function rowHTML(p) {
   const st = statusOf(p);
   const tags = [
@@ -161,19 +193,32 @@ function rowHTML(p) {
     p.mine ? '<span class="tag tag--mine">Catatan Anda</span>' : '',
     !p.mine && !p.verified ? '<span class="tag tag--unv">Belum terverifikasi</span>' : '',
   ].join('');
+  // Ringkasan dan kode langsung di daftar, supaya promo bisa dipakai tanpa membuka detail.
+  const gist = summary(p.detail, p.discount);
+  const codeBar = p.code
+    ? `<div class="row__code">
+        <span class="row__code-lbl">Kode</span>
+        <span class="row__code-val">${esc(p.code)}</span>
+        <button class="btn btn--ghost row__copy" type="button" data-copy="${esc(p.code)}" aria-label="Salin kode ${esc(p.code)}">Salin</button>
+      </div>`
+    : '';
   return `<li class="row${st.key === 'expired' ? ' row--expired' : ''}">
     <button class="row__btn" type="button" data-id="${esc(p.id)}" aria-label="${esc(p.app)}: ${esc(p.title)}. ${esc(st.text)}">
       <span class="row__flap">${flapHTML(p.category)}</span>
       <span class="row__main">
         <span class="row__app">${esc(p.app)} ${tags}</span>
         <span class="row__title">${esc(p.title)}</span>
+        ${gist ? `<span class="row__gist">${esc(gist)}</span>` : ''}
       </span>
       <span class="row__meta">
         <span class="row__disc">${esc(p.discount || 'Lihat syarat')}</span>
+        ${p.minSpend ? `<span class="row__min">min ${esc(shortRp(p.minSpend))}</span>` : ''}
+        ${!p.code ? '<span class="row__nocode">Tanpa kode</span>' : ''}
         <span class="row__date">${p.validUntil ? 's/d ' + fmtDate.format(new Date(p.validUntil + 'T00:00:00')) : 'Periode di aplikasi'}</span>
         <span><span class="status ${st.cls}">${esc(st.text)}</span></span>
       </span>
     </button>
+    ${codeBar}
   </li>`;
 }
 
@@ -209,6 +254,8 @@ function renderBoard() {
 
   renderRoutes();
   renderStays();
+  renderGoshow();
+  renderIntl();
   rows.innerHTML = list.map(rowHTML).join('');
   if (list.length) { box.innerHTML = ''; return; }
   const catLabel = (state.cat === 'all' ? '' : ' ' + CAT[state.cat].label) + (state.big ? ' besar' : '') + (state.route ? ' untuk rute Anda' : '');
@@ -275,6 +322,45 @@ function renderStays() {
       </ul>
       <p class="route__links"><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Cek ketersediaan di ${esc(c.city)}</a></p>
     </section>`).join('')}`;
+}
+
+// Papan tarif go show kereta Jawa, tampil di kategori Kereta atau saat "Rute & kota saya" aktif.
+function renderGoshow() {
+  const el = $('#goshowBoard');
+  const g = state.data?.goshow;
+  el.hidden = !(state.cat === 'kereta' || state.route) || !g?.rows?.length;
+  if (el.hidden) return;
+  const rp = (n, from) => (from ? 'mulai ' : '') + '<b>Rp' + new Intl.NumberFormat('id-ID').format(n) + '</b>';
+  const rows = [...g.rows].sort((a, b) => b.mine - a.mine);
+  el.innerHTML = `<h2 class="route__name">${flapHTML('kereta')} ${esc(g.title)}</h2>
+    <ul class="gs__rules">${g.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>
+    <ul class="gs__list">${rows.map((r) => `
+      <li class="gs__item${r.mine ? ' gs__item--mine' : ''}">
+        <span class="gs__rel">${esc(r.rel)}${r.mine ? ' <span class="tag tag--route">Rute Anda</span>' : ''}</span>
+        <span class="gs__trains">${esc(r.trains)}</span>
+        <span class="gs__fare"><span>Ekonomi ${rp(r.eko, r.from)}</span><span>Eksekutif ${rp(r.eks, r.from)}</span></span>
+      </li>`).join('')}
+    </ul>
+    <p class="stay__note">${esc(g.note)} Sumber: <a href="${esc(g.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(g.source)}</a>.</p>
+    <p class="route__links">${g.links.map(([t, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`).join('')}</p>`;
+}
+
+// Tiket luar negeri termurah dari Bali, tampil di kategori Pesawat atau saat "Rute & kota saya" aktif.
+function renderIntl() {
+  const el = $('#intlBoard');
+  const g = state.data?.intl;
+  el.hidden = !(state.cat === 'pesawat' || state.route) || !g?.rows?.length;
+  if (el.hidden) return;
+  const rp = (n) => 'Rp' + new Intl.NumberFormat('id-ID').format(n);
+  el.innerHTML = `<h2 class="route__name">${flapHTML('pesawat')} ${esc(g.title)}</h2>
+    <p class="stay__note">${esc(g.note)}</p>
+    <ul class="gs__list">${[...g.rows].sort((a, b) => a.price - b.price).map((r) => `
+      <li><a class="gs__item intl__item" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">
+        <span class="gs__rel"><span class="flap flap--pesawat">DPS</span> ke ${esc(r.to)}</span>
+        <span class="gs__trains">${esc(r.dates)} · ${esc(r.stops)} · ${esc(r.dur)}</span>
+        <span class="gs__fare"><span>PP mulai <b>${rp(r.price)}</b></span></span>
+      </a></li>`).join('')}
+    </ul>`;
 }
 
 /* ---------- Render: pantau ---------- */
@@ -400,7 +486,7 @@ function feedRowHTML(it) {
 const SOCIAL_Q = {
   all: ['kode promo hari ini', 'promo 12.12'],
   pesawat: ['promo tiket pesawat', 'tiket pesawat Merauke'],
-  kereta: ['promo tiket kereta', 'promo Whoosh'],
+  kereta: ['tiket go show kereta', 'promo tiket kereta', 'promo Whoosh'],
   bus: ['promo tiket bus', 'promo DAMRI'],
   makanan: ['promo GoFood', 'promo GrabFood'],
   minuman: ['promo kopi', 'promo Mixue'],
@@ -670,6 +756,15 @@ function bind() {
   $('#showExpired').addEventListener('change', (e) => { state.showExpired = e.target.checked; renderBoard(); });
 
   document.addEventListener('click', (e) => {
+    const cp = e.target.closest('[data-copy]');
+    if (cp) {
+      copyCode(cp.dataset.copy, cp.previousElementSibling).then((ok) => {
+        if (!ok) return;
+        cp.textContent = 'Tersalin';
+        setTimeout(() => { cp.textContent = 'Salin'; }, 1600);
+      });
+      return;
+    }
     const row = e.target.closest('.row__btn');
     if (row) return openDetail(row.dataset.id);
     const act = e.target.closest('[data-act]')?.dataset.act;
@@ -687,18 +782,7 @@ function bind() {
     }
   });
 
-  $('#dCopy').addEventListener('click', async () => {
-    let ok = false;
-    try { await navigator.clipboard.writeText(current.code); ok = true; } catch { /* coba cara lama di bawah */ }
-    if (!ok) {
-      const sel = getSelection(), range = document.createRange();
-      range.selectNodeContents($('#dCode'));
-      sel.removeAllRanges(); sel.addRange(range);
-      try { ok = document.execCommand('copy'); } catch { ok = false; }
-      if (ok) sel.removeAllRanges();
-    }
-    toast(ok ? `Kode ${current.code} disalin` : 'Kode sudah diblok, salin manual dengan tekan lama.');
-  });
+  $('#dCopy').addEventListener('click', () => copyCode(current.code, $('#dCode')));
   $('#dSave').addEventListener('click', () => {
     const s = new Set(read(LS.saved, []));
     const was = s.has(current.id);

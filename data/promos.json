@@ -1579,6 +1579,40 @@
         "yogyakarta"
       ],
       "addedAt": "2026-12-12"
+    },
+    {
+      "id": "airasia-megamove-1212-2026",
+      "category": "pesawat",
+      "app": "AirAsia MOVE",
+      "title": "12.12 MOVE: potongan hingga Rp920 ribu",
+      "detail": "Pesan 9 sampai 13 Des 2026 di aplikasi AirAsia MOVE. Rute dan periode terbang tidak dirinci sumber, jadi cek dulu apakah berlaku untuk penerbangan dari Denpasar ke luar negeri.",
+      "code": "MEGAMOVE",
+      "discount": "Hingga Rp920.000",
+      "minSpend": null,
+      "validUntil": "2026-12-13",
+      "url": "https://trenggaleknjenggelek.jawapos.com/wisata/2612120075/promo-tiket-pesawat-akhir-tahun-2026-cek-diskon-dan-cara-mendapatkan-harga-murah",
+      "verified": false,
+      "routes": [
+        "Bali ⇄ Luar negeri"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "airasia-cimb-niaga-300rb-2026",
+      "category": "pesawat",
+      "app": "AirAsia MOVE x CIMB Niaga",
+      "title": "Potongan Rp300 ribu pakai kartu kredit CIMB Niaga",
+      "detail": "Pesan sampai 20 Des 2026. Minimal transaksi Rp3 juta menurut Cuponation (pihak ketiga). Rute tidak dirinci; cocok untuk tiket Bali ke luar negeri yang di atas Rp3 juta.",
+      "code": null,
+      "discount": "Potongan Rp300.000",
+      "minSpend": "Rp3.000.000",
+      "validUntil": "2026-12-20",
+      "url": "https://www.cuponation.co.id/airasia-voucher",
+      "verified": false,
+      "routes": [
+        "Bali ⇄ Luar negeri"
+      ],
+      "addedAt": "2026-12-12"
     }
   ],
   "sources": [
@@ -2134,6 +2168,256 @@
             "promo": false
           }
         ]
+      }
+    ]
+  },
+  "goshow": {
+    "title": "Tiket go show kereta Jawa",
+    "source": "Daftar tarif khusus KAI Daop 6 Yogyakarta per 12 Okt 2026, dimuat Kompas 11 Nov 2026",
+    "sourceUrl": "https://money.kompas.com/read/2026/11/11/095753626/daftar-ka-go-show-november-2026-dari-jogja-dan-solo-ini-rute-dan-tarifnya?page=all",
+    "rules": [
+      "Tarif khusus go show dibuka mulai 2 jam sebelum kereta berangkat, selama kursi masih ada.",
+      "Beli di aplikasi Access by KAI, loket stasiun, atau loket box.",
+      "Tiket reguler antarkota bisa dipesan sampai 30 menit sebelum berangkat.",
+      "Nataru 22 Des 2026 sampai 4 Jan 2027: kelas ekonomi komersial diskon 30% untuk tiket yang dipesan lebih awal."
+    ],
+    "rows": [
+      {
+        "rel": "Yogyakarta - Purwokerto",
+        "eks": 165000,
+        "eko": 130000,
+        "from": false,
+        "mine": true,
+        "trains": "Taksaka, Bogowonto, Progo, Logawa, Jayakarta, Gajahwong, dan lainnya"
+      },
+      {
+        "rel": "Yogyakarta - Kroya",
+        "eks": 165000,
+        "eko": 130000,
+        "from": false,
+        "mine": true,
+        "trains": "Argo Wilis, Turangga, Lodaya, Wijayakusuma, Malabar, Pasundan"
+      },
+      {
+        "rel": "Yogyakarta - Malang",
+        "eks": 340000,
+        "eko": 185000,
+        "from": true,
+        "mine": true,
+        "trains": "Gajayana, Malabar"
+      },
+      {
+        "rel": "Solo - Purwokerto",
+        "eks": 175000,
+        "eko": 140000,
+        "from": false,
+        "mine": false,
+        "trains": "Jayakarta, Manahan, Jaka Tingkir"
+      },
+      {
+        "rel": "Yogyakarta - Solo",
+        "eks": 65000,
+        "eko": 55000,
+        "from": false,
+        "mine": false,
+        "trains": "Argo Lawu, Lodaya, Singasari, Batavia, dan lainnya"
+      },
+      {
+        "rel": "Yogyakarta - Kutoarjo",
+        "eks": 65000,
+        "eko": 55000,
+        "from": false,
+        "mine": false,
+        "trains": "Bogowonto, Progo, Joglosemarkerto, dan lainnya"
+      },
+      {
+        "rel": "Yogyakarta - Madiun",
+        "eks": 185000,
+        "eko": 150000,
+        "from": false,
+        "mine": false,
+        "trains": "Argo Wilis, Sancaka, Bima, Malioboro Ekspres, dan lainnya"
+      },
+      {
+        "rel": "Yogyakarta - Kediri",
+        "eks": 210000,
+        "eko": 165000,
+        "from": false,
+        "mine": false,
+        "trains": "Gajayana, Malabar, Kertanegara, Singasari"
+      },
+      {
+        "rel": "Yogyakarta/Solo - Cilacap",
+        "eks": 165000,
+        "eko": 130000,
+        "from": true,
+        "mine": false,
+        "trains": "Wijayakusuma, Sancaka Utara"
+      },
+      {
+        "rel": "Solo - Madiun",
+        "eks": 125000,
+        "eko": 105000,
+        "from": false,
+        "mine": false,
+        "trains": "Bima, Brawijaya, Matarmaja, Gajayana, dan lainnya"
+      },
+      {
+        "rel": "Solo - Kutoarjo",
+        "eks": 130000,
+        "eko": 95000,
+        "from": false,
+        "mine": false,
+        "trains": "Lodaya, Manahan, Mataram, dan lainnya"
+      }
+    ],
+    "note": "Harga per orang sekali jalan, berlaku untuk keberangkatan dari Jogja dan Solo. Purwokerto ke Ambarawa/Salatiga tidak ada kereta langsung: naik kereta ke Semarang Tawang lalu bus. Ketersediaan kursi saat ini hanya bisa dilihat di Access by KAI atau booking.kai.id.",
+    "links": [
+      [
+        "Cek kursi di booking.kai.id",
+        "https://booking.kai.id/"
+      ],
+      [
+        "Info resmi KAI",
+        "https://www.kai.id/"
+      ],
+      [
+        "Kabar go show di Threads",
+        "https://www.threads.com/search?q=tiket%20go%20show%20kereta&serp_type=default"
+      ]
+    ]
+  },
+  "intl": {
+    "title": "Luar negeri termurah dari Bali",
+    "note": "Harga pulang-pergi termurah per orang, kelas ekonomi, untuk tanggal yang tertera, dari Google Flights Explore dicek 12 Des 2026. Harga berubah cepat; ketuk tujuan untuk cek ulang.",
+    "rows": [
+      {
+        "to": "Singapura",
+        "dates": "31 Jan-9 Feb 2027",
+        "price": 2433830,
+        "stops": "Langsung",
+        "dur": "3 j 5 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Singapura%20pulang%20pergi"
+      },
+      {
+        "to": "Perth",
+        "dates": "19-28 Feb 2027",
+        "price": 3330091,
+        "stops": "Langsung",
+        "dur": "3 j 45 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Perth%20pulang%20pergi"
+      },
+      {
+        "to": "Darwin",
+        "dates": "22-28 Feb 2027",
+        "price": 3575092,
+        "stops": "Langsung",
+        "dur": "2 j 45 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Darwin%20pulang%20pergi"
+      },
+      {
+        "to": "Bangkok",
+        "dates": "14-20 Jan 2027",
+        "price": 4135302,
+        "stops": "1 transit",
+        "dur": "7 j 25 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Bangkok%20pulang%20pergi"
+      },
+      {
+        "to": "Da Nang",
+        "dates": "26 Apr-4 Mei 2027",
+        "price": 4168812,
+        "stops": "1 transit",
+        "dur": "10 j",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Da%20Nang%20pulang%20pergi"
+      },
+      {
+        "to": "Manila",
+        "dates": "7-13 Jan 2027",
+        "price": 4208051,
+        "stops": "Langsung",
+        "dur": "4 j 20 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Manila%20pulang%20pergi"
+      },
+      {
+        "to": "Hanoi",
+        "dates": "7-13 Jan 2027",
+        "price": 4550756,
+        "stops": "1 transit",
+        "dur": "8 j 25 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Hanoi%20pulang%20pergi"
+      },
+      {
+        "to": "Beijing",
+        "dates": "11-20 Jan 2027",
+        "price": 4633818,
+        "stops": "1 transit",
+        "dur": "12 j 10 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Beijing%20pulang%20pergi"
+      },
+      {
+        "to": "Cairns",
+        "dates": "12-19 Feb 2027",
+        "price": 4696344,
+        "stops": "Langsung",
+        "dur": "4 j 35 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Cairns%20pulang%20pergi"
+      },
+      {
+        "to": "Melbourne",
+        "dates": "18-24 Feb 2027",
+        "price": 4736109,
+        "stops": "Langsung",
+        "dur": "5 j 40 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Melbourne%20pulang%20pergi"
+      },
+      {
+        "to": "Hong Kong",
+        "dates": "24-30 Jan 2027",
+        "price": 5523482,
+        "stops": "1 transit",
+        "dur": "9 j 25 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Hong%20Kong%20pulang%20pergi"
+      },
+      {
+        "to": "Shanghai",
+        "dates": "7-13 Jan 2027",
+        "price": 5765963,
+        "stops": "1 transit",
+        "dur": "11 j 15 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Shanghai%20pulang%20pergi"
+      },
+      {
+        "to": "Osaka",
+        "dates": "1-8 Mei 2027",
+        "price": 6157924,
+        "stops": "1 transit",
+        "dur": "12 j 30 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Osaka%20pulang%20pergi"
+      },
+      {
+        "to": "Sydney",
+        "dates": "11-17 Feb 2027",
+        "price": 6395473,
+        "stops": "Langsung",
+        "dur": "6 j 5 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Sydney%20pulang%20pergi"
+      },
+      {
+        "to": "Seoul",
+        "dates": "19-28 Feb 2027",
+        "price": 7007653,
+        "stops": "1 transit",
+        "dur": "13 j 10 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Seoul%20pulang%20pergi"
+      },
+      {
+        "to": "Tokyo",
+        "dates": "26 Apr-4 Mei 2027",
+        "price": 7317408,
+        "stops": "1 transit",
+        "dur": "12 j 35 m",
+        "url": "https://www.google.com/travel/flights?hl=id&curr=IDR&q=penerbangan%20Denpasar%20ke%20Tokyo%20pulang%20pergi"
       }
     ]
   }
