@@ -1,11 +1,44 @@
 'use strict';
 
+// Ikon digambar sendiri, satu bentuk per kategori, isi penuh supaya terbaca di ubin kecil.
 const CAT = {
-  pesawat: { code: 'PSW', label: 'Pesawat' },
-  kereta: { code: 'KA', label: 'Kereta' },
-  bus: { code: 'BUS', label: 'Bus' },
-  makanan: { code: 'MKN', label: 'Makanan' },
+  pesawat: { code: 'PSW', label: 'Pesawat', icon: 'M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z' },
+  kereta: { code: 'KA', label: 'Kereta', icon: 'M12 2C8 2 4 2.5 4 6v9.5A3.5 3.5 0 0 0 7.5 19L6 20.5v.5h2l2-2h4l2 2h2v-.5L16.5 19a3.5 3.5 0 0 0 3.5-3.5V6c0-3.5-4-4-8-4zM7.5 17a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM11 10H6V6h5zm2 0V6h5v4zm3.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z' },
+  bus: { code: 'BUS', label: 'Bus', icon: 'M4 16c0 .9.4 1.7 1 2.2V20a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h8v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1.8c.6-.5 1-1.3 1-2.2V6c0-3.5-3.6-4-8-4S4 2.5 4 6zm3.5 1a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM18 11H6V6h12z' },
+  makanan: { code: 'MKN', label: 'Makanan', icon: 'M11 9H9V2H7v7H5V2H3v7c0 2.1 1.7 3.8 3.8 4V22h2.5v-9c2-.2 3.7-1.9 3.7-4V2h-2zm5-3v8h2.5v8H21V2c-2.8 0-5 2.2-5 4z' },
+  minuman: { code: 'MNM', label: 'Minuman', icon: 'M5 6h14v2H5zm1 3h12l-1.5 13h-9zm6.4-7.6 4 .9-.4 1.9-2.2-.5-.3 1.3h-2z' },
+  barang: { code: 'BRG', label: 'Barang', icon: 'M12 1a5 5 0 0 0-5 5v1H3v15h18V7h-4V6a5 5 0 0 0-5-5zm0 2a3 3 0 0 1 3 3v1H9V6a3 3 0 0 1 3-3z', evenodd: true },
+  pakaian: { code: 'PKN', label: 'Pakaian', icon: 'M8 2 2 5.5 4 10l2.5-1V22h11V9l2.5 1 2-4.5L16 2c-.5 1.7-2.1 3-4 3S8.5 3.7 8 2z' },
 };
+const catIcon = (k) => CAT[k] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path ${CAT[k].evenodd ? 'fill-rule="evenodd" ' : ''}d="${CAT[k].icon}"/></svg>` : '';
+const flapHTML = (k, extra = '') => `<span class="flap flap--${esc(k)}${extra}">${catIcon(k)}${CAT[k]?.code ?? '?'}</span>`;
+function segHTML(attr) {
+  return `<button type="button" role="radio" class="seg__btn" ${attr}="all" aria-checked="true">Semua</button>` +
+    Object.entries(CAT).map(([k, c]) => `<button type="button" role="radio" class="seg__btn" ${attr}="${k}" aria-checked="false"><span class="seg__ico flap--${k}">${catIcon(k)}</span>${c.label}</button>`).join('');
+}
+
+// Rute yang dipantau dan aturan "promo besar", dipakai untuk filter cepat di Papan dan Kabar.
+const MY_ROUTES = [
+  { a: /bali|denpasar|ngurah rai|\bdps\b/i, b: /merauke|\bmkq\b/i },
+  { a: /merauke|\bmkq\b/i, b: /jayapura|sentani|\bdjj\b/i },
+  { a: /bali|denpasar|ngurah rai|\bdps\b/i, b: /yogyakarta|jogja|yogya|\byia\b/i },
+];
+function onMyRoute(p) {
+  if (p.routes?.length) return true;
+  const t = [p.title, p.detail].join(' ');
+  return MY_ROUTES.some((r) => r.a.test(t) && r.b.test(t));
+}
+function isBigPromo(p) {
+  const t = [p.title, p.discount].filter(Boolean).join(' ').toLowerCase();
+  const pct = [...t.matchAll(/(\d{1,3})\s*(%|persen)/g)].map((m) => +m[1]);
+  if (pct.length) return Math.max(...pct) >= 40;
+  if (/gratis|beli 1 gratis|buy 1 get 1|rp\s?0\b/.test(t)) return true;
+  return [...t.matchAll(/rp\s?([\d.]+)\s*(juta|jt|ribu|rb)?/g)].some((m) => {
+    const n = parseFloat(m[1].replace(/\./g, ''));
+    const v = /juta|jt/.test(m[2] || '') ? n * 1e6 : /ribu|rb/.test(m[2] || '') ? n * 1e3 : n;
+    return v >= 100000;
+  });
+}
 const SOON_DAYS = 3;
 // Kabar otomatis dilayani fungsi Vercel /api/feed. Salinan di GitHub Pages tidak punya server, jadi memakai alamat Vercel.
 const API_BASE = location.hostname.endsWith('github.io') ? 'https://amrihek.vercel.app' : '';
@@ -32,6 +65,8 @@ const state = {
   q: '',
   sort: 'expiry',
   showExpired: false,
+  big: false,
+  route: false,
   newIds: new Set(),
 };
 
@@ -95,6 +130,8 @@ function filtered(list) {
   const q = state.q.trim().toLowerCase();
   return list
     .filter((p) => state.cat === 'all' || p.category === state.cat)
+    .filter((p) => !state.big || isBigPromo(p))
+    .filter((p) => !state.route || onMyRoute(p))
     .filter((p) => state.showExpired || statusOf(p).key !== 'expired')
     .filter((p) => !q || [p.app, p.title, p.code, p.detail, p.discount].some((v) => v && String(v).toLowerCase().includes(q)))
     .sort(sorter);
@@ -112,12 +149,13 @@ function rowHTML(p) {
   const st = statusOf(p);
   const tags = [
     state.newIds.has(p.id) ? '<span class="tag tag--new">Baru</span>' : '',
+    isBigPromo(p) ? '<span class="tag tag--big">Besar</span>' : '',
     p.mine ? '<span class="tag tag--mine">Catatan Anda</span>' : '',
     !p.mine && !p.verified ? '<span class="tag tag--unv">Belum terverifikasi</span>' : '',
   ].join('');
   return `<li class="row${st.key === 'expired' ? ' row--expired' : ''}">
     <button class="row__btn" type="button" data-id="${esc(p.id)}" aria-label="${esc(p.app)}: ${esc(p.title)}. ${esc(st.text)}">
-      <span class="row__flap"><span class="flap">${CAT[p.category]?.code ?? '?'}</span></span>
+      <span class="row__flap">${flapHTML(p.category)}</span>
       <span class="row__main">
         <span class="row__app">${esc(p.app)} ${tags}</span>
         <span class="row__title">${esc(p.title)}</span>
@@ -136,7 +174,7 @@ function renderBoard() {
   if (!state.data && !state.error) {
     board.setAttribute('aria-busy', 'true');
     rows.innerHTML = '';
-    box.innerHTML = `<div class="loading" aria-hidden="true"><span class="flap">PSW</span><span class="flap">KA</span><span class="flap">BUS</span><span class="flap">MKN</span></div><p>Memuat papan promo…</p>`;
+    box.innerHTML = `<div class="loading" aria-hidden="true">${Object.keys(CAT).map((k) => flapHTML(k)).join('')}</div><p>Memuat papan promo…</p>`;
     return;
   }
   board.setAttribute('aria-busy', 'false');
@@ -158,7 +196,7 @@ function renderBoard() {
   renderRoutes();
   rows.innerHTML = list.map(rowHTML).join('');
   if (list.length) { box.innerHTML = ''; return; }
-  const catLabel = state.cat === 'all' ? '' : ' ' + CAT[state.cat].label;
+  const catLabel = (state.cat === 'all' ? '' : ' ' + CAT[state.cat].label) + (state.big ? ' besar' : '') + (state.route ? ' untuk rute Anda' : '');
   if (state.q) {
     box.innerHTML = `<p class="state__title">Tidak ada promo${catLabel} untuk "${esc(state.q)}"</p>
       <p>Coba nama aplikasi lain, atau cek langsung di halaman resminya.</p>
@@ -177,14 +215,14 @@ function flightLink(from, to) {
 function renderRoutes() {
   const el = $('#routeBoard');
   const trips = state.data?.routes ?? [];
-  el.hidden = state.cat !== 'pesawat' || !trips.length;
+  el.hidden = !(state.cat === 'pesawat' || state.route) || !trips.length;
   if (el.hidden) return;
   el.innerHTML = trips.map((t) => `
     <section class="route__trip" aria-label="Rute ${esc(t.name)}">
       <h2 class="route__name">${esc(t.name)}</h2>
       <ol class="route__legs">${t.legs.map((l) => `
         <li class="route__leg">
-          <p class="route__iata"><span class="flap">${esc(l.from)}</span><span class="route__arrow" aria-hidden="true">ke</span><span class="flap">${esc(l.to)}</span></p>
+          <p class="route__iata"><span class="flap flap--pesawat">${esc(l.from)}</span><span class="route__arrow" aria-hidden="true">ke</span><span class="flap flap--pesawat">${esc(l.to)}</span></p>
           <div class="route__info">
             <p class="route__city">${esc(l.fromCity)} ke ${esc(l.toCity)} · ${l.direct ? 'langsung' : l.transit ? 'transit ' + esc(l.transit) : 'cek transit'}</p>
             <p class="route__air">${l.airlines?.length ? esc(l.airlines.join(', ')) : 'Maskapai belum terkonfirmasi'}</p>
@@ -234,13 +272,13 @@ function renderSources() {
   $('#sources').innerHTML = Object.entries(CAT).map(([k, c]) => {
     const items = src.filter((s) => s.category === k);
     if (!items.length) return '';
-    return `<section class="src"><h2><span class="flap">${c.code}</span>${c.label}</h2><ul>${items.map((s) =>
+    return `<section class="src"><h2>${flapHTML(k)}${c.label}</h2><ul>${items.map((s) =>
       `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.app)}<span>${esc(new URL(s.url).hostname.replace('www.', ''))}</span></a></li>`).join('')}</ul></section>`;
   }).join('');
 }
 
 /* ---------- Kabar otomatis ---------- */
-const feed = { data: null, error: null, loading: false, cat: 'all', newIds: new Set(), at: 0 };
+const feed = { data: null, error: null, loading: false, cat: 'all', big: false, route: false, newIds: new Set(), at: 0 };
 const relTime = new Intl.RelativeTimeFormat('id-ID', { numeric: 'auto' });
 function ago(iso) {
   const min = Math.round((Date.parse(iso) - Date.now()) / 60000);
@@ -298,9 +336,11 @@ function feedRowHTML(it) {
     feed.newIds.has(it.id) ? '<span class="tag tag--new">Baru</span>' : '',
     it.app ? `<span class="tag tag--app">${esc(it.app)}</span>` : '',
     it.code ? `<span class="tag tag--code">${esc(it.code)}</span>` : '',
+    it.big ? '<span class="tag tag--big">Besar</span>' : '',
+    it.route ? `<span class="tag tag--route">${esc(it.route)}</span>` : '',
   ].join('');
   return `<li class="row"><a class="feed__link" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">
-    <span class="row__flap"><span class="flap">${CAT[it.category]?.code ?? '?'}</span></span>
+    <span class="row__flap">${flapHTML(it.category)}</span>
     <span>
       <span class="feed__src">${esc(it.source || 'Sumber berita')} <span class="feed__time">${esc(ago(it.publishedAt))}</span> ${tags}</span>
       <span class="feed__title">${esc(it.title)}</span>
@@ -308,7 +348,25 @@ function feedRowHTML(it) {
   </a></li>`;
 }
 
+// Threads tidak punya akses baca publik tanpa izin aplikasi, jadi isinya dibuka lewat tombol pencarian, bukan ditarik ke app.
+const SOCIAL_Q = {
+  all: ['kode promo hari ini', 'promo 12.12'],
+  pesawat: ['promo tiket pesawat', 'tiket pesawat Merauke'],
+  kereta: ['promo tiket kereta', 'promo Whoosh'],
+  bus: ['promo tiket bus', 'promo DAMRI'],
+  makanan: ['promo GoFood', 'promo GrabFood'],
+  minuman: ['promo kopi', 'promo Mixue'],
+  barang: ['kode voucher Shopee', 'promo Tokopedia'],
+  pakaian: ['promo baju diskon', 'diskon sepatu'],
+};
+function renderSocial() {
+  const qs = SOCIAL_Q[feed.cat] || SOCIAL_Q.all;
+  $('#socialLinks').innerHTML = 'Cari juga di Threads: ' + qs.map((q) =>
+    `<a href="https://www.threads.com/search?q=${encodeURIComponent(q)}&serp_type=default" target="_blank" rel="noopener noreferrer">${esc(q)}</a>`).join('');
+}
+
 function renderFeed() {
+  renderSocial();
   const rows = $('#feedRows'), box = $('#feedState'), meta = $('#feedMeta');
   const badge = $('#feedCount');
   const n = feed.newIds.size;
@@ -323,16 +381,19 @@ function renderFeed() {
         <p>${navigator.onLine ? 'Server kabar tidak menjawab. Coba lagi sebentar.' : 'Perangkat sedang offline.'} Papan promo tetap bisa dibuka.</p>
         <button class="btn btn--primary" type="button" data-act="feed-retry">Coba muat lagi</button>`;
     } else {
-      box.innerHTML = `<div class="loading" aria-hidden="true"><span class="flap">PSW</span><span class="flap">KA</span><span class="flap">BUS</span><span class="flap">MKN</span></div><p>Menarik kabar promo terbaru…</p>`;
+      box.innerHTML = `<div class="loading" aria-hidden="true">${Object.keys(CAT).map((k) => flapHTML(k)).join('')}</div><p>Menarik kabar promo terbaru…</p>`;
     }
     return;
   }
   const t = new Date(feed.data.fetchedAt).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' });
   const failed = (feed.data.failed || []).map((c) => CAT[c]?.label).filter(Boolean);
   meta.innerHTML = `${feed.data.items.length} kabar · ditarik ${esc(t)} WIB${n ? ` · <strong>${n} baru</strong>` : ''}${failed.length ? ` · gagal: ${esc(failed.join(', '))}` : ''}${feed.error ? ' · pembaruan terakhir gagal' : ''}`;
-  const list = feed.data.items.filter((it) => feed.cat === 'all' || it.category === feed.cat);
+  const list = feed.data.items
+    .filter((it) => feed.cat === 'all' || it.category === feed.cat)
+    .filter((it) => !feed.big || it.big)
+    .filter((it) => !feed.route || it.route);
   rows.innerHTML = list.map(feedRowHTML).join('');
-  const label = feed.cat === 'all' ? '' : ' ' + CAT[feed.cat].label;
+  const label = (feed.cat === 'all' ? '' : ' ' + CAT[feed.cat].label) + (feed.big ? ' besar' : '') + (feed.route ? ' untuk rute Anda' : '');
   box.innerHTML = list.length ? '' : `<p class="state__title">Belum ada kabar promo${label} dalam 7 hari terakhir</p>
     <p>Kabar dicek ulang otomatis setiap 10 menit. Sementara itu, cek halaman resminya.</p>
     <a class="btn btn--ghost" href="#sumber">Buka daftar sumber</a>`;
@@ -352,7 +413,7 @@ function openDetail(id) {
   if (!p) return;
   current = p;
   const st = statusOf(p);
-  $('#dFlap').textContent = CAT[p.category]?.code ?? '?';
+  $('#dFlap').outerHTML = flapHTML(p.category).replace('<span class="flap', '<span id="dFlap" class="flap');
   $('#dApp').textContent = p.app;
   $('#dTitle').textContent = p.title;
   $('#dDetail').textContent = p.detail || '';
@@ -417,13 +478,11 @@ function route() {
 
 /* ---------- Tema ---------- */
 function currentTheme() {
-  const t = document.documentElement.dataset.theme;
-  if (t) return t;
-  return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
 }
 function applyThemeMeta() {
   const dark = currentTheme() === 'dark';
-  $$('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', dark ? '#101214' : '#F4F1EA'));
+  $$('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', dark ? '#15171F' : '#FBF7F1'));
   $('#themeBtn').setAttribute('aria-label', dark ? 'Pakai tema terang' : 'Pakai tema gelap');
 }
 
@@ -535,10 +594,20 @@ function submitAdd(e) {
 
 /* ---------- Event ---------- */
 function bind() {
+  $('#catSeg').innerHTML = segHTML('data-cat');
+  $('#feedSeg').innerHTML = segHTML('data-fcat');
   $$('[data-cat]').forEach((b) => b.addEventListener('click', () => {
     state.cat = b.dataset.cat;
     $$('[data-cat]').forEach((x) => x.setAttribute('aria-checked', x === b));
     renderBoard();
+  }));
+  // Saklar cepat: promo besar dan rute saya, terpisah untuk Papan dan Kabar.
+  $$('[data-toggle]').forEach((b) => b.addEventListener('click', () => {
+    const [scope, key] = b.dataset.toggle.split('.');
+    const obj = scope === 'feed' ? feed : state;
+    obj[key] = !obj[key];
+    b.setAttribute('aria-pressed', obj[key]);
+    scope === 'feed' ? renderFeed() : renderBoard();
   }));
   $('.seg').addEventListener('keydown', (e) => {
     if (!['ArrowRight', 'ArrowLeft'].includes(e.key)) return;

@@ -2,3 +2,6 @@
 .vercel
 dev.js
 node_modules
+scripts
+.github
+.state

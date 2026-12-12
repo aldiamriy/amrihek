@@ -28,6 +28,24 @@ data ditarik saat ada yang membuka, disimpan 10 menit di server, dan aplikasi me
 - Ini judul berita, belum dicek satu per satu. Kode promo hanya ditampilkan bila tertulis di judul.
 - Kata kunci pencarian dan saringan ada di `lib/feed.js` (`QUERIES`, `CAT_WORDS`, `EXCLUDE`).
 
+## Notifikasi WhatsApp dan email
+
+GitHub Actions menjalankan `scripts/notify.mjs` tiap 15 menit (`.github/workflows/notify.yml`):
+
+- **WhatsApp** (lewat Fonnte): langsung, hanya promo penting, yaitu promo besar (diskon 40% ke atas, potongan Rp100 ribu ke atas, gratis), promo di rute Anda (Bali ⇄ Merauke, Merauke ⇄ Jayapura, Denpasar ⇄ Yogyakarta), atau yang ada kode promonya. Juga pengingat promo besar yang berakhir besok.
+- **Email** (lewat Resend): ringkasan semua promo baru, paling sering satu kali per jam.
+
+Nomor, email, dan token **tidak** ditulis di kode karena repo ini publik. Isi sebagai secret di GitHub: Settings > Secrets and variables > Actions > New repository secret.
+
+| Secret | Isi |
+|---|---|
+| `FONNTE_TOKEN` | Token perangkat dari fonnte.com (daftar, sambungkan WhatsApp lewat scan QR) |
+| `WA_TARGET` | Nomor tujuan, contoh `08xxxxxxxxxx` |
+| `RESEND_API_KEY` | API key dari resend.com |
+| `EMAIL_TO` | Alamat email tujuan. Tanpa domain sendiri, Resend hanya mengirim ke email yang dipakai mendaftar Resend. |
+
+Uji: tab Actions > Notifikasi promo > Run workflow. Pesan "uji kirim, pantauan aktif" berisi 5 promo teratas. Uji tanpa mengirim di komputer: `DRY_RUN=1 NOTIFY_TEST=true node scripts/notify.mjs`.
+
 ## Memperbarui promo papan (dikurasi)
 
 Semua promo ada di `data/promos.json`. Setiap promo:

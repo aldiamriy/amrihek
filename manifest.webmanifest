@@ -1,13 +1,13 @@
 {
   "name": "amrihek · Papan Promo",
   "short_name": "amrihek",
-  "description": "Pantau promo tiket kereta, bus, dan makanan dari berbagai aplikasi.",
+  "description": "Pantau promo pesawat, kereta, bus, makanan, minuman, barang, dan pakaian dari berbagai aplikasi.",
   "lang": "id",
   "start_url": "./#papan",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F4F1EA",
-  "theme_color": "#17191C",
+  "background_color": "#FBF7F1",
+  "theme_color": "#FBF7F1",
   "icons": [
     { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" },
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },

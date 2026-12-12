@@ -1,8 +1,8 @@
 {
   "name": "amrihek",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
-  "description": "Papan pantau promo tiket pesawat, kereta, bus, dan makanan, dengan kabar promo otomatis.",
+  "description": "Papan pantau promo pesawat, kereta, bus, makanan, minuman, barang, dan pakaian, dengan kabar promo otomatis.",
   "type": "module",
   "scripts": {
     "dev": "node dev.js"
