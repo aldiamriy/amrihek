@@ -2,6 +2,118 @@
   "updated": "2026-12-12",
   "promos": [
     {
+      "id": "nataru-ppn-dtp-2026",
+      "category": "pesawat",
+      "app": "Semua maskapai & OTA",
+      "title": "Stimulus Nataru: PPN ditanggung pemerintah + diskon PJP2U 50%",
+      "detail": "Otomatis di harga tiket, tanpa kode. Kelas ekonomi domestik, termasuk DPS ke MKQ dan MKQ ke DJJ. Terbang 22 Des 2026 sampai 10 Jan 2027, beli 20 Okt 2026 sampai 10 Jan 2027. PPN DTP mencakup tarif dasar dan fuel surcharge, bukan bagasi atau kursi.",
+      "code": null,
+      "discount": "Harga turun sekitar 11-12% (proyeksi)",
+      "minSpend": null,
+      "validUntil": "2027-01-10",
+      "url": "https://news.ddtc.co.id/berita/nasional/1823452/resmi-pemerintah-kembali-tanggung-ppn-tiket-pesawat-saat-libur-nataru",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "traveloka-1212-flight-2026",
+      "category": "pesawat",
+      "app": "Traveloka",
+      "title": "12.12 EPIC SALE: kupon pesawat dan hotel",
+      "detail": "Kupon pesawat+hotel, TPayLater, dan bank. Kupon Kejutan pada 12 Des pukul 12.00 sampai 12.12 WIB. Rute Papua tidak disebut khusus, kode tidak dicantumkan.",
+      "code": null,
+      "discount": "Kupon hingga Rp2 juta",
+      "minSpend": null,
+      "validUntil": "2026-12-12",
+      "url": "https://www.traveloka.com/id-id/promotion/sale-12-12",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "traveloka-bankmega-1212-2026",
+      "category": "pesawat",
+      "app": "Traveloka",
+      "title": "Bank Mega 12.12 di Traveloka",
+      "detail": "Kartu kredit: potongan Rp182 ribu (min Rp4,2 juta) sampai Rp512 ribu (min Rp10,2 juta). Kartu debit: Rp112 ribu (min Rp2,5 juta) atau Rp162 ribu (min Rp3,9 juta). Semua produk, kuota harian.",
+      "code": null,
+      "discount": "Hingga Rp512.000",
+      "minSpend": "Rp2.500.000 (debit)",
+      "validUntil": "2026-12-12",
+      "url": "https://blog.bankmega.com/promo-12-12-bank-mega-2026/",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "tiketcom-bankmega-1212-2026",
+      "category": "pesawat",
+      "app": "tiket.com",
+      "title": "Kartu kredit Bank Mega di tiket.com",
+      "detail": "Potongan Rp50 ribu (min Rp1 juta) sampai Rp500 ribu (min Rp9 juta) plus cashback Blibli Tiket Points. Semua produk termasuk pesawat, kuota harian, 7 sampai 24 Des 2026.",
+      "code": null,
+      "discount": "Hingga Rp500.000 + cashback poin",
+      "minSpend": "Rp1.000.000",
+      "validUntil": "2026-12-24",
+      "url": "https://blog.bankmega.com/promo-12-12-bank-mega-2026/",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "tiketcom-bri-everyday-2026",
+      "category": "pesawat",
+      "app": "tiket.com",
+      "title": "BRI Kartu Kredit Everyday Deals",
+      "detail": "Pesawat dan hotel dibayar BRI Kartu Kredit, ada cicilan 0% hingga 12 bulan, kuota harian. Kode lain: BRI150 (min Rp5,5 juta) dan BRI450 (minimum berbeda antar sumber, cek di aplikasi).",
+      "code": "BRI65",
+      "discount": "Potongan Rp65.000",
+      "minSpend": "Rp2.500.000",
+      "validUntil": "2026-12-31",
+      "url": "https://www.bloombergtechnoz.com/detail-news/129122/pesan-tiket-dan-hotel-manfaatkan-promo-bri-hingga-rp450-000/2",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "traveloka-cimb-payday-2026",
+      "category": "pesawat",
+      "app": "Traveloka",
+      "title": "Payday Sale debit CIMB Niaga",
+      "detail": "Debit CIMB Niaga pukul 09.00 sampai 23.59 WIB, semua produk termasuk pesawat. Kode lain CIMBDCPAYDAY250 untuk potongan Rp250 ribu (min Rp4 juta). Kartu kredit Mastercard CIMB hingga Rp750 ribu khusus tanggal 25 sampai 31.",
+      "code": "CIMBDCPAYDAY125",
+      "discount": "Potongan Rp125.000",
+      "minSpend": "Rp2.000.000",
+      "validUntil": "2026-12-31",
+      "url": "https://www.cimbniaga.co.id/id/personal/promo/promo-detail.PRM-231026-00001",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "garuda-cimb-tgif-2026",
+      "category": "pesawat",
+      "app": "Garuda Indonesia",
+      "title": "TGIF & Daily Deals kartu kredit CIMB Niaga",
+      "detail": "Tiket Garuda di website atau aplikasi FlyGaruda dengan kartu kredit CIMB Niaga, plus cicilan 0% hingga 12 bulan. Skema Jumat dan akhir pekan. Kode, minimum, dan cakupan rute cek di halaman promo.",
+      "code": null,
+      "discount": "Hingga Rp1.500.000",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://www.cimbniaga.co.id/id/personal/promo/promo-detail.PRM-020726-00002",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "citilink-akhirtahun-2026",
+      "category": "pesawat",
+      "app": "Citilink",
+      "title": "Promo akhir tahun Citilink",
+      "detail": "Tarif promo di rute tertentu (contoh Surabaya ke Bali, Jakarta ke Semarang) untuk terbang 16 Nov 2026 sampai 31 Mar 2027. Rute Papua tidak disebut, batas pemesanan tidak dicantumkan.",
+      "code": null,
+      "discount": "Mulai sekitar Rp471.000 (rute tertentu)",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://www.metrotvnews.com/read/NG9Cw9zy-libur-nataru-cek-daftar-promo-tiket-pesawat-garuda-citilink-pelita-air",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
       "id": "kai-nataru-30-2026",
       "category": "kereta",
       "app": "Access by KAI",
@@ -494,6 +606,36 @@
   ],
   "sources": [
     {
+      "category": "pesawat",
+      "app": "Traveloka",
+      "url": "https://www.traveloka.com/id-id/promotion"
+    },
+    {
+      "category": "pesawat",
+      "app": "tiket.com",
+      "url": "https://www.tiket.com/promo"
+    },
+    {
+      "category": "pesawat",
+      "app": "Garuda Indonesia",
+      "url": "https://www.garuda-indonesia.com/id/id/special-offers"
+    },
+    {
+      "category": "pesawat",
+      "app": "Citilink",
+      "url": "https://www.citilink.co.id/promo"
+    },
+    {
+      "category": "pesawat",
+      "app": "Lion Air",
+      "url": "https://www.lionair.co.id"
+    },
+    {
+      "category": "pesawat",
+      "app": "Batik Air",
+      "url": "https://www.batikair.com"
+    },
+    {
       "category": "kereta",
       "app": "Access by KAI",
       "url": "https://www.kai.id/promo"
@@ -587,6 +729,40 @@
       "category": "bus",
       "app": "Juragan 99 Trans",
       "url": "https://juragan99trans.com/"
+    }
+  ],
+  "routes": [
+    {
+      "name": "Bali → Merauke → Jayapura",
+      "legs": [
+        {
+          "from": "DPS",
+          "to": "MKQ",
+          "fromCity": "Denpasar",
+          "toCity": "Merauke",
+          "airlines": [
+            "Lion Air"
+          ],
+          "direct": false,
+          "transit": "Makassar (UPG)",
+          "note": "Tidak ada penerbangan langsung. Lion Air via Makassar; Makassar ke Merauke 21 kali seminggu. Estimasi agregator Rp3,2 juta sampai Rp6 juta, sekitar 13,5 jam termasuk transit (Rome2Rio, tanpa tanggal).",
+          "url": "https://www.flightconnections.com/flights-from-dps-to-mkq"
+        },
+        {
+          "from": "MKQ",
+          "to": "DJJ",
+          "fromCity": "Merauke",
+          "toCity": "Jayapura",
+          "airlines": [
+            "Lion Air",
+            "Garuda Indonesia"
+          ],
+          "direct": true,
+          "transit": null,
+          "note": "Penerbangan langsung sekitar 1 jam 15 menit, 11 kali seminggu. Jadwal tercatat 12 Des 2026: JT797 pukul 09.00, GA657 pukul 09.45 (FlightConnections).",
+          "url": "https://www.flightconnections.com/flights-from-mkq-to-djj"
+        }
+      ]
     }
   ]
 }

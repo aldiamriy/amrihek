@@ -1,6 +1,7 @@
 'use strict';
 
 const CAT = {
+  pesawat: { code: 'PSW', label: 'Pesawat' },
   kereta: { code: 'KA', label: 'Kereta' },
   bus: { code: 'BUS', label: 'Bus' },
   makanan: { code: 'MKN', label: 'Makanan' },
@@ -131,7 +132,7 @@ function renderBoard() {
   if (!state.data && !state.error) {
     board.setAttribute('aria-busy', 'true');
     rows.innerHTML = '';
-    box.innerHTML = `<div class="loading" aria-hidden="true"><span class="flap">KA</span><span class="flap">BUS</span><span class="flap">MKN</span></div><p>Memuat papan promo…</p>`;
+    box.innerHTML = `<div class="loading" aria-hidden="true"><span class="flap">PSW</span><span class="flap">KA</span><span class="flap">BUS</span><span class="flap">MKN</span></div><p>Memuat papan promo…</p>`;
     return;
   }
   board.setAttribute('aria-busy', 'false');
@@ -150,6 +151,7 @@ function renderBoard() {
   const nNew = state.newIds.size;
   meta.innerHTML = `${active} promo berlaku · data dikurasi ${esc(updated)}${nNew ? ` · <strong>${nNew} baru dalam 24 jam terakhir</strong>` : ''}`;
 
+  renderRoutes();
   rows.innerHTML = list.map(rowHTML).join('');
   if (list.length) { box.innerHTML = ''; return; }
   const catLabel = state.cat === 'all' ? '' : ' ' + CAT[state.cat].label;
@@ -162,6 +164,35 @@ function renderBoard() {
       <p>Cek halaman resmi di tab Sumber. Kalau menemukan promo, catat di sini supaya bisa dipantau.</p>
       <a class="btn btn--ghost" href="#sumber">Buka daftar sumber</a>`;
   }
+}
+
+/* ---------- Render: rute pesawat ---------- */
+function flightLink(from, to) {
+  return 'https://www.google.com/travel/flights?hl=id&q=' + encodeURIComponent(`penerbangan ${from} ke ${to}`);
+}
+function renderRoutes() {
+  const el = $('#routeBoard');
+  const trips = state.data?.routes ?? [];
+  el.hidden = state.cat !== 'pesawat' || !trips.length;
+  if (el.hidden) return;
+  el.innerHTML = trips.map((t) => `
+    <section class="route__trip" aria-label="Rute ${esc(t.name)}">
+      <h2 class="route__name">${esc(t.name)}</h2>
+      <ol class="route__legs">${t.legs.map((l) => `
+        <li class="route__leg">
+          <p class="route__iata"><span class="flap">${esc(l.from)}</span><span class="route__arrow" aria-hidden="true">ke</span><span class="flap">${esc(l.to)}</span></p>
+          <div class="route__info">
+            <p class="route__city">${esc(l.fromCity)} ke ${esc(l.toCity)} · ${l.direct ? 'langsung' : l.transit ? 'transit ' + esc(l.transit) : 'cek transit'}</p>
+            <p class="route__air">${l.airlines?.length ? esc(l.airlines.join(', ')) : 'Maskapai belum terkonfirmasi'}</p>
+            ${l.note ? `<p class="route__note">${esc(l.note)}</p>` : ''}
+            <p class="route__links">
+              <a href="${flightLink(l.fromCity, l.toCity)}" target="_blank" rel="noopener noreferrer">Cek jadwal &amp; harga</a>
+              ${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">Sumber info rute</a>` : ''}
+            </p>
+          </div>
+        </li>`).join('')}
+      </ol>
+    </section>`).join('');
 }
 
 /* ---------- Render: pantau ---------- */

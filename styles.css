@@ -250,7 +250,7 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 
 /* Sumber */
 .sources { display: grid; gap: 28px; }
-@media (min-width: 720px) { .sources { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 720px) { .sources { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); } }
 .src h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font: 700 1.3rem var(--f-display); }
 .src ul { list-style: none; padding: 0; margin: 0; border-top: 3px solid var(--ink); }
 .src li { border-bottom: 1px solid var(--line); }
@@ -318,3 +318,20 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .toast.is-on { opacity: 1; }
 @media (min-width: 900px) { .toast { bottom: 24px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Papan rute pesawat: satu baris per kaki perjalanan, kode bandara di ubin flap */
+.route { padding: 16px 0 8px; border-bottom: 3px solid var(--ink); }
+.route__trip + .route__trip { margin-top: 20px; }
+.route__name { font: 700 1.3rem/1.2 var(--f-display); margin: 0 0 10px; }
+.route__legs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.route__leg { display: grid; gap: 8px; padding: 12px; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r-md); }
+@media (min-width: 720px) { .route__leg { grid-template-columns: 210px 1fr; align-items: start; } }
+.route__iata { display: flex; align-items: center; gap: 8px; margin: 0; }
+.route__iata .flap { font-size: 1.05rem; min-width: 3.4em; height: 2em; }
+.route__arrow { color: var(--muted); font-size: .85rem; }
+.route__info p { margin: 0; }
+.route__city { font-weight: 600; }
+.route__air { color: var(--muted); }
+.route__note { font-size: .92rem; margin-top: 4px !important; }
+.route__links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px !important; }
+.route__links a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>amrihek · Papan Promo</title>
-  <meta name="description" content="Papan pantau promo tiket kereta, bus, dan makanan dari berbagai aplikasi.">
+  <meta name="description" content="Papan pantau promo tiket pesawat, kereta, bus, dan makanan dari berbagai aplikasi.">
   <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#101214" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="manifest.webmanifest">
@@ -73,6 +73,7 @@
       <div class="controls">
         <div class="seg" role="radiogroup" aria-label="Kategori">
           <button type="button" role="radio" class="seg__btn" data-cat="all" aria-checked="true">Semua</button>
+          <button type="button" role="radio" class="seg__btn" data-cat="pesawat" aria-checked="false"><span class="flap flap--xs">PSW</span>Pesawat</button>
           <button type="button" role="radio" class="seg__btn" data-cat="kereta" aria-checked="false"><span class="flap flap--xs">KA</span>Kereta</button>
           <button type="button" role="radio" class="seg__btn" data-cat="bus" aria-checked="false"><span class="flap flap--xs">BUS</span>Bus</button>
           <button type="button" role="radio" class="seg__btn" data-cat="makanan" aria-checked="false"><span class="flap flap--xs">MKN</span>Makanan</button>
@@ -102,6 +103,7 @@
         <div class="board__cols" aria-hidden="true">
           <span>Jalur</span><span>Aplikasi &amp; promo</span><span>Potongan</span><span>Berlaku s/d</span><span>Status</span>
         </div>
+        <div class="route" id="routeBoard" hidden></div>
         <ol class="rows" id="rows"></ol>
         <div class="state" id="boardState"></div>
       </div>
@@ -173,6 +175,7 @@
       <label class="field">
         <span>Kategori</span>
         <select name="category" required>
+          <option value="pesawat">Pesawat</option>
           <option value="kereta">Kereta</option>
           <option value="bus">Bus</option>
           <option value="makanan">Makanan</option>

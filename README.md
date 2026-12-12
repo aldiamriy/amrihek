@@ -1,6 +1,8 @@
 # amrihek · Papan Promo
 
-PWA untuk memantau promo tiket kereta, bus, dan makanan dari berbagai aplikasi.
+PWA untuk memantau promo tiket pesawat, kereta, bus, dan makanan dari berbagai aplikasi.
+
+Alamat online: https://aldiamriy.github.io/amrihek/
 
 ## Menjalankan di komputer
 
@@ -21,7 +23,7 @@ Semua promo ada di `data/promos.json`. Setiap promo:
 | Kolom | Isi |
 |---|---|
 | `id` | Unik dan tetap. Id baru = ditandai "Baru" dan memicu notifikasi bagi yang mengikuti aplikasinya. |
-| `category` | `kereta`, `bus`, atau `makanan` |
+| `category` | `pesawat`, `kereta`, `bus`, atau `makanan` |
 | `app`, `title`, `detail` | Nama aplikasi, judul, syarat singkat |
 | `code`, `discount`, `minSpend` | `null` bila tidak ada |
 | `validUntil` | `YYYY-MM-DD`, atau `null` bila tidak dicantumkan |
@@ -29,7 +31,9 @@ Semua promo ada di `data/promos.json`. Setiap promo:
 | `verified` | `true` hanya bila dicek dari sumber resmi atau media yang terbit baru-baru ini |
 | `addedAt` | Tanggal promo masuk papan |
 
-Ubah juga `updated` di bagian atas. Aplikasi mengambil berkas ini lewat jaringan lebih dulu, jadi perubahan langsung terlihat saat online.
+Ubah juga `updated` di bagian atas. Rute pesawat yang dipantau ada di `routes` (nama rute dan tiap kaki: kode bandara, kota, maskapai, langsung atau transit, catatan, sumber); papan rute muncul saat filter Pesawat dipilih.
+
+Setelah mengubah berkas, `git commit` lalu `git push`: GitHub Pages memperbarui situs dalam 1 sampai 2 menit. Aplikasi mengambil berkas ini lewat jaringan lebih dulu, jadi perubahan langsung terlihat saat online.
 
 Promo yang Anda catat sendiri lewat tombol **Catat promo baru** disimpan di perangkat (localStorage), tidak ikut ke berkas ini.
 
