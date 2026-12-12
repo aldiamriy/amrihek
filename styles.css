@@ -127,6 +127,8 @@ a { color: inherit; }
   transition: background-color .12s, border-color .12s;
 }
 .btn--primary { background: var(--ink); color: var(--paper); }
+.btn--sm { padding: 0 14px; font-size: .92rem; }
+.btn:disabled { opacity: .6; cursor: progress; }
 .btn--primary:hover { background: var(--muted); }
 .btn--ghost { border-color: var(--line); }
 .btn--ghost:hover { background: var(--surface); border-color: var(--muted); }
@@ -215,6 +217,20 @@ main { padding: var(--gap); outline: none; }
 .select select {
   min-height: 44px; padding: 0 12px; border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--surface);
 }
+/* Di HP: pencarian satu baris penuh, lalu urutan dan dua saringan muat dalam satu baris, supaya promo pertama terlihat lebih cepat. */
+@media (max-width: 560px) {
+  .board-head { flex-wrap: nowrap; align-items: flex-start; }
+  .board-head .btn--sm { flex: none; margin-top: 4px; }
+  .controls__row { gap: 8px; }
+  .controls__row .search { flex-basis: 100%; }
+  .controls__row .select select { padding: 0 8px; font-size: .9rem; max-width: 9.5rem; }
+  .controls__row .chip { padding: 0 12px; font-size: .9rem; }
+  /* Kotak centang kecil disembunyikan: chip yang aktif sudah berubah gelap, jadi statusnya tetap terlihat. */
+  .controls__row .chip__mark { display: none; }
+  .controls__row .select select { max-width: 8.5rem; }
+  .sm-hide { display: none; }
+}
+.board-foot { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; margin-top: 16px; }
 .check { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; color: var(--muted); font-size: .92rem; }
 .check input { width: 20px; height: 20px; accent-color: var(--ink); }
 

@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="stylesheet" href="styles.css?v=19">
   <script>
     (function () {
       // Kunci baru sejak tema pastel: pilihan gelap lama dibuang supaya semua mulai dari terang.
@@ -73,7 +73,7 @@
           <h1 id="papanTitle" class="board-title">Keberangkatan promo</h1>
           <p class="board-meta" id="boardMeta">Memuat data…</p>
         </div>
-        <button class="btn btn--primary" type="button" id="addBtn">Catat promo baru</button>
+        <button class="btn btn--ghost btn--sm" type="button" id="refreshBtn">Perbarui</button>
       </div>
 
       <div class="controls">
@@ -87,17 +87,13 @@
           <label class="select">
             <span class="sr">Urutkan</span>
             <select id="sort">
-              <option value="expiry">Berakhir paling dekat</option>
+              <option value="expiry">Segera berakhir</option>
               <option value="new">Terbaru masuk</option>
-              <option value="app">Nama aplikasi</option>
+              <option value="app">Nama A-Z</option>
             </select>
           </label>
           <button type="button" class="chip chip--toggle" data-toggle="board.big" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Promo besar</button>
-          <button type="button" class="chip chip--toggle" data-toggle="board.route" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Rute &amp; kota saya</button>
-          <label class="check">
-            <input type="checkbox" id="showExpired">
-            <span>Tampilkan yang sudah berakhir</span>
-          </label>
+          <button type="button" class="chip chip--toggle" data-toggle="board.route" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Rute<span class="sm-hide"> &amp; kota</span> saya</button>
         </div>
       </div>
 
@@ -111,6 +107,11 @@
         <div class="route gs" id="intlBoard" hidden></div>
         <ol class="rows" id="rows"></ol>
         <div class="state" id="boardState"></div>
+      </div>
+      <!-- Aksi jarang dipakai ditaruh di bawah daftar supaya promo pertama terlihat tanpa menggulir. -->
+      <div class="board-foot">
+        <button class="btn btn--ghost" type="button" id="expiredBtn" aria-pressed="false" hidden>Lihat promo yang sudah berakhir</button>
+        <button class="btn btn--ghost" type="button" id="addBtn">Catat promo baru</button>
       </div>
     </section>
 
@@ -254,6 +255,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=18" defer></script>
+  <script src="app.js?v=19" defer></script>
 </body>
 </html>

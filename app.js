@@ -83,6 +83,7 @@ const state = {
 
 /* ---------- Tanggal ---------- */
 const fmtDate = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+const fmtClock = new Intl.DateTimeFormat('id-ID', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Jakarta' });
 function daysLeft(iso) {
   if (!iso) return null;
   const end = new Date(iso + 'T23:59:59');
@@ -109,18 +110,26 @@ function appsList() {
   return [...new Set([...fromData, ...fromSrc])].sort((a, b) => a.localeCompare(b, 'id'));
 }
 
-async function loadData() {
+// silent = muat ulang di latar (timer, kembali ke app): tidak menampilkan kerangka memuat, cukup kabari bila ada promo baru.
+async function loadData(silent = false) {
+  if (state.loading) return;
+  state.loading = true;
   state.error = null;
-  renderBoard();
+  const before = new Set((state.data?.promos ?? []).map((p) => p.id));
+  if (!silent) renderBoard();
   try {
     const res = await fetch('data/promos.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
     state.data = await res.json();
+    state.loadedAt = Date.now();
   } catch (e) {
     state.error = e;
   }
+  state.loading = false;
   if (state.data) markNew();
   renderAll();
+  const added = before.size ? state.data.promos.filter((p) => !before.has(p.id)).length : 0;
+  if (added) toast(`${added} promo baru masuk ke papan`);
 }
 
 // Penanda "Baru" bertahan 24 jam sejak promo pertama kali terlihat, supaya tidak hilang hanya karena aplikasi sempat dibuka sebentar.
@@ -247,12 +256,20 @@ function renderBoard() {
   const updated = state.data?.updated ? fmtDate.format(new Date(state.data.updated + 'T00:00:00')) : '';
   const nNew = state.newIds.size;
   const today = all.filter((p) => daysLeft(p.validUntil) === 0).length;
+  const loaded = state.loadedAt ? fmtClock.format(new Date(state.loadedAt)) : '';
   meta.innerHTML = [
     `<strong>${active} promo berlaku</strong>`,
     nNew ? `${nNew} baru hari ini` : '',
     today ? `<span class="meta--hot">${today} berakhir hari ini</span>` : '',
     `dicek ${esc(updated)}`,
+    loaded ? `dimuat ${loaded} WIB` : '',
   ].filter(Boolean).join(' · ');
+
+  const expired = all.length - active;
+  const exBtn = $('#expiredBtn');
+  exBtn.hidden = !expired;
+  exBtn.setAttribute('aria-pressed', state.showExpired);
+  exBtn.textContent = state.showExpired ? 'Sembunyikan promo yang sudah berakhir' : `Lihat ${expired} promo yang sudah berakhir`;
 
   renderRoutes();
   renderStays();
@@ -756,7 +773,14 @@ function bind() {
   });
   $('#q').addEventListener('input', (e) => { state.q = e.target.value; renderBoard(); });
   $('#sort').addEventListener('change', (e) => { state.sort = e.target.value; renderBoard(); });
-  $('#showExpired').addEventListener('change', (e) => { state.showExpired = e.target.checked; renderBoard(); });
+  $('#expiredBtn').addEventListener('click', () => { state.showExpired = !state.showExpired; renderBoard(); });
+  $('#refreshBtn').addEventListener('click', async (e) => {
+    const b = e.currentTarget;
+    b.disabled = true; b.textContent = 'Memuat…';
+    await Promise.all([loadData(true), loadFeed()]);
+    b.disabled = false; b.textContent = 'Perbarui';
+    if (!state.error) toast('Papan dan kabar sudah terbaru');
+  });
 
   document.addEventListener('click', (e) => {
     const cp = e.target.closest('[data-copy]');
@@ -818,7 +842,9 @@ function bind() {
     renderFeed();
   }));
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && Date.now() - feed.at > FEED_EVERY) loadFeed();
+    if (document.hidden) return;
+    if (Date.now() - feed.at > FEED_EVERY) loadFeed();
+    if (Date.now() - (state.loadedAt || 0) > FEED_EVERY) loadData(true);
   });
 
   $('#themeBtn').addEventListener('click', () => {
@@ -844,7 +870,7 @@ function bind() {
     bar.hidden = navigator.onLine;
     bar.textContent = 'Offline: menampilkan data terakhir yang tersimpan.';
   };
-  addEventListener('online', () => { net(); loadData(); loadFeed(); });
+  addEventListener('online', () => { net(); loadData(true); loadFeed(); });
   addEventListener('offline', net);
   net();
 
@@ -863,7 +889,8 @@ async function start() {
   }
   await loadData();
   loadFeed();
-  setInterval(loadFeed, FEED_EVERY);
+  // Papan dan kabar dimuat ulang sendiri tiap 10 menit selama app terbuka, jadi pengguna tidak perlu menyegarkan halaman.
+  setInterval(() => { loadFeed(); loadData(true); }, FEED_EVERY);
   syncStateToSW();
   notifyOnOpen();
 }
