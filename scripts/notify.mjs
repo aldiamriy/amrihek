@@ -132,6 +132,34 @@ async function sendCallMeBot(target, key, text) {
   if (r.status !== 200) throw new Error('WA gagal');
 }
 
+// ntfy: notifikasi push ke aplikasi ntfy di HP, tanpa akun. Nama topik acak disimpan sebagai secret NTFY_TOPIC.
+// Dikirim lewat JSON supaya judul dan isi berbahasa Indonesia aman dari batas karakter header.
+async function sendNtfy(items, headline) {
+  const topic = process.env.NTFY_TOPIC;
+  const shown = items.slice(0, WA_MAX);
+  const lines = shown.map((it) => [`[${CODE[it.category] || '?'}] ${it.app ? it.app + ': ' : ''}${it.title}`,
+    [it.code && 'Kode ' + it.code, it.validUntil && 's/d ' + it.validUntil, it.route && 'Rute ' + it.route].filter(Boolean).join(' · ')].filter(Boolean).join('\n'));
+  const more = items.length - shown.length;
+  let message = lines.join('\n\n') + (more > 0 ? `\n\n+${more} lainnya` : '');
+  if (message.length > 3800) message = message.slice(0, 3780) + '\n...';
+  const payload = {
+    topic, title: 'amrihek: ' + headline, message: message || 'Pantauan aktif.',
+    click: SITE, tags: ['bell'], priority: items.some((it) => it.route || it.big) ? 4 : 3,
+    actions: [{ action: 'view', label: 'Buka papan', url: SITE }],
+  };
+  if (DRY) return console.log('--- ntfy (uji kering)\n' + JSON.stringify(payload).slice(0, 400));
+  if (!topic) return console.log('ntfy dilewati: secret NTFY_TOPIC belum diisi');
+  const r = await fetch(process.env.NTFY_SERVER || 'https://ntfy.sh', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+  console.log('ntfy:', r.status, r.ok ? 'terkirim' : (await r.text()).slice(0, 160));
+  if (!r.ok) throw new Error('ntfy gagal');
+}
+
+// Kirim ke HP lewat semua saluran yang aktif; satu saluran gagal tidak menghentikan yang lain.
+async function notifyPhone(items, headline) {
+  await sendWA(waMessage(items, headline)).catch((e) => console.log(e.message));
+  await sendNtfy(items, headline).catch((e) => console.log(e.message));
+}
+
 async function sendEmail(subject, html) {
   if (DRY) return console.log('--- Email (uji kering):', subject, html.length + ' karakter');
   const { RESEND_API_KEY: key, EMAIL_TO: to } = process.env;
@@ -160,18 +188,18 @@ async function main() {
     // Uji kirim, atau jalan pertama: jangan banjiri dengan semua isi papan, cukup kirim 5 teratas sebagai tanda pantauan aktif.
     const top = all.filter(isImportant).sort(byPrio).slice(0, 5);
     const head = TEST ? 'uji kirim, pantauan aktif' : 'pantauan aktif';
-    await sendWA(waMessage(top, head)).catch((e) => console.log(e.message));
+    await notifyPhone(top, head);
     await sendEmail('amrihek: ' + head, emailHTML(top, 'amrihek: ' + head)).catch((e) => console.log(e.message));
     state.lastEmail = now;
   } else {
     const important = fresh.filter(isImportant).sort(byPrio);
-    if (important.length) await sendWA(waMessage(important, `${important.length} promo penting baru`)).catch((e) => console.log(e.message));
+    if (important.length) await notifyPhone(important, `${important.length} promo penting baru`);
 
     // Pengingat: promo papan yang besar atau di rute Anda, berakhir besok.
     const tomorrow = new Date(now + 7 * 3600e3 + 86400e3).toISOString().slice(0, 10);
     const ending = board.filter((p) => p.validUntil === tomorrow && isImportant(p) && !state.reminded[p.id]);
     if (ending.length) {
-      await sendWA(waMessage(ending, `${ending.length} promo berakhir besok`)).catch((e) => console.log(e.message));
+      await notifyPhone(ending, `${ending.length} promo berakhir besok`);
       for (const p of ending) state.reminded[p.id] = now;
     }
 
