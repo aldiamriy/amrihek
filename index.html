@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>amrihek · Papan Promo</title>
+  <meta name="description" content="Papan pantau promo tiket kereta, bus, dan makanan dari berbagai aplikasi.">
+  <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101214" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('amrihek.theme');
+      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Lewati ke papan promo</a>
+
+  <header class="masthead">
+    <div class="masthead__brand">
+      <span class="wordmark">amrihek</span>
+      <span class="masthead__sub">Papan Promo</span>
+    </div>
+    <div class="clock" aria-label="Jam sekarang" role="timer">
+      <span class="clock__tiles" id="clock">--:--</span>
+      <span class="clock__zone">WIB</span>
+    </div>
+    <div class="masthead__actions">
+      <button class="btn btn--ghost" id="installBtn" type="button" hidden>Pasang aplikasi</button>
+      <button class="btn btn--ghost btn--icon" id="themeBtn" type="button" aria-label="Ganti tema">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9Z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="netbar" id="netbar" role="status" hidden></div>
+
+  <nav class="tabs" aria-label="Bagian aplikasi">
+    <a href="#papan" class="tabs__link" data-view="papan">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v4H3zM3 10.5h18v4H3zM3 16h18v4H3z" fill="currentColor"/></svg>
+      <span>Papan</span>
+    </a>
+    <a href="#pantau" class="tabs__link" data-view="pantau">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6Zm-2 15a2 2 0 0 0 4 0Z" fill="currentColor"/></svg>
+      <span>Pantau</span>
+      <span class="tabs__count" id="watchCount" hidden></span>
+    </a>
+    <a href="#sumber" class="tabs__link" data-view="sumber">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h10l6 6v10H4zM13 5v6h6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span>Sumber</span>
+    </a>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <!-- PAPAN -->
+    <section class="view" id="view-papan" aria-labelledby="papanTitle">
+      <div class="board-head">
+        <div>
+          <h1 id="papanTitle" class="board-title">Keberangkatan promo</h1>
+          <p class="board-meta" id="boardMeta">Memuat data…</p>
+        </div>
+        <button class="btn btn--primary" type="button" id="addBtn">Catat promo baru</button>
+      </div>
+
+      <div class="controls">
+        <div class="seg" role="radiogroup" aria-label="Kategori">
+          <button type="button" role="radio" class="seg__btn" data-cat="all" aria-checked="true">Semua</button>
+          <button type="button" role="radio" class="seg__btn" data-cat="kereta" aria-checked="false"><span class="flap flap--xs">KA</span>Kereta</button>
+          <button type="button" role="radio" class="seg__btn" data-cat="bus" aria-checked="false"><span class="flap flap--xs">BUS</span>Bus</button>
+          <button type="button" role="radio" class="seg__btn" data-cat="makanan" aria-checked="false"><span class="flap flap--xs">MKN</span>Makanan</button>
+        </div>
+        <div class="controls__row">
+          <label class="search">
+            <span class="sr">Cari promo</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2"/></svg>
+            <input type="search" id="q" placeholder="Cari aplikasi, kode, atau rute" autocomplete="off">
+          </label>
+          <label class="select">
+            <span class="sr">Urutkan</span>
+            <select id="sort">
+              <option value="expiry">Berakhir paling dekat</option>
+              <option value="new">Terbaru masuk</option>
+              <option value="app">Nama aplikasi</option>
+            </select>
+          </label>
+          <label class="check">
+            <input type="checkbox" id="showExpired">
+            <span>Tampilkan yang sudah berakhir</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="board" id="board" aria-live="polite" aria-busy="true">
+        <div class="board__cols" aria-hidden="true">
+          <span>Jalur</span><span>Aplikasi &amp; promo</span><span>Potongan</span><span>Berlaku s/d</span><span>Status</span>
+        </div>
+        <ol class="rows" id="rows"></ol>
+        <div class="state" id="boardState"></div>
+      </div>
+    </section>
+
+    <!-- PANTAU -->
+    <section class="view" id="view-pantau" aria-labelledby="pantauTitle" hidden>
+      <h1 id="pantauTitle" class="board-title">Pantauan Anda</h1>
+
+      <div class="alerts" id="alertsPanel">
+        <div class="alerts__text">
+          <h2 class="h2">Notifikasi</h2>
+          <p id="notifStatus">Dapatkan pemberitahuan saat ada promo baru dari aplikasi yang Anda ikuti, dan saat promo tersimpan tinggal 3 hari.</p>
+        </div>
+        <button class="btn btn--primary" type="button" id="notifBtn">Nyalakan notifikasi</button>
+      </div>
+
+      <h2 class="h2">Aplikasi yang diikuti</h2>
+      <p class="hint">Semua aplikasi diikuti, termasuk yang baru masuk papan. Promo baru dari aplikasi yang diikuti ditandai <span class="tag tag--new">Baru</span> dan dikirim sebagai notifikasi. Ketuk untuk berhenti mengikuti.</p>
+      <div class="follow" id="followList"></div>
+
+      <h2 class="h2">Promo tersimpan</h2>
+      <ol class="rows" id="savedRows"></ol>
+      <div class="state" id="savedState"></div>
+    </section>
+
+    <!-- SUMBER -->
+    <section class="view" id="view-sumber" aria-labelledby="sumberTitle" hidden>
+      <h1 id="sumberTitle" class="board-title">Halaman promo resmi</h1>
+      <p class="hint">Promo berubah cepat. Buka halaman resmi ini untuk mengecek yang belum masuk papan, lalu catat dengan tombol "Catat promo baru".</p>
+      <div class="sources" id="sources"></div>
+    </section>
+  </main>
+
+  <!-- DETAIL -->
+  <dialog class="sheet" id="detail" aria-labelledby="dTitle">
+    <form method="dialog" class="sheet__close"><button class="btn btn--ghost btn--icon" aria-label="Tutup">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2"/></svg>
+    </button></form>
+    <div class="ticket">
+      <div class="ticket__main">
+        <p class="ticket__app"><span class="flap" id="dFlap"></span><span id="dApp"></span></p>
+        <h2 class="ticket__title" id="dTitle"></h2>
+        <p class="ticket__detail" id="dDetail"></p>
+        <dl class="facts" id="dFacts"></dl>
+        <p class="ticket__trust" id="dTrust"></p>
+      </div>
+      <div class="ticket__stub" id="dStub">
+        <span class="ticket__stub-label">Kode promo</span>
+        <code class="ticket__code" id="dCode"></code>
+        <button class="btn btn--primary" type="button" id="dCopy">Salin kode</button>
+      </div>
+    </div>
+    <div class="sheet__actions">
+      <a class="btn btn--primary" id="dLink" target="_blank" rel="noopener noreferrer"></a>
+      <button class="btn btn--ghost" type="button" id="dSave"></button>
+      <button class="btn btn--danger" type="button" id="dDelete" hidden>Hapus catatan ini</button>
+    </div>
+  </dialog>
+
+  <!-- TAMBAH -->
+  <dialog class="sheet" id="addDlg" aria-labelledby="addTitle">
+    <form method="dialog" class="sheet__close"><button class="btn btn--ghost btn--icon" aria-label="Tutup">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2"/></svg>
+    </button></form>
+    <h2 class="board-title" id="addTitle">Catat promo baru</h2>
+    <p class="hint">Tersimpan hanya di perangkat ini.</p>
+    <form class="form" id="addForm" novalidate>
+      <label class="field">
+        <span>Kategori</span>
+        <select name="category" required>
+          <option value="kereta">Kereta</option>
+          <option value="bus">Bus</option>
+          <option value="makanan">Makanan</option>
+        </select>
+      </label>
+      <label class="field">
+        <span>Aplikasi</span>
+        <input name="app" required list="appList" placeholder="Nama aplikasi">
+        <datalist id="appList"></datalist>
+        <small class="field__err" data-for="app">Isi nama aplikasinya.</small>
+      </label>
+      <label class="field field--wide">
+        <span>Judul promo</span>
+        <input name="title" required placeholder="Contoh tulisan di banner promo">
+        <small class="field__err" data-for="title">Isi judul promonya.</small>
+      </label>
+      <label class="field">
+        <span>Potongan</span>
+        <input name="discount" placeholder="Diskon atau cashback">
+      </label>
+      <label class="field">
+        <span>Kode promo</span>
+        <input name="code" autocapitalize="characters" placeholder="Kosongkan bila tanpa kode">
+      </label>
+      <label class="field">
+        <span>Berlaku sampai</span>
+        <input name="validUntil" type="date">
+      </label>
+      <label class="field">
+        <span>Tautan sumber</span>
+        <input name="url" type="url" placeholder="https://">
+        <small class="field__err" data-for="url">Tautan harus diawali https://</small>
+      </label>
+      <label class="field field--wide">
+        <span>Catatan syarat</span>
+        <textarea name="detail" rows="2" placeholder="Minimal transaksi, hari berlaku, metode bayar"></textarea>
+      </label>
+      <div class="form__actions">
+        <button class="btn btn--primary" type="submit">Simpan ke papan</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

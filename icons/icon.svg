@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Placeholder ikon: ubin flap dengan huruf "a". Ganti bila logo resmi tersedia. -->
+  <rect width="512" height="512" rx="96" fill="#17191C"/>
+  <rect x="0" y="436" width="512" height="28" fill="#F5B800"/>
+  <text x="256" y="330" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="300" fill="#F5B800">a</text>
+  <rect x="64" y="238" width="384" height="8" fill="#2E3238"/>
+</svg>
