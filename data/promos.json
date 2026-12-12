@@ -13,7 +13,13 @@
       "validUntil": "2027-01-10",
       "url": "https://news.ddtc.co.id/berita/nasional/1823452/resmi-pemerintah-kembali-tanggung-ppn-tiket-pesawat-saat-libur-nataru",
       "verified": true,
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "routes": [
+        "DPS-MKQ",
+        "MKQ-DPS",
+        "DPS-YIA",
+        "MKQ-DJJ"
+      ]
     },
     {
       "id": "traveloka-1212-flight-2026",
@@ -69,7 +75,12 @@
       "validUntil": "2026-12-31",
       "url": "https://www.bloombergtechnoz.com/detail-news/129122/pesan-tiket-dan-hotel-manfaatkan-promo-bri-hingga-rp450-000/2",
       "verified": true,
-      "addedAt": "2026-12-12"
+      "addedAt": "2026-12-12",
+      "routes": [
+        "DPS-MKQ",
+        "MKQ-DPS",
+        "DPS-YIA"
+      ]
     },
     {
       "id": "traveloka-cimb-payday-2026",
@@ -602,6 +613,393 @@
       "url": "https://www.cititrans.co.id/en/promo/hemat-nyaman-naik-shuttle-bandara-ahmad-yani-salatiga-mulai-rp70-ribuan",
       "verified": false,
       "addedAt": "2026-12-12"
+    },
+    {
+      "id": "garuda-bri-deals-sabtu-2026",
+      "category": "pesawat",
+      "app": "Garuda Indonesia",
+      "title": "BRI Deals Garuda tiap Sabtu",
+      "detail": "Kartu Debit BRI, hanya hari Sabtu (12, 19, 26 Des 2026): potongan Rp300.000 (min Rp5 juta), Rp800.000 (min Rp10 juta), atau Rp2 juta (min Rp20 juta, khusus BRI Prioritas/Private). Rute domestik dan internasional, cocok untuk Garuda Denpasar ke Yogyakarta atau ke Merauke via Jayapura.",
+      "code": "BRIDEALS",
+      "discount": "Rp300.000 s.d. Rp2 juta",
+      "minSpend": "Rp5.000.000",
+      "validUntil": "2026-12-26",
+      "url": "https://www.suara.com/bri/2026/10/11/153357/bri-dan-garuda-indonesia-gelar-promo-perjalanan-eksklusif-hingga-akhir-2026",
+      "verified": true,
+      "routes": [
+        "DPS-MKQ",
+        "MKQ-DPS",
+        "DPS-YIA"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "injourney-psc-50-nataru-2026",
+      "category": "pesawat",
+      "app": "InJourney Airports",
+      "title": "Diskon PSC 50% di 36 bandara",
+      "detail": "Potongan 50% Passenger Service Charge rute domestik, beli 20 Okt 2026 sampai 10 Jan 2027, terbang 22 Des 2026 sampai 10 Jan 2027. Cek rincian harga untuk Ngurah Rai dan YIA; Mopah Merauke belum terkonfirmasi.",
+      "code": null,
+      "discount": "50% PSC",
+      "minSpend": null,
+      "validUntil": "2027-01-10",
+      "url": "https://www.antaranews.com/berita/5812871/injourney-berlakukan-potongan-tarif-jasa-bandara-pada-nataru",
+      "verified": true,
+      "routes": [
+        "DPS-MKQ",
+        "DPS-YIA"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "shopeefood-spaylater-13des-2026",
+      "category": "makanan",
+      "app": "ShopeeFood",
+      "title": "SPayLater Day diskon hingga 100%",
+      "detail": "13 Des 2026, semua restoran dengan pembayaran ShopeePay, jam 11.00, 12.00, 15.00, 18.00, dan 19.00.",
+      "code": null,
+      "discount": "Diskon hingga 100%",
+      "minSpend": null,
+      "validUntil": "2026-12-13",
+      "url": "https://www.merdeka.com/gaya/read/8352601/shopeefood-promo-1212-birthday-deals-tawarkan-menu-seharga-rp12-dan-gratis-ongkir",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "shopeefood-day-20-22des-2026",
+      "category": "makanan",
+      "app": "ShopeeFood",
+      "title": "ShopeeFood Day: menu mulai Rp1",
+      "detail": "20 sampai 22 Des 2026: menu mulai Rp1 di merchant seperti Mie Gacoan dan Republik Kebab Premium, diskon hingga 100% plus Gratis Ongkir XTRA.",
+      "code": null,
+      "discount": "Diskon hingga 100%",
+      "minSpend": null,
+      "validUntil": "2026-12-22",
+      "url": "https://www.merdeka.com/gaya/read/8352601/shopeefood-promo-1212-birthday-deals-tawarkan-menu-seharga-rp12-dan-gratis-ongkir",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "shopeefood-gajian-25-27des-2026",
+      "category": "makanan",
+      "app": "ShopeeFood",
+      "title": "Gajian Makan Murah: flash sale Rp1, diskon 90%",
+      "detail": "25 sampai 27 Des 2026, tiga kali sehari.",
+      "code": null,
+      "discount": "Diskon hingga 90%",
+      "minSpend": null,
+      "validUntil": "2026-12-27",
+      "url": "https://www.merdeka.com/gaya/read/8352601/shopeefood-promo-1212-birthday-deals-tawarkan-menu-seharga-rp12-dan-gratis-ongkir",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "shopeefood-rp100-28-30des-2026",
+      "category": "makanan",
+      "app": "ShopeeFood",
+      "title": "Menu Rp100 Domino's dan Hangry",
+      "detail": "28 Des 2026 menu Rp100 di Domino's Pizza, 29 sampai 30 Des 2026 menu Rp100 di Hangry.",
+      "code": null,
+      "discount": "Menu Rp100 (hampir gratis)",
+      "minSpend": null,
+      "validUntil": "2026-12-30",
+      "url": "https://www.merdeka.com/gaya/read/8352601/shopeefood-promo-1212-birthday-deals-tawarkan-menu-seharga-rp12-dan-gratis-ongkir",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "grabfood-yukgrab",
+      "category": "makanan",
+      "app": "GrabFood",
+      "title": "YUKGRAB diskon 50% pengguna baru",
+      "detail": "Diskon hingga 50% maksimal Rp15.000, umumnya untuk pengguna baru. Sumber blog harian, masa berlaku tidak disebut.",
+      "code": "YUKGRAB",
+      "discount": "50% maks Rp15.000",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://www.romisaputra.com/2026/12/kode-promo-gojek-dan-grab-jumat-11-desember-2026.html",
+      "verified": false,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "kopi-kenangan-bca-diskon-rabu",
+      "category": "minuman",
+      "app": "Kopi Kenangan",
+      "title": "Diskon 25% Kopi Kenangan tiap Rabu pakai BCA",
+      "detail": "Diskon 25% setiap hari Rabu, maksimal potongan Rp12.500, minimal transaksi Rp50.000, bayar QRIS lewat myBCA, BCA mobile, atau Sakuku. Berlaku 1 transaksi per akun per bulan dan tidak berlaku di gerai bandara, bank lounge, dan Stasiun KCJB Halim.",
+      "code": null,
+      "discount": "25% (maks Rp12.500)",
+      "minSpend": "Rp50.000",
+      "validUntil": "2026-12-31",
+      "url": "https://promo.bca.co.id/id/all/2025/02/03/01/53/kopi-kenangan",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "kopi-kenangan-bca-beli1-dapat2",
+      "category": "minuman",
+      "app": "Kopi Kenangan",
+      "title": "Beli 1 Dapat 2 Kopi Kenangan tanggal 25-27 pakai BCA",
+      "detail": "Beli Es Kopi Kenangan Mantan, Oatside Latte, atau Caramel Macchiato Regular, gratis 1 Es Americano atau Kenangan Milk Tea Regular. Berlaku tanggal 25-27 setiap bulan dengan QRIS myBCA, BCA mobile, atau Sakuku.",
+      "code": null,
+      "discount": "Beli 1 gratis 1",
+      "minSpend": null,
+      "validUntil": "2026-12-27",
+      "url": "https://promo.bca.co.id/id/all/2025/02/03/01/53/kopi-kenangan",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "kopi-kenangan-yup-cashback-50",
+      "category": "minuman",
+      "app": "Kopi Kenangan x Yup",
+      "title": "Cashback 50% Kopi Kenangan pakai QRIS Yup",
+      "detail": "Pengguna Yup dapat cashback 50% hingga Rp12.500 saat bayar QRIS Yup. Pengguna baru bisa beli 7 minuman favorit masing-masing Rp1.000 dengan kode voucher YUPKOPKEN.",
+      "code": "YUPKOPKEN",
+      "discount": "Cashback 50% (maks Rp12.500)",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://momsmoney.kontan.co.id/news/promo-kopi-kenangan-x-yup-2026-beli-kopi-rp-1000-ada-cashback-hingga-50",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "kopi-kenangan-danamon-cashback-50",
+      "category": "minuman",
+      "app": "Kopi Kenangan x D-Bank PRO",
+      "title": "Cashback 50% Kopi Kenangan pakai D-Bank PRO",
+      "detail": "Cashback 50% hingga Rp20.000 saat bayar dengan QRIS D-Bank PRO (Danamon) di gerai Kopi Kenangan yang berpartisipasi.",
+      "code": null,
+      "discount": "Cashback 50% (maks Rp20.000)",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://momsmoney.kontan.co.id/news/promo-kopi-kenangan-x-yup-2026-beli-kopi-rp-1000-ada-cashback-hingga-50",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "point-coffee-spaylater-60",
+      "category": "minuman",
+      "app": "Point Coffee x SPayLater",
+      "title": "Diskon 60% Palm Sugar Latte Point Coffee pakai SPayLater",
+      "detail": "Palm Sugar Latte cukup bayar Rp10.000 dari harga Rp25.000 dengan pembayaran QRIS SPayLater.",
+      "code": null,
+      "discount": "60%",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://momsmoney.kontan.co.id/news/cek-promo-point-coffee-november-2026-ada-diskon-spaylater-60-bundling-hemat",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "shopeepay-1212-pasti-cashback",
+      "category": "minuman",
+      "app": "ShopeePay",
+      "title": "Pasti Cashback hingga Rp100.000 bayar QRIS ShopeePay",
+      "detail": "Kampanye ShopeePay 12.12 (6-13 Des 2026): cashback hingga Rp100.000 untuk pembayaran merchant termasuk kedai kopi via QRIS, plus War Flash Sale voucher Rp1 tiga sesi per hari. Cashback masuk sebagai saldo ShopeePay.",
+      "code": null,
+      "discount": "Cashback hingga Rp100.000",
+      "minSpend": null,
+      "validUntil": "2026-12-13",
+      "url": "https://www.indotelko.com/amp/read/1796683485/harbolnas-1212-shopeepay-jajan-hokben-dan-chatime-cuma-rp10-ribu",
+      "verified": false,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "starbucks-bca-weekend-tall",
+      "category": "minuman",
+      "app": "Starbucks Indonesia",
+      "title": "Gratis 1 minuman Tall Starbucks tiap akhir pekan pakai BCA",
+      "detail": "Gratis 1 minuman Tall setiap Sabtu dan Minggu dengan transaksi makanan dan minuman minimal Rp100.000 via QRIS myBCA, BCA mobile, Sakuku, atau Kartu Kredit BCA. Tidak berlaku untuk Reserve, manual brew, dan minuman harga spesial.",
+      "code": null,
+      "discount": "Gratis 1 Tall",
+      "minSpend": "Rp100.000",
+      "validUntil": "2026-12-27",
+      "url": "https://promo.bca.co.id/en/all/2026/03/06/05/Starbucks",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "tokopedia-tiktok-promo-guncang-1212",
+      "category": "barang",
+      "app": "Tokopedia & TikTok Shop",
+      "title": "Promo Guncang 12.12: voucher hingga 99%",
+      "detail": "TikTok Shop Wrapped memberi voucher diskon hingga 99% dengan potongan maksimal Rp1,2 juta, plus Raining Gift diskon 99% tiap 10 menit pukul 00.00-01.00. Tokopedia menebar hadiah lewat Free Order War dan Toped Emas Grand Prize Mission.",
+      "code": null,
+      "discount": "Hingga 99% (maks Rp1,2 juta)",
+      "minSpend": null,
+      "validUntil": "2026-12-12",
+      "url": "https://industri.kontan.co.id/news/tokopedia-dan-tiktok-shop-genjot-transaksi-harbolnas-lewat-promo-guncang-1212",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "shopee-1212-birthday-sale-2026",
+      "category": "barang",
+      "app": "Shopee",
+      "title": "Shopee 12.12 Birthday Sale: voucher diskon 100%",
+      "detail": "Voucher diskon 100% diklaim dengan memilih tanggal ulang tahun di halaman kampanye dan dipakai pada 12 Desember 2026.",
+      "code": null,
+      "discount": "Voucher diskon 100%",
+      "minSpend": null,
+      "validUntil": "2026-12-12",
+      "url": "https://koran-jakarta.com/2026-11-28/promo-akhir-tahun-shopee-hadirkan-lagi-1212-birthday-sale",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "blibli-histeria-1212-puncak",
+      "category": "barang",
+      "app": "Blibli",
+      "title": "Puncak Histeria 12.12 Blibli diskon hingga Rp3 juta",
+      "detail": "Puncak 10-12 Desember 2026: potongan hingga Rp3 juta untuk produk pilihan, Voucher Rush Hour hingga 50%, dan harga Rp12.000 untuk produk tertentu seperti smartphone dan TWS.",
+      "code": null,
+      "discount": "Hingga Rp3.000.000",
+      "minSpend": null,
+      "validUntil": "2026-12-12",
+      "url": "https://www.industry.co.id/read/160329/blibli-gelar-histeria-1212-tebar-diskon-hingga-rp3-juta",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "blibli-rewards-hunt-akhir-tahun",
+      "category": "barang",
+      "app": "Blibli",
+      "title": "Rewards Hunt Misi Akhir Tahun hingga 175.000 poin",
+      "detail": "Kumpulkan hingga 175.000 Blibli Tiket Points dengan misi transaksi di Blibli, tiket.com, Ranch Market, dan Dekoruma. Kartu Kredit Blibli Tiket BCA Mastercard dapat dua kali rewards untuk transaksi tertentu.",
+      "code": null,
+      "discount": "Hingga 175.000 poin",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://industri.kontan.co.id/news/blibli-bidik-transaksi-akhir-tahun-lewat-promo-histeria-1212",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "cimb-tokopedia-payday-desember",
+      "category": "barang",
+      "app": "Tokopedia",
+      "title": "Diskon 10% hingga Rp250.000 di Tokopedia pakai CIMB Niaga",
+      "detail": "Kartu kredit CIMB Niaga Mastercard: diskon 10% maksimal Rp250.000, minimal transaksi Rp1.500.000, tanggal 25 sampai akhir bulan pukul 10.00-23.59 WIB, kuota 200 transaksi pertama per bulan. Hanya Power Shop dan Official Store.",
+      "code": "CIMBCCPAYDAY",
+      "discount": "10% (maks Rp250.000)",
+      "minSpend": "Rp1.500.000",
+      "validUntil": "2026-12-31",
+      "url": "https://www.cimbniaga.co.id/id/personal/promo/promo-detail.PRM-151026-00001",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "cimb-blibli-payday-desember",
+      "category": "barang",
+      "app": "Blibli",
+      "title": "Diskon 10% hingga Rp250.000 di Blibli pakai CIMB Niaga",
+      "detail": "Kartu kredit CIMB Niaga Mastercard: diskon 10% maksimal Rp250.000, minimal transaksi Rp1.500.000, 25-31 Desember 2026, 200 transaksi pertama. Shopee punya skema sama tanpa kode.",
+      "code": "BPD12-CIMB",
+      "discount": "10% (maks Rp250.000)",
+      "minSpend": "Rp1.500.000",
+      "validUntil": "2026-12-31",
+      "url": "https://www.cimbniaga.co.id/id/personal/promo/promo-detail.PRM-151026-00001",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "indomaret-1212-beli1-gratis1",
+      "category": "barang",
+      "app": "Indomaret",
+      "title": "Promo 12.12 Indomaret Beli 1 Gratis 1",
+      "detail": "Beli 1 Gratis 1 untuk produk seperti Lay's 64g, Shin Ramyun, Kobe Mie Goreng, Extra Joss, Tropicana Slim Collagen, Me-O, serta Beli 2 Gratis 1 untuk Magnum dan Soyjoy. Di toko Indomaret dan Klik Indomaret 11-13 Desember 2026.",
+      "code": null,
+      "discount": "Beli 1 gratis 1",
+      "minSpend": null,
+      "validUntil": "2026-12-13",
+      "url": "https://momsmoney.kontan.co.id/news/promo-1212-indomaret-11-13-desember-2026-beli-1-gratis-1-lays-tropicana-collagen",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "electronic-city-maybank-400rb",
+      "category": "barang",
+      "app": "Electronic City",
+      "title": "Diskon Rp400.000 + cicilan 0% di Electronic City pakai Maybank",
+      "detail": "Kartu kredit Maybank: potongan Rp400.000 minimal transaksi Rp8.000.000 dan cicilan 0% 3, 6, 12, atau 24 bulan. Kuota 75 pemegang kartu pertama setiap bulan.",
+      "code": null,
+      "discount": "Rp400.000",
+      "minSpend": "Rp8.000.000",
+      "validUntil": "2027-02-28",
+      "url": "https://www.maybank.co.id/en/Promotion/CreditCard/2026/04/06/06/46/Electronic-City",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "jakarta-premium-outlets-year-end-sale",
+      "category": "pakaian",
+      "app": "Jakarta Premium Outlets",
+      "title": "Year End Sale diskon hingga 80%",
+      "detail": "18-27 Desember 2026, diskon hingga 80% untuk fashion, aksesori, dan lifestyle (antara lain Michael Kors, Tory Burch, MLB, Asics). Midnight Sale 18-20 Desember buka 10.00-00.00 WIB.",
+      "code": null,
+      "discount": "Hingga 80%",
+      "minSpend": null,
+      "validUntil": "2026-12-27",
+      "url": "https://www.industry.co.id/read/160050/jakarta-premium-outlets-gelar-year-end-sale-2026-diskon-hingga-80-persen",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "zalora-cimb-payday-desember",
+      "category": "pakaian",
+      "app": "Zalora",
+      "title": "Diskon 10% Zalora pakai CIMB Niaga",
+      "detail": "Kartu kredit CIMB Niaga Mastercard: diskon 10% maksimal Rp120.000 untuk semua produk, minimal transaksi Rp1.100.000, 25-31 Desember 2026, 150 transaksi pertama, pembayaran penuh.",
+      "code": "CIMBDES26",
+      "discount": "10% (maks Rp120.000)",
+      "minSpend": "Rp1.100.000",
+      "validUntil": "2026-12-31",
+      "url": "https://www.cimbniaga.co.id/id/personal/promo/promo-detail.PRM-151026-00001",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "zalora-bni-jumat",
+      "category": "pakaian",
+      "app": "Zalora",
+      "title": "Diskon 10% Zalora tiap Jumat pakai BNI",
+      "detail": "Kartu kredit BNI Visa Signature: diskon 10% maksimal Rp200.000 tiap Jumat, minimal transaksi Rp1.500.000, di aplikasi dan web. Kuota 17 transaksi pertama per hari, 1 kali per pengguna.",
+      "code": "BNIJMT4",
+      "discount": "10% (maks Rp200.000)",
+      "minSpend": "Rp1.500.000",
+      "validUntil": "2026-12-25",
+      "url": "https://bniexperience.bni.co.id/promo/detail/dapatkan-diskon-hingga-rp250000-di-zalora-indonesia-jvgpcw",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "hm-bca-voucher-senin",
+      "category": "pakaian",
+      "app": "H&M",
+      "title": "Voucher Rp50.000 di H&M tiap Senin pakai BCA",
+      "detail": "Belanja minimal Rp500.000 tiap Senin dengan Kartu Debit atau Kredit BCA dapat voucher Rp50.000, berlaku 6 bulan untuk produk harga normal dengan minimal transaksi Rp100.000.",
+      "code": null,
+      "discount": "Voucher Rp50.000",
+      "minSpend": "Rp500.000",
+      "validUntil": "2026-12-28",
+      "url": "https://promo.bca.co.id/en/all/2025/11/21/18/HnM",
+      "verified": true,
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "zalora-fashion-sale-80",
+      "category": "pakaian",
+      "app": "Zalora",
+      "title": "Fashion Sale Zalora diskon hingga 80%",
+      "detail": "Halaman sale resmi Zalora menampilkan diskon fashion hingga 80%. Tanggal, kode, dan minimum belanja tidak dicantumkan.",
+      "code": null,
+      "discount": "Hingga 80%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://www.zalora.co.id/c/sale",
+      "verified": false,
+      "addedAt": "2026-12-12"
     }
   ],
   "sources": [
@@ -729,25 +1127,130 @@
       "category": "bus",
       "app": "Juragan 99 Trans",
       "url": "https://juragan99trans.com/"
+    },
+    {
+      "category": "minuman",
+      "app": "Kopi Kenangan",
+      "url": "https://kenanganglobal.com/id/"
+    },
+    {
+      "category": "minuman",
+      "app": "Fore Coffee",
+      "url": "https://fore.coffee/id/beranda-3/"
+    },
+    {
+      "category": "minuman",
+      "app": "Promo BCA: Kopi Kenangan",
+      "url": "https://promo.bca.co.id/id/all/2025/02/03/01/53/kopi-kenangan"
+    },
+    {
+      "category": "minuman",
+      "app": "Promo BCA: Starbucks",
+      "url": "https://promo.bca.co.id/en/all/2026/03/06/05/Starbucks"
+    },
+    {
+      "category": "barang",
+      "app": "Lazada",
+      "url": "https://www.lazada.co.id/"
+    },
+    {
+      "category": "barang",
+      "app": "Promo CIMB Niaga: e-commerce",
+      "url": "https://www.cimbniaga.co.id/id/personal/promo/promo-detail.PRM-151026-00001"
+    },
+    {
+      "category": "barang",
+      "app": "Promo Maybank: Electronic City",
+      "url": "https://www.maybank.co.id/en/Promotion/CreditCard/2026/04/06/06/46/Electronic-City"
+    },
+    {
+      "category": "pakaian",
+      "app": "Zalora",
+      "url": "https://www.zalora.co.id/c/sale"
+    },
+    {
+      "category": "pakaian",
+      "app": "Promo BNI: Zalora",
+      "url": "https://bniexperience.bni.co.id/promo/detail/dapatkan-diskon-hingga-rp250000-di-zalora-indonesia-jvgpcw"
+    },
+    {
+      "category": "pakaian",
+      "app": "Promo BCA: H&M",
+      "url": "https://promo.bca.co.id/en/all/2025/11/21/18/HnM"
     }
   ],
   "routes": [
     {
-      "name": "Bali → Merauke → Jayapura",
+      "name": "Bali → Merauke",
       "legs": [
         {
           "from": "DPS",
-          "to": "MKQ",
+          "to": "UPG",
           "fromCity": "Denpasar",
+          "toCity": "Makassar",
+          "airlines": [
+            "Lion Air",
+            "Batik Air",
+            "Citilink",
+            "Sriwijaya Air"
+          ],
+          "direct": true,
+          "transit": null,
+          "note": "Belum ada penerbangan langsung Denpasar ke Merauke. Rute penuh dengan satu transit di Makassar hanya dilayani Lion Air; maskapai lain hanya leg ini, sekitar 1 jam 25 menit (FlightConnections, diperbarui 12 Des 2026).",
+          "url": "https://www.flightconnections.com/flights-from-dps-to-mkq"
+        },
+        {
+          "from": "UPG",
+          "to": "MKQ",
+          "fromCity": "Makassar",
           "toCity": "Merauke",
           "airlines": [
             "Lion Air"
           ],
-          "direct": false,
-          "transit": "Makassar (UPG)",
-          "note": "Tidak ada penerbangan langsung. Lion Air via Makassar; Makassar ke Merauke 21 kali seminggu. Estimasi agregator Rp3,2 juta sampai Rp6 juta, sekitar 13,5 jam termasuk transit (Rome2Rio, tanpa tanggal).",
-          "url": "https://www.flightconnections.com/flights-from-dps-to-mkq"
+          "direct": true,
+          "transit": null,
+          "note": "Sekitar 3 jam 30 menit. Hasil pencarian Trip.com 12 Des 2026: Batik Air via Makassar Rp4.746.300 (22 Des), Garuda via Jayapura mulai Rp4.790.400 (13 Des, sekitar 30 jam). Harga hasil pencarian, bisa berubah.",
+          "url": "https://id.trip.com/flights/airport-dps-mkq/"
+        }
+      ]
+    },
+    {
+      "name": "Merauke → Bali",
+      "legs": [
+        {
+          "from": "MKQ",
+          "to": "UPG",
+          "fromCity": "Merauke",
+          "toCity": "Makassar",
+          "airlines": [
+            "Lion Air"
+          ],
+          "direct": true,
+          "transit": null,
+          "note": "Belum ada penerbangan langsung Merauke ke Denpasar. Contoh jadwal Lion Air berangkat 07.45 tiba Makassar 10.00 (Traveloka, 13 sampai 20 Des 2026). Alternatif: Garuda via Jayapura, sekitar 29 jam.",
+          "url": "https://www.traveloka.com/en-hk/flight/airport/MKQ"
         },
+        {
+          "from": "UPG",
+          "to": "DPS",
+          "fromCity": "Makassar",
+          "toCity": "Denpasar",
+          "airlines": [
+            "Lion Air",
+            "Batik Air",
+            "Citilink",
+            "Sriwijaya Air"
+          ],
+          "direct": true,
+          "transit": null,
+          "note": "Sekitar 1 jam 20 menit. Hasil pencarian Trip.com 12 Des 2026: sekali jalan Merauke ke Denpasar termurah Rp4.727.000 (Lion Air, 25 Des dan 1 Jan); Januari mulai Rp5.733.000.",
+          "url": "https://id.trip.com/flights/airport-mkq-dps/"
+        }
+      ]
+    },
+    {
+      "name": "Merauke → Jayapura",
+      "legs": [
         {
           "from": "MKQ",
           "to": "DJJ",
@@ -761,6 +1264,25 @@
           "transit": null,
           "note": "Penerbangan langsung sekitar 1 jam 15 menit, 11 kali seminggu. Jadwal tercatat 12 Des 2026: JT797 pukul 09.00, GA657 pukul 09.45 (FlightConnections).",
           "url": "https://www.flightconnections.com/flights-from-mkq-to-djj"
+        }
+      ]
+    },
+    {
+      "name": "Denpasar → Yogyakarta",
+      "legs": [
+        {
+          "from": "DPS",
+          "to": "YIA",
+          "fromCity": "Denpasar",
+          "toCity": "Yogyakarta",
+          "airlines": [
+            "Garuda Indonesia",
+            "Super Air Jet"
+          ],
+          "direct": true,
+          "transit": null,
+          "note": "Langsung ke bandara YIA, 28 kali seminggu, rata-rata 4 per hari (FlightConnections, 12 Des 2026). Hasil pencarian Trip.com: Desember mulai Rp995.100 (Super Air Jet, 15 Des), Januari mulai Rp981.300 (Garuda, 23 Jan). Jalur darat: bus Gunung Harta, Safari Dharma Raya, DAMRI dari Terminal Mengwi sekitar Rp395.000 sampai Rp610.000 (Moladin, 14 Apr 2026), atau KA Sri Tanjung dari Ketapang.",
+          "url": "https://www.flightconnections.com/flights-from-dps-to-yia"
         }
       ]
     }
