@@ -2224,6 +2224,40 @@
       "cities": [
         "yogyakarta"
       ]
+    },
+    {
+      "id": "holiday-inn-sanur-walkin-breakfast",
+      "category": "ayce",
+      "app": "Holiday Inn Sanur (Bali)",
+      "title": "Sarapan buffet walk-in Rp150 ribu++, termurah di Sanur",
+      "detail": "Buffet sarapan hotel yang bisa didatangi tanpa menginap, Jl. Kusuma Sari 4, Sanur. Umumnya 06.30 sampai 10.00, datang sebelum 08.00 supaya menu masih lengkap. Harga belum termasuk pajak dan servis, dicek panduan Sanur per November 2025. Pesan atau telepon dulu, kursi untuk non-tamu terbatas.",
+      "code": null,
+      "discount": "Rp150.000++/orang",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://thingstodoinsanur.com/walk-in-breakfasts-in-sanur-bali/",
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "cities": [
+        "bali"
+      ]
+    },
+    {
+      "id": "watujimbar-sanur-walkin-breakfast",
+      "category": "ayce",
+      "app": "Sanur Resort Watujimbar",
+      "title": "Sarapan buffet walk-in Rp165 ribu++, pilihan menu paling banyak",
+      "detail": "Buffet sarapan untuk umum di Jl. Danau Tamblingan 99A, Sanur, tepi pantai. Umumnya 06.30 sampai 10.00. Harga belum termasuk pajak dan servis, dicek panduan Sanur per November 2025. Pesan atau telepon dulu, kursi untuk non-tamu terbatas.",
+      "code": null,
+      "discount": "Rp165.000++/orang",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://thingstodoinsanur.com/walk-in-breakfasts-in-sanur-bali/",
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "cities": [
+        "bali"
+      ]
     }
   ],
   "sources": [
