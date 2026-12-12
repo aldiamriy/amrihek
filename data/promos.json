@@ -1613,6 +1613,91 @@
         "Bali ⇄ Luar negeri"
       ],
       "addedAt": "2026-12-12"
+    },
+    {
+      "category": "hiburan",
+      "code": null,
+      "minSpend": null,
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12",
+      "id": "jtp1-hut25-1212",
+      "app": "Jatim Park 1",
+      "title": "HUT ke-25 Jatim Park 1: tiket Rp82.500 (diskon 25%)",
+      "detail": "Hanya 12 Des 2026, beli langsung di loket Jatim Park 1 dan dipakai di hari yang sama. Harga reguler Rp110.000. Tidak bisa digabung promo lain, rombongan boleh ikut.",
+      "discount": "Diskon 25%",
+      "validUntil": "2026-12-12",
+      "url": "https://malang.disway.id/kulineran-pelesiran/read/28299/hut-ke-25-jatim-park-1-diskon-tiket-25-persen-pada-12-desember"
+    },
+    {
+      "category": "hiburan",
+      "code": null,
+      "minSpend": null,
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12",
+      "id": "hawai-waterpark-bertiga-bayar-dua",
+      "app": "Hawai Waterpark Malang",
+      "title": "Hawai Waterpark: bertiga bayar dua",
+      "detail": "12 sampai 20 Des 2026, hanya di loket Hawai Waterpark Malang. Datang bertiga, bayar dua tiket.",
+      "discount": "Bertiga bayar dua",
+      "validUntil": "2026-12-20",
+      "url": "https://www.idntimes.com/travel/destination/promo-tempat-wisata-tanggal-kembar-12-12-00-mk1yf-062xjh"
+    },
+    {
+      "category": "hiburan",
+      "code": null,
+      "minSpend": null,
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12",
+      "id": "malang-night-paradise-b2g1-1212",
+      "app": "Malang Night Paradise",
+      "title": "Malang Night Paradise: beli 2 gratis 1",
+      "detail": "11 sampai 20 Des 2026, hanya di loket. Berlaku untuk tiket Reguler, Terusan 1, dan Terusan 2.",
+      "discount": "Beli 2 gratis 1",
+      "validUntil": "2026-12-20",
+      "url": "https://www.idntimes.com/travel/destination/promo-tempat-wisata-tanggal-kembar-12-12-00-mk1yf-062xjh"
+    },
+    {
+      "category": "hiburan",
+      "code": null,
+      "minSpend": null,
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12",
+      "id": "malang-smart-arena-1212",
+      "app": "Malang Smart Arena",
+      "title": "Malang Smart Arena: promo 12.12 tiket All In",
+      "detail": "12 sampai 20 Des 2026, hanya di loket, untuk tiket All In 1 dan All In 2. Besar potongannya tidak disebut sumber, tanyakan di loket.",
+      "discount": "Promo 12.12",
+      "validUntil": "2026-12-20",
+      "url": "https://www.idntimes.com/travel/destination/promo-tempat-wisata-tanggal-kembar-12-12-00-mk1yf-062xjh"
+    },
+    {
+      "category": "hiburan",
+      "code": null,
+      "minSpend": null,
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12",
+      "id": "jtp-nataru-tarif-weekend",
+      "app": "Jatim Park Group (Batu)",
+      "title": "Info: 21 Des sampai 3 Jan semua JTP pakai tarif akhir pekan",
+      "detail": "Bukan diskon. Selama libur Nataru tiket Jatim Park 1-3, Museum Angkut, BNS, dan wahana JTP lain memakai harga akhir pekan, termasuk hari kerja. Beli di ticket.jtp.id, Traveloka, tiket.com, atau Trip.com. Kisaran harga (Jawa Pos, Nov 2026): Jatim Park 2 sekitar Rp150 ribu, Museum Angkut sekitar Rp110 ribu, Jatim Park 1 + Museum Angkut sekitar Rp160 ribu.",
+      "discount": "Tarif akhir pekan",
+      "validUntil": "2027-01-03",
+      "url": "https://ketik.com/batu/wisata-kuliner/libur-nataru-ke-kota-batu-tiket-seluruh-wisata-jtp-group-pakai-tarif-weekend"
     }
   ],
   "sources": [
