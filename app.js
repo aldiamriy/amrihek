@@ -7,12 +7,16 @@ const CAT = {
   makanan: { code: 'MKN', label: 'Makanan' },
 };
 const SOON_DAYS = 3;
+// Kabar otomatis dilayani fungsi Vercel /api/feed. Salinan di GitHub Pages tidak punya server, jadi memakai alamat Vercel.
+const API_BASE = location.hostname.endsWith('github.io') ? 'https://amrihek.vercel.app' : '';
+const FEED_EVERY = 10 * 60 * 1000;
 const LS = {
   custom: 'amrihek.custom',
   saved: 'amrihek.saved',
   muted: 'amrihek.muted',
   seen: 'amrihek.seen',
   theme: 'amrihek.theme',
+  feedSeen: 'amrihek.feedSeen',
 };
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -235,6 +239,105 @@ function renderSources() {
   }).join('');
 }
 
+/* ---------- Kabar otomatis ---------- */
+const feed = { data: null, error: null, loading: false, cat: 'all', newIds: new Set(), at: 0 };
+const relTime = new Intl.RelativeTimeFormat('id-ID', { numeric: 'auto' });
+function ago(iso) {
+  const min = Math.round((Date.parse(iso) - Date.now()) / 60000);
+  if (min > -60) return relTime.format(Math.min(min, 0), 'minute');
+  if (min > -1440) return relTime.format(Math.round(min / 60), 'hour');
+  return relTime.format(Math.round(min / 1440), 'day');
+}
+
+async function loadFeed() {
+  if (feed.loading) return;
+  feed.loading = true;
+  feed.error = null;
+  if (!feed.data) renderFeed();
+  try {
+    const res = await fetch(API_BASE + '/api/feed', { cache: 'no-cache' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    feed.data = await res.json();
+    feed.at = Date.now();
+    markFeedNew();
+  } catch (e) {
+    feed.error = e;
+  }
+  feed.loading = false;
+  renderFeed();
+}
+
+// "Baru" = judul pertama kali terlihat dalam 24 jam terakhir. Saat app di latar belakang, judul baru juga dikirim sebagai notifikasi.
+function markFeedNew() {
+  const raw = read(LS.feedSeen, null);
+  const firstRun = raw === null;
+  const seen = raw || {};
+  const now = Date.now();
+  const muted = new Set(read(LS.muted, []));
+  const fresh = [];
+  for (const it of feed.data.items) {
+    if (!(it.id in seen)) { seen[it.id] = firstRun ? 0 : now; if (!firstRun && !muted.has(it.app)) fresh.push(it); }
+  }
+  for (const id of Object.keys(seen)) if (seen[id] && now - seen[id] > 14 * 86400000) delete seen[id];
+  feed.newIds = new Set(feed.data.items.filter((it) => seen[it.id] && now - seen[it.id] < NEW_WINDOW && !muted.has(it.app)).map((it) => it.id));
+  write(LS.feedSeen, seen);
+  if (fresh.length && document.hidden) notifyFeed(fresh);
+}
+
+async function notifyFeed(items) {
+  if (!swReg || !('Notification' in window) || Notification.permission !== 'granted') return;
+  const first = items[0];
+  await swReg.showNotification(items.length === 1 ? 'Kabar promo baru' : `${items.length} kabar promo baru`, {
+    body: items.length === 1 ? first.title : items.slice(0, 3).map((i) => '· ' + i.title).join('\n'),
+    icon: 'icons/icon-192.png', tag: 'feed', data: { url: './#kabar' },
+  });
+}
+
+function feedRowHTML(it) {
+  const tags = [
+    feed.newIds.has(it.id) ? '<span class="tag tag--new">Baru</span>' : '',
+    it.app ? `<span class="tag tag--app">${esc(it.app)}</span>` : '',
+    it.code ? `<span class="tag tag--code">${esc(it.code)}</span>` : '',
+  ].join('');
+  return `<li class="row"><a class="feed__link" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">
+    <span class="row__flap"><span class="flap">${CAT[it.category]?.code ?? '?'}</span></span>
+    <span>
+      <span class="feed__src">${esc(it.source || 'Sumber berita')} <span class="feed__time">${esc(ago(it.publishedAt))}</span> ${tags}</span>
+      <span class="feed__title">${esc(it.title)}</span>
+    </span>
+  </a></li>`;
+}
+
+function renderFeed() {
+  const rows = $('#feedRows'), box = $('#feedState'), meta = $('#feedMeta');
+  const badge = $('#feedCount');
+  const n = feed.newIds.size;
+  badge.hidden = !n;
+  badge.textContent = n;
+  badge.setAttribute('aria-label', `${n} kabar promo baru`);
+  if (!feed.data) {
+    rows.innerHTML = '';
+    if (feed.error) {
+      meta.textContent = 'Kabar belum termuat.';
+      box.innerHTML = `<p class="state__title">Kabar promo gagal dimuat</p>
+        <p>${navigator.onLine ? 'Server kabar tidak menjawab. Coba lagi sebentar.' : 'Perangkat sedang offline.'} Papan promo tetap bisa dibuka.</p>
+        <button class="btn btn--primary" type="button" data-act="feed-retry">Coba muat lagi</button>`;
+    } else {
+      box.innerHTML = `<div class="loading" aria-hidden="true"><span class="flap">PSW</span><span class="flap">KA</span><span class="flap">BUS</span><span class="flap">MKN</span></div><p>Menarik kabar promo terbaru…</p>`;
+    }
+    return;
+  }
+  const t = new Date(feed.data.fetchedAt).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' });
+  const failed = (feed.data.failed || []).map((c) => CAT[c]?.label).filter(Boolean);
+  meta.innerHTML = `${feed.data.items.length} kabar · ditarik ${esc(t)} WIB${n ? ` · <strong>${n} baru</strong>` : ''}${failed.length ? ` · gagal: ${esc(failed.join(', '))}` : ''}${feed.error ? ' · pembaruan terakhir gagal' : ''}`;
+  const list = feed.data.items.filter((it) => feed.cat === 'all' || it.category === feed.cat);
+  rows.innerHTML = list.map(feedRowHTML).join('');
+  const label = feed.cat === 'all' ? '' : ' ' + CAT[feed.cat].label;
+  box.innerHTML = list.length ? '' : `<p class="state__title">Belum ada kabar promo${label} dalam 7 hari terakhir</p>
+    <p>Kabar dicek ulang otomatis setiap 10 menit. Sementara itu, cek halaman resminya.</p>
+    <a class="btn btn--ghost" href="#sumber">Buka daftar sumber</a>`;
+}
+
 function renderAll() {
   renderBoard();
   renderWatch();
@@ -306,7 +409,7 @@ function tickClock() {
 /* ---------- Routing ---------- */
 function route() {
   const v = (location.hash || '#papan').slice(1);
-  const view = ['papan', 'pantau', 'sumber'].includes(v) ? v : 'papan';
+  const view = ['papan', 'kabar', 'pantau', 'sumber'].includes(v) ? v : 'papan';
   $$('.view').forEach((s) => { s.hidden = s.id !== 'view-' + view; });
   $$('.tabs__link').forEach((a) => { if (a.dataset.view === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   if (view === 'pantau') renderWatch();
@@ -334,6 +437,8 @@ async function syncStateToSW() {
       muted: read(LS.muted, []),
       saved: read(LS.saved, []),
       seen: Object.keys(read(LS.seen, {}) || {}),
+      feedSeen: Object.keys(read(LS.feedSeen, {}) || {}),
+      apiBase: API_BASE,
     }), { headers: { 'content-type': 'application/json' } }));
   } catch { /* penyimpanan cache tidak tersedia */ }
 }
@@ -430,14 +535,14 @@ function submitAdd(e) {
 
 /* ---------- Event ---------- */
 function bind() {
-  $$('.seg__btn').forEach((b) => b.addEventListener('click', () => {
+  $$('[data-cat]').forEach((b) => b.addEventListener('click', () => {
     state.cat = b.dataset.cat;
-    $$('.seg__btn').forEach((x) => x.setAttribute('aria-checked', x === b));
+    $$('[data-cat]').forEach((x) => x.setAttribute('aria-checked', x === b));
     renderBoard();
   }));
   $('.seg').addEventListener('keydown', (e) => {
     if (!['ArrowRight', 'ArrowLeft'].includes(e.key)) return;
-    const btns = $$('.seg__btn'); const i = btns.indexOf(document.activeElement);
+    const btns = $$('[data-cat]'); const i = btns.indexOf(document.activeElement);
     const n = btns[(i + (e.key === 'ArrowRight' ? 1 : btns.length - 1)) % btns.length];
     n.focus(); n.click();
   });
@@ -450,6 +555,7 @@ function bind() {
     if (row) return openDetail(row.dataset.id);
     const act = e.target.closest('[data-act]')?.dataset.act;
     if (act === 'retry') loadData();
+    if (act === 'feed-retry') loadFeed();
     if (act === 'clear') { state.q = ''; $('#q').value = ''; renderBoard(); $('#q').focus(); }
     const chip = e.target.closest('[data-follow]');
     if (chip) {
@@ -498,6 +604,16 @@ function bind() {
 
   $('#notifBtn').addEventListener('click', enableNotif);
 
+  $('#feedReload').addEventListener('click', loadFeed);
+  $$('#feedSeg .seg__btn').forEach((b) => b.addEventListener('click', () => {
+    feed.cat = b.dataset.fcat;
+    $$('#feedSeg .seg__btn').forEach((x) => x.setAttribute('aria-checked', x === b));
+    renderFeed();
+  }));
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && Date.now() - feed.at > FEED_EVERY) loadFeed();
+  });
+
   $('#themeBtn').addEventListener('click', () => {
     const next = currentTheme() === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
@@ -521,7 +637,7 @@ function bind() {
     bar.hidden = navigator.onLine;
     bar.textContent = 'Offline: menampilkan data terakhir yang tersimpan.';
   };
-  addEventListener('online', () => { net(); loadData(); });
+  addEventListener('online', () => { net(); loadData(); loadFeed(); });
   addEventListener('offline', net);
   net();
 
@@ -539,6 +655,8 @@ async function start() {
     try { swReg = await navigator.serviceWorker.register('sw.js'); await navigator.serviceWorker.ready; } catch { swReg = null; }
   }
   await loadData();
+  loadFeed();
+  setInterval(loadFeed, FEED_EVERY);
   syncStateToSW();
   notifyOnOpen();
 }

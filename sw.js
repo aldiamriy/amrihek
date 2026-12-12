@@ -1,6 +1,6 @@
 'use strict';
 
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL = 'amrihek-shell-' + VERSION;
 const DATA = 'amrihek-data';
 const FONTS = 'amrihek-fonts';
@@ -113,7 +113,32 @@ async function checkPromos() {
     });
     n.soon[p.id] = today;
   }
+  await checkFeed(st, n);
   await writeNotified(n);
+}
+
+// Kabar otomatis dari /api/feed: beri tahu judul yang belum pernah terlihat di app maupun di notifikasi sebelumnya.
+async function checkFeed(st, n) {
+  let data;
+  try {
+    const url = st.apiBase ? st.apiBase + '/api/feed' : new URL('api/feed', self.registration.scope).href;
+    const res = await fetch(url, { cache: 'no-cache' });
+    if (!res.ok) return;
+    data = await res.json();
+  } catch { return; }
+  n.feed = n.feed || [];
+  const known = new Set([...(st.feedSeen || []), ...n.feed]);
+  const muted = new Set(st.muted || []);
+  // Tanpa riwayat sama sekali berarti app belum pernah membuka tab Kabar: jangan banjiri notifikasi.
+  if (!known.size) { n.feed = data.items.map((i) => i.id); return; }
+  const fresh = data.items.filter((i) => !known.has(i.id) && !muted.has(i.app));
+  if (fresh.length) {
+    await self.registration.showNotification(fresh.length === 1 ? 'Kabar promo baru' : `${fresh.length} kabar promo baru`, {
+      body: fresh.slice(0, 3).map((i) => i.title).join('\n'),
+      icon: 'icons/icon-192.png', badge: 'icons/icon-192.png', tag: 'feed', data: { url: './#kabar' },
+    });
+  }
+  n.feed = [...new Set([...n.feed, ...data.items.map((i) => i.id)])].slice(-500);
 }
 
 self.addEventListener('periodicsync', (e) => {

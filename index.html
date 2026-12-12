@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
   <script>
     (function () {
       var t = localStorage.getItem('amrihek.theme');
@@ -47,6 +47,11 @@
     <a href="#papan" class="tabs__link" data-view="papan">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v4H3zM3 10.5h18v4H3zM3 16h18v4H3z" fill="currentColor"/></svg>
       <span>Papan</span>
+    </a>
+    <a href="#kabar" class="tabs__link" data-view="kabar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 12.5h7M7 16h4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span>Kabar</span>
+      <span class="tabs__count" id="feedCount" hidden></span>
     </a>
     <a href="#pantau" class="tabs__link" data-view="pantau">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6Zm-2 15a2 2 0 0 0 4 0Z" fill="currentColor"/></svg>
@@ -106,6 +111,29 @@
         <div class="route" id="routeBoard" hidden></div>
         <ol class="rows" id="rows"></ol>
         <div class="state" id="boardState"></div>
+      </div>
+    </section>
+
+    <!-- KABAR -->
+    <section class="view" id="view-kabar" aria-labelledby="kabarTitle" hidden>
+      <div class="board-head">
+        <div>
+          <h1 id="kabarTitle" class="board-title">Kabar promo terbaru</h1>
+          <p class="board-meta" id="feedMeta">Memuat kabar…</p>
+        </div>
+        <button class="btn btn--ghost" type="button" id="feedReload">Muat ulang kabar</button>
+      </div>
+      <p class="hint">Ditarik otomatis dari Google Berita setiap 10 menit, 7 hari terakhir. Ini judul berita, belum dicek satu per satu: buka beritanya untuk syarat lengkap, lalu catat ke papan bila cocok.</p>
+      <div class="seg" role="radiogroup" aria-label="Kategori kabar" id="feedSeg">
+        <button type="button" role="radio" class="seg__btn" data-fcat="all" aria-checked="true">Semua</button>
+        <button type="button" role="radio" class="seg__btn" data-fcat="pesawat" aria-checked="false"><span class="flap flap--xs">PSW</span>Pesawat</button>
+        <button type="button" role="radio" class="seg__btn" data-fcat="kereta" aria-checked="false"><span class="flap flap--xs">KA</span>Kereta</button>
+        <button type="button" role="radio" class="seg__btn" data-fcat="bus" aria-checked="false"><span class="flap flap--xs">BUS</span>Bus</button>
+        <button type="button" role="radio" class="seg__btn" data-fcat="makanan" aria-checked="false"><span class="flap flap--xs">MKN</span>Makanan</button>
+      </div>
+      <div class="board board--feed" aria-live="polite">
+        <ol class="rows" id="feedRows"></ol>
+        <div class="state" id="feedState"></div>
       </div>
     </section>
 
@@ -221,6 +249,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=2" defer></script>
+  <script src="app.js?v=3" defer></script>
 </body>
 </html>

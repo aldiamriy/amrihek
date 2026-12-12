@@ -2,21 +2,33 @@
 
 PWA untuk memantau promo tiket pesawat, kereta, bus, dan makanan dari berbagai aplikasi.
 
-Alamat online: https://aldiamriy.github.io/amrihek/
+Alamat utama: https://amrihek.vercel.app (salinan statis tanpa server: https://aldiamriy.github.io/amrihek/, tab Kabar-nya mengambil dari alamat Vercel).
 
 ## Menjalankan di komputer
 
 ```powershell
-python -m http.server 5173 --bind 127.0.0.1
+node dev.js
 ```
 
-Buka http://127.0.0.1:5173. Service worker dan notifikasi hanya jalan di `localhost` atau situs HTTPS.
+Buka http://localhost:5173. Server kecil ini menyajikan berkas statis dan `/api/feed`, sama seperti di Vercel, tanpa install paket. Service worker dan notifikasi hanya jalan di `localhost` atau situs HTTPS.
 
 ## Memasang di HP
 
 Unggah folder ini ke hosting statis HTTPS (Netlify, Vercel, GitHub Pages, Cloudflare Pages), buka alamatnya di Chrome Android, lalu pilih **Pasang aplikasi** di aplikasi atau menu browser. Di iPhone: Safari, Bagikan, **Tambahkan ke Layar Utama** (notifikasi butuh iOS 16.4 ke atas dan aplikasi harus dipasang dulu).
 
-## Memperbarui promo
+## Kabar promo otomatis (tab Kabar)
+
+Polanya sama dengan amritrading: fungsi Vercel `api/feed.js` (logika di `lib/feed.js`) menarik Google Berita lewat RSS publik
+untuk tiap kategori, 7 hari terakhir, lalu menyaring judul yang memang menyebut promo dan kategori itu. Tanpa API key dan tanpa jadwal:
+data ditarik saat ada yang membuka, disimpan 10 menit di server, dan aplikasi memuat ulang sendiri tiap 10 menit selama terbuka.
+
+- Judul yang baru pertama kali terlihat diberi tanda **Baru** selama 24 jam; jumlahnya tampil di tab Kabar.
+- Saat aplikasi terbuka di latar belakang dan muncul judul baru, browser mengirim notifikasi (izin notifikasi harus menyala).
+- Aplikasi terpasang di Chrome juga memeriksa `/api/feed` lewat Periodic Background Sync.
+- Ini judul berita, belum dicek satu per satu. Kode promo hanya ditampilkan bila tertulis di judul.
+- Kata kunci pencarian dan saringan ada di `lib/feed.js` (`QUERIES`, `CAT_WORDS`, `EXCLUDE`).
+
+## Memperbarui promo papan (dikurasi)
 
 Semua promo ada di `data/promos.json`. Setiap promo:
 
@@ -33,7 +45,7 @@ Semua promo ada di `data/promos.json`. Setiap promo:
 
 Ubah juga `updated` di bagian atas. Rute pesawat yang dipantau ada di `routes` (nama rute dan tiap kaki: kode bandara, kota, maskapai, langsung atau transit, catatan, sumber); papan rute muncul saat filter Pesawat dipilih.
 
-Setelah mengubah berkas, `git commit` lalu `git push`: GitHub Pages memperbarui situs dalam 1 sampai 2 menit. Aplikasi mengambil berkas ini lewat jaringan lebih dulu, jadi perubahan langsung terlihat saat online.
+Setelah mengubah berkas, `git commit` lalu `git push`: Vercel dan GitHub Pages memperbarui situs dalam 1 sampai 2 menit. Aplikasi mengambil berkas ini lewat jaringan lebih dulu, jadi perubahan langsung terlihat saat online.
 
 Promo yang Anda catat sendiri lewat tombol **Catat promo baru** disimpan di perangkat (localStorage), tidak ikut ke berkas ini.
 
