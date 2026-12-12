@@ -1,0 +1,50 @@
+# Pantau promo tiap 15 menit dan kirim rincian ke WhatsApp/email pemilik.
+# Nomor dan email disimpan sebagai secret repo (Settings > Secrets and variables > Actions), bukan di kode.
+name: Notifikasi promo
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 'Kirim pesan uji sekarang'
+        type: boolean
+        default: true
+
+concurrency:
+  group: notify
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      # Daftar promo yang sudah dikirim disimpan di cache Actions supaya tidak ada commit tiap 15 menit.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .state
+          key: notify-state-${{ github.run_id }}
+          restore-keys: notify-state-
+      - run: node scripts/notify.mjs
+        env:
+          FONNTE_TOKEN: ${{ secrets.FONNTE_TOKEN }}
+          WA_TARGET: ${{ secrets.WA_TARGET }}
+          CALLMEBOT_KEY: ${{ secrets.CALLMEBOT_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          NOTIFY_TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test }}
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .state
+          key: notify-state-${{ github.run_id }}
