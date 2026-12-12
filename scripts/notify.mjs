@@ -164,10 +164,12 @@ async function findTelegramChat(state) {
   if (!token || tgChat) return;
   if (state.tgChat) { tgChat = state.tgChat; return; }
   // Pemilik cukup mengirim /start ke bot; chat pribadi pertama yang menyapa bot dipakai sebagai penerima.
-  const j = await getJSON(`${TG}${token}/getUpdates?allowed_updates=%5B%22message%22%5D`).catch((e) => ({ error: e.message }));
+  const r = await fetch(`${TG}${token}/getUpdates`).catch((e) => ({ ok: false, status: 0, json: async () => ({ description: e.message }) }));
+  const j = await r.json().catch(() => ({}));
+  if (!j.ok) return console.log('Telegram: token ditolak atau tidak terbaca (HTTP ' + r.status + ') ' + (j.description || '').slice(0, 120));
   const chat = (j.result || []).map((u) => u.message?.chat).find((c) => c?.type === 'private');
   if (chat) { tgChat = String(chat.id); state.tgChat = tgChat; console.log('Telegram: chat penerima ditemukan'); }
-  else console.log('Telegram: belum ada pesan /start ke bot, kirim /start dulu dari Telegram Anda');
+  else console.log(`Telegram: token benar, tapi bot belum menerima pesan (${(j.result || []).length} update). Kirim /start ke bot dari Telegram Anda`);
 }
 async function sendTelegram(text) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
