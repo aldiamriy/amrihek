@@ -2173,6 +2173,57 @@
       "url": "https://id.trip.com/sale/w/40091/newuser.html",
       "verified": true,
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "aston-inn-batu-join-breakfast",
+      "category": "ayce",
+      "app": "Aston Inn Batu",
+      "title": "Join Breakfast angkringan Rp98 ribu, tiap Sabtu dan Minggu",
+      "detail": "Sarapan sepuasnya untuk umum tanpa menginap: nasi kucing, sate usus, tempe dan tahu bacem, plus menu Western, dengan pemandangan Gunung Arjuna. Program dimulai Agustus 2026 tanpa tanggal akhir, jadi tanyakan dulu ke hotel apakah masih jalan.",
+      "code": null,
+      "discount": "Rp98.000 nett/orang",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://www.kabarjagad.id/ekbis/aston-inn-batu-hadirkan-breakfast-unik-berkonsep-suasana-angkringan/",
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "cities": [
+        "malang"
+      ]
+    },
+    {
+      "id": "savana-malang-breakfast-after-nine",
+      "category": "ayce",
+      "app": "Savana Hotel Malang",
+      "title": "Breakfast After Nine: buffet sarapan Rp98 ribu, jam 09.00 sampai 10.00",
+      "detail": "Buffet sarapan di Teratai Restaurant untuk yang datang siang, setiap hari jam 09.00 sampai 10.00. Harga dari pengumuman hotel Juni 2025, belum ada kabar baru, jadi telepon hotel dulu untuk harga sekarang.",
+      "code": null,
+      "discount": "Rp98.000/orang (harga 2025)",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://www.hotelsavana.com/2025/06/20/breakfast-after-nine/",
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "cities": [
+        "malang"
+      ]
+    },
+    {
+      "id": "favehotel-malioboro-hemat-sarapan-berdua",
+      "category": "ayce",
+      "app": "favehotel Malioboro Yogyakarta",
+      "title": "Hemat Sarapan Berdua: buffet sarapan Rp150 ribu untuk 2 orang",
+      "detail": "Sarapan sepuasnya di Lime Coffee Shop, terbuka untuk umum. Rp90.000 nett dewasa, Rp45.000 anak 5 sampai 11 tahun, gratis di bawah 5 tahun. Setiap hari 06.00 sampai 10.00, akhir pekan sampai 10.30. Harga dari Juli 2025, jadi tanyakan dulu ke hotel apakah masih berlaku.",
+      "code": null,
+      "discount": "Rp150.000 nett berdua",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://urbanvibes.id/travel/rekomendasi-sarapan-hotel-terjangkau-di-jogja-buffet-pagi-di-favehotel-malioboro/",
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "cities": [
+        "yogyakarta"
+      ]
     }
   ],
   "sources": [
