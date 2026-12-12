@@ -387,6 +387,7 @@ function renderTips() {
   if (el.hidden) return;
   const LVL = { padat: 'Paling padat', ramai: 'Ramai', longgar: 'Lebih longgar' };
   const link = (s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`;
+  // Kalender tampil langsung; tips panjang dilipat supaya daftar promo di bawahnya tidak terdorong jauh.
   el.innerHTML = `<h2 class="route__name">${flapHTML('hiburan')} ${esc(t.title)}</h2>
     <p class="stay__note">${esc(t.note)}</p>
     <h3 class="stay__city">Kalender keramaian</h3>
@@ -397,13 +398,16 @@ function renderTips() {
         <span class="tips__why">${esc(d.why)}</span>
       </li>`).join('')}
     </ul>
-    <h3 class="stay__city">Cara menghindari antre dan macet</h3>
-    <ul class="gs__rules tips__rules">${t.rules.map((r) => `<li><b>${esc(r.head)}.</b> ${esc(r.text)}</li>`).join('')}</ul>
-    ${t.places?.length ? `<h3 class="stay__city">Per tempat wisata</h3>
+    <details class="tips__more"><summary>Cara menghindari antre dan macet (${t.rules.length})</summary>
+      <ul class="gs__rules tips__rules">${t.rules.map((r) => `<li><b>${esc(r.head)}.</b> ${esc(r.text)}</li>`).join('')}</ul>
+    </details>
+    ${t.places?.length ? `<details class="tips__more"><summary>Per tempat wisata (${t.places.length})</summary>
     <ul class="stay__list">${t.places.map((pl) => `
       <li class="stay__item"><span class="stay__name">${esc(pl.name)}</span><span class="tips__tip">${esc(pl.tip)}</span></li>`).join('')}
-    </ul>` : ''}
-    <p class="stay__note tips__src">Sumber: ${t.sources.map(link).join(', ')}.</p>`;
+    </ul></details>` : ''}
+    <details class="tips__more"><summary>Sumber berita (${t.sources.length})</summary>
+      <p class="stay__note tips__src">${t.sources.map(link).join(', ')}.</p>
+    </details>`;
 }
 
 /* ---------- Render: pantau ---------- */

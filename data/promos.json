@@ -3365,5 +3365,155 @@
       }
     ]
   },
-  "autoAt": "2026-12-12T15:41:30.796Z"
+  "autoAt": "2026-12-12T15:41:30.796Z",
+  "tips": {
+    "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
+    "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
+    "days": [
+      {
+        "date": "Sen 22 Des 2025",
+        "level": "ramai",
+        "why": "Libur sekolah mulai. Polisi: ramai tapi lancar, termasuk jam 12 siang."
+      },
+      {
+        "date": "Kam 25 Des 2025",
+        "level": "padat",
+        "why": "Sekitar 6.500 kendaraan masuk Batu jam 07.00 sampai 15.00, 150% di atas normal. Pengunjung 12 tempat wisata tertinggi: 38.986 orang."
+      },
+      {
+        "date": "Sab 27 dan Min 28 Des 2025",
+        "level": "padat",
+        "why": "Puncak menurut polisi. Minggu sekitar 1.700 kendaraan per jam masuk Batu."
+      },
+      {
+        "date": "Sen 29 sampai Rab 31 Des siang",
+        "level": "longgar",
+        "why": "Polisi: lancar seperti akhir pekan biasa. Waktu paling enak untuk berkunjung."
+      },
+      {
+        "date": "Rab 31 Des malam dan Kam 1 Jan",
+        "level": "ramai",
+        "why": "Puncak kedua. Alun-alun ramai sampai dini hari, Bukit Bintang menolak masuk sejak jam 22.00 karena parkir penuh."
+      },
+      {
+        "date": "Sab 3 dan Min 4 Jan 2026",
+        "level": "ramai",
+        "why": "Lebih dari 12.000 kendaraan keluar tol Singosari, sebagian besar ke Batu. Arus balik naik mulai Minggu sore."
+      }
+    ],
+    "rules": [
+      {
+        "head": "Berangkat pagi, pulang sebelum sore",
+        "text": "Catatan polisi jam 12.00 sampai 12.30 selalu lancar, kenaikan datang sore. Simpang Tiga Bendo (Jl Bukit Berbunga) macet sore saat wisatawan pulang dari Selecta, Coban Talun, Cangar, dan Bumiaji."
+      },
+      {
+        "head": "Hindari jam makan di jalan utama",
+        "text": "Jl Diponegoro paling padat jam makan siang dan malam karena parkir toko oleh-oleh dan resto. Depan Jatim Park 3 tersendat saat makan siang 25 Des karena parkir resto sekitarnya penuh."
+      },
+      {
+        "head": "Jalur alternatif dari Polres Batu",
+        "text": "Malang ke Jatim Park 2: lewat Krematorium, Tlekung, Oro-oro Ombo (lebih jauh tapi lancar). Dari Kota Malang via Dau: jalan Areng-areng tembus Proliman. Pulang ke Malang: lewat Oro-oro Ombo. Ke Surabaya: lewat Pandanrejo, atau Jl Wukir khusus mobil kecil. Sebagian menanjak dan berkelok, cek kendaraan dulu."
+      },
+      {
+        "head": "Lewat Karanglo dari arah tol",
+        "text": "Dari Simpang 4 Karanglo belok kanan, lalu kiri di Simpang 3 Masjid Mujamil, lurus lewat Desa Langlang sampai Simpang 4 Kepuharjo. Dari Batu ke Surabaya: di Simpang 4 Arhanud belok kanan, lurus ke timur sampai Simpang 3 Masjid Kembar."
+      },
+      {
+        "head": "Tujuh titik macet versi Polres Batu",
+        "text": "Jl Trunojoyo (exit Songgoriti), Simpang Tiga Bendo, Jl Diponegoro, Simpang Empat Arhanud, Alun-alun, Simpang Tiga Suhat, dan antrean masuk Santerra De Laponte."
+      },
+      {
+        "head": "Parkir: minta karcis",
+        "text": "Kadishub Batu: jukir tanpa rompi tidak resmi, dan tanpa karcis jangan bayar. Januari lalu ada wisatawan ditarik Rp10.000 untuk mobil di Alun-alun, padahal papan tarif sekitar Rp3.000 (menurut ingatan wisatawan itu)."
+      },
+      {
+        "head": "Siapkan jas hujan",
+        "text": "BMKG memperingatkan cuaca ekstrem 21 sampai 31 Des tahun lalu, termasuk Batu: hujan lebat, petir, angin kencang, longsor. Hujan saat puncak membuat sebagian wisatawan menunda perjalanan."
+      }
+    ],
+    "places": [
+      {
+        "name": "Jatim Park 1",
+        "tip": "Antrean Sky Ride hampir selalu penuh saat libur, jadi naik paling awal begitu masuk. Desember lalu JP1 plus Museum Angkut Rp150.000 hari biasa, Rp170.000 akhir pekan."
+      },
+      {
+        "name": "Museum Angkut",
+        "tip": "Pertunjukan Man on Fire tiap hari jam 15.15 di Gangster Town, gratis, dan areanya padat. Menurut Metro TV buka 08.30 sampai 16.30, loket terakhir 15.00. Tiket sekitar Rp110.000."
+      },
+      {
+        "name": "Jatim Park 3",
+        "tip": "Sekitar 2.500 pengunjung sehari saat Natal lalu, mirip akhir pekan biasa tapi hampir setiap hari. Hindari datang jam makan siang karena jalan depannya tersendat."
+      },
+      {
+        "name": "Selecta",
+        "tip": "Ramai 25 Des (sekitar 4.000 orang sampai jam 14.00) dan Sabtu 3 Jan. Pulangnya lewat Bendo macet sore hari, jadi keluar sebelum sore."
+      },
+      {
+        "name": "Santerra De Laponte",
+        "tip": "Antrean masuknya termasuk tujuh titik macet versi polisi. Datang pagi."
+      },
+      {
+        "name": "Bukit Bintang",
+        "tip": "Malam tahun baru lalu antre sejak sore dan ditutup jam 22.00. Parkir mobil naik dari Rp10.000 jadi Rp50.000 (motor Rp5.000 jadi Rp10.000). Jalan licin setelah hujan."
+      },
+      {
+        "name": "Alun-alun Kota Batu",
+        "tip": "Buka 24 jam, gratis, bianglala sekitar Rp5.000. Gerbang parkir otomatis belum jalan saat Nataru lalu, parkir tetap tunai. Tahun lalu Pemkot tidak menggelar kembang api, diganti doa bersama."
+      },
+      {
+        "name": "Paralayang",
+        "tip": "Tiket Rp10.000 hari biasa, Rp15.000 akhir pekan. Sekitar 20 sampai 30 menit naik motor dari Alun-alun."
+      }
+    ],
+    "sources": [
+      {
+        "label": "detik (puncak dan kondisi lalin)",
+        "url": "https://www.detik.com/jatim/berita/d-8286065/kondisi-lalu-lintas-kota-batu-jelang-perayaan-tahun-baru"
+      },
+      {
+        "label": "detik (jalur alternatif)",
+        "url": "https://www.detik.com/jatim/berita/d-8284303/libur-tahun-baru-ini-jalur-alternatif-hindari-macet-di-kota-batu"
+      },
+      {
+        "label": "detik (Karanglo)",
+        "url": "https://www.detik.com/jatim/berita/d-8277522/jalur-karanglo-batu-mulai-padat-polisi-siapkan-rute-alternatif"
+      },
+      {
+        "label": "Metro TV (25 Des)",
+        "url": "https://www.metrotvnews.com/read/N9nCyORq-volume-kendaraan-menuju-kota-batu-naik-150-persen-saat-libur-natal"
+      },
+      {
+        "label": "Malang Post (titik macet)",
+        "url": "https://malang-post.com/?p=87789"
+      },
+      {
+        "label": "Malang Post (arus balik)",
+        "url": "https://malang-post.com/?p=88835"
+      },
+      {
+        "label": "Malang Post (rekap pengunjung)",
+        "url": "https://malang-post.com/?p=89081"
+      },
+      {
+        "label": "Malang Posco Media",
+        "url": "https://malangposcomedia.id/destinasi-wisata-malang-raya-diserbu-pengunjung/"
+      },
+      {
+        "label": "Radar Batu (Man on Fire)",
+        "url": "https://radarbatu.jawapos.com/kota-batu/2601090001/man-on-fire-show-sedot-animo-pengunjung-museum-angkut-kota-batu"
+      },
+      {
+        "label": "JatimTIMES (parkir Bukit Bintang)",
+        "url": "https://jatimtimes.com/amp/baca/352519/20260105/182800/tarif-parkir-rp50-ribu-di-bukit-bintang-viral-bapenda-kota-batu-panggil-pengelola"
+      },
+      {
+        "label": "detik (karcis parkir)",
+        "url": "https://www.detik.com/jatim/berita/d-8309078/getok-parkir-di-alun-alun-kota-batu-kadishub-tak-ada-karcis-gratis"
+      },
+      {
+        "label": "Metro TV (tiket JP1 dan Angkut)",
+        "url": "https://www.metrotvnews.com/read/bD2Cwo4o-tiket-jatim-park-1-museum-tubuh-dan-museum-angkut-mulai-rp40-ribuan"
+      }
+    ]
+  }
 }

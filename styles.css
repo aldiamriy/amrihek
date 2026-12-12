@@ -458,14 +458,22 @@ body { max-width: var(--app-w); margin: 0 auto; min-height: 100dvh; box-shadow: 
 .gs__list > li { list-style: none; }
 /* Kalender keramaian: tingkat ramai dibedakan warna DAN teks, jadi tidak bergantung pada warna saja. */
 .tips__days { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
-.tips__day { display: grid; gap: 2px; padding: 10px 12px; border-radius: var(--r-md); border: 1.5px solid var(--line); background: var(--surface); }
+.tips__day { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 10px 12px; border-radius: var(--r-md); border: 1.5px solid var(--line); background: var(--surface); }
 .tips__date { font: 700 1rem/1.2 var(--f-mono); }
 .tips__lvl { justify-self: start; font-size: .8rem; font-weight: 600; padding: 2px 8px; border-radius: var(--r-sm); }
 .tips__day--padat .tips__lvl { background: var(--accent); color: var(--on-accent); }
 .tips__day--padat { border-color: var(--accent); }
 .tips__day--ramai .tips__lvl { background: var(--c-hiburan); color: var(--flap-ink); }
 .tips__day--longgar .tips__lvl { border: 1px solid var(--line); color: var(--ink); }
-.tips__why { color: var(--muted); font-size: .88rem; }
+.tips__why { flex-basis: 100%; color: var(--muted); font-size: .88rem; }
+/* Bagian panjang dilipat; ringkasan setinggi 44px supaya mudah diketuk. */
+.tips__more { border-top: 1px solid var(--line); }
+.tips__more > summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font: 600 1.02rem/1.2 var(--f-display); }
+.tips__more > summary::-webkit-details-marker { display: none; }
+/* Tanda + dan minus menggantikan segitiga bawaan yang hilang karena summary dibuat flex. */
+.tips__more > summary::after { content: '+'; margin-left: auto; padding-left: 12px; font: 700 1.3rem/1 var(--f-mono); }
+.tips__more[open] > summary::after { content: '\2212'; }
+.tips__more[open] > summary { margin-bottom: 6px; }
 .tips__rules { color: var(--ink); }
 .tips__rules b { font-weight: 700; }
 .tips__tip { font-size: .9rem; color: var(--muted); }
