@@ -4,6 +4,8 @@
 // Urutan tab mengikuti prioritas pemilik: kuliner dan hiburan dulu, transportasi menyusul.
 const CAT = {
   makanan: { code: 'MKN', label: 'Makanan', icon: 'M11 9H9V2H7v7H5V2H3v7c0 2.1 1.7 3.8 3.8 4V22h2.5v-9c2-.2 3.7-1.9 3.7-4V2h-2zm5-3v8h2.5v8H21V2c-2.8 0-5 2.2-5 4z' },
+  // AYCE: buffet dan all you can eat dipisah dari Makanan atas permintaan pemilik. Ikon piring dan garpu.
+  ayce: { code: 'AYC', label: 'AYCE', icon: 'M14 4.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15zm0 2.5a5 5 0 1 1 0 10 5 5 0 0 1 0-10zM2 3h1v5h.75V3h1v5h.75V3h1v6.2a1.6 1.6 0 0 1-1 1.5V21H3v-10.3a1.6 1.6 0 0 1-1-1.5z', evenodd: true },
   minuman: { code: 'MNM', label: 'Minuman', icon: 'M5 6h14v2H5zm1 3h12l-1.5 13h-9zm6.4-7.6 4 .9-.4 1.9-2.2-.5-.3 1.3h-2z' },
   hiburan: { code: 'HBR', label: 'Hiburan', icon: 'M2 6h20v4a2 2 0 0 0 0 4v4H2v-4a2 2 0 0 0 0-4zm13 2v2h1.5V8zm0 3v2h1.5v-2zm0 3v2h1.5v-2z', evenodd: true },
   pakaian: { code: 'PKN', label: 'Pakaian', icon: 'M8 2 2 5.5 4 10l2.5-1V22h11V9l2.5 1 2-4.5L16 2c-.5 1.7-2.1 3-4 3S8.5 3.7 8 2z' },
@@ -33,7 +35,7 @@ const MY_ROUTES = [
 const MY_CITIES = /purwokerto|banyumas|baturraden|malang|\bbatu\b|yogyakarta|jogja|yogya|sleman|bantul|kroya|cilacap|\bbali\b|denpasar|ubud|kuta|ambarawa|salatiga|bandungan/i;
 function onMyRoute(p) {
   if (p.routes?.length || p.cities?.length) return true;
-  if (['penginapan', 'hiburan', 'makanan'].includes(p.category) && MY_CITIES.test([p.title, p.detail].join(' '))) return true;
+  if (['penginapan', 'hiburan', 'makanan', 'ayce'].includes(p.category) && MY_CITIES.test([p.title, p.detail].join(' '))) return true;
   const t = [p.title, p.detail].join(' ');
   return MY_ROUTES.some((r) => r.a.test(t) && r.b.test(t));
 }
@@ -489,6 +491,7 @@ const SOCIAL_Q = {
   kereta: ['tiket go show kereta', 'promo tiket kereta', 'promo Whoosh'],
   bus: ['promo tiket bus', 'promo DAMRI'],
   makanan: ['promo GoFood', 'promo GrabFood'],
+  ayce: ['promo buffet Malang', 'promo buffet Bali', 'all you can eat promo'],
   minuman: ['promo kopi', 'promo Mixue'],
   barang: ['kode voucher Shopee', 'promo Tokopedia'],
   pakaian: ['promo baju diskon', 'diskon sepatu'],

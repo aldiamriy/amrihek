@@ -23,6 +23,7 @@
   --c-pakaian: #BDE6EE;
   --c-penginapan: #E2F3B6;
   --c-hiburan: #FFD0D9;
+  --c-ayce: #F6DDB8;
   --danger: #B3261E;
   --focus: #1E2230;
   --scrim: rgba(30, 34, 48, .35);
@@ -75,12 +76,13 @@ a { color: inherit; }
   /* engsel split-flap digambar di belakang huruf supaya tidak terbaca seperti coretan */
   background-image: linear-gradient(to bottom, transparent calc(50% - .5px), var(--tile-hinge) calc(50% - .5px), var(--tile-hinge) calc(50% + .5px), transparent calc(50% + .5px));
 }
-.flap--pesawat, .flap--kereta, .flap--bus, .flap--makanan, .flap--minuman, .flap--barang, .flap--pakaian, .flap--penginapan, .flap--hiburan { color: var(--flap-ink); --tile-hinge: var(--flap-hinge); }
+.flap--pesawat, .flap--kereta, .flap--bus, .flap--makanan, .flap--minuman, .flap--barang, .flap--pakaian, .flap--penginapan, .flap--hiburan, .flap--ayce { color: var(--flap-ink); --tile-hinge: var(--flap-hinge); }
 .flap--minuman { background-color: var(--c-minuman); }
 .flap--barang { background-color: var(--c-barang); }
 .flap--pakaian { background-color: var(--c-pakaian); }
 .flap--penginapan { background-color: var(--c-penginapan); }
 .flap--hiburan { background-color: var(--c-hiburan); }
+.flap--ayce { background-color: var(--c-ayce); }
 .flap .ico { width: 1.15em; height: 1.15em; fill: currentColor; margin-right: .3em; flex: none; }
 .flap:has(.ico) { display: inline-flex; align-items: center; justify-content: center; }
 .seg__ico { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: var(--r-sm); margin-right: 8px; color: var(--flap-ink); }
@@ -184,12 +186,13 @@ main { padding: var(--gap); outline: none; }
 .seg__btn[aria-checked="true"]:is([data-cat="pakaian"], [data-fcat="pakaian"]) { background: var(--c-pakaian); }
 .seg__btn[aria-checked="true"]:is([data-cat="penginapan"], [data-fcat="penginapan"]) { background: var(--c-penginapan); }
 .seg__btn[aria-checked="true"]:is([data-cat="hiburan"], [data-fcat="hiburan"]) { background: var(--c-hiburan); }
+.seg__btn[aria-checked="true"]:is([data-cat="ayce"], [data-fcat="ayce"]) { background: var(--c-ayce); }
 .seg__btn[aria-checked="true"]:not([data-cat="all"]):not([data-fcat="all"]) { color: var(--flap-ink); border-color: var(--flap-ink); }
 .seg__btn { padding-left: 8px; }
 .seg__btn[data-cat="all"], .seg__btn[data-fcat="all"] { padding-left: 16px; }
 .seg__ico--all { background: transparent; color: currentColor; }
-/* HP: grid 5 kolom, ikon di atas label, jadi 10 kategori muat dalam 2 baris. */
-.seg { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+/* HP: grid 4 kolom, ikon di atas label: 11 tombol (Semua + 10 kategori) jadi 3 baris yang rapi, label "Penginapan" tetap muat. */
+.seg { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
 .seg .seg__btn, .seg .seg__btn[data-cat="all"], .seg .seg__btn[data-fcat="all"] {
   flex-direction: column; justify-content: center; gap: 4px;
   min-height: 66px; padding: 8px 0; min-width: 0;
