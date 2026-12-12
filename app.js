@@ -202,7 +202,8 @@ function rowHTML(p) {
     state.newIds.has(p.id) ? '<span class="tag tag--new">Baru</span>' : '',
     isBigPromo(p) ? '<span class="tag tag--big">Besar</span>' : '',
     p.mine ? '<span class="tag tag--mine">Catatan Anda</span>' : '',
-    !p.mine && !p.verified ? '<span class="tag tag--unv">Belum terverifikasi</span>' : '',
+    p.auto ? '<span class="tag tag--unv">Otomatis dari berita</span>' : '',
+    !p.mine && !p.auto && !p.verified ? '<span class="tag tag--unv">Belum terverifikasi</span>' : '',
   ].join('');
   // Ringkasan dan kode langsung di daftar, supaya promo bisa dipakai tanpa membuka detail.
   const gist = summary(p.detail, p.discount);
@@ -582,7 +583,9 @@ function openDetail(id) {
   $('#dFacts').innerHTML = facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
   $('#dTrust').textContent = p.mine
     ? 'Dicatat oleh Anda di perangkat ini.'
-    : p.verified
+    : p.auto
+      ? 'Masuk otomatis dari berita promo, belum dicek manual. Buka sumber dan cek syarat di aplikasinya sebelum dipakai.'
+      : p.verified
       ? 'Dicek dari halaman sumber saat data dikurasi. Syarat bisa berubah: pastikan lagi sebelum bayar.'
       : 'Belum terverifikasi dari halaman resmi. Cek ulang di aplikasinya sebelum dipakai.';
   $('#dStub').hidden = !p.code;
