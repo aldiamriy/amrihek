@@ -1000,6 +1000,585 @@
       "url": "https://www.zalora.co.id/c/sale",
       "verified": false,
       "addedAt": "2026-12-12"
+    },
+    {
+      "id": "bni-traveloka-year-end-travel-sale",
+      "category": "penginapan",
+      "app": "Traveloka x BNI",
+      "title": "Year-End Travel Sale BNI di Traveloka, diskon s.d. Rp2,6 juta",
+      "detail": "Diskon hingga Rp2.600.000 untuk semua produk Traveloka termasuk hotel, semua kota. Khusus Kartu Kredit BNI Platinum ke atas, 15-31 Des 2026 pukul 09.00-23.59 WIB, kuota 502, 1x per kartu, tidak berlaku bayar di tempat.",
+      "code": null,
+      "discount": "s.d. Rp2.600.000",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://bniexperience.bni.co.id/promo/detail/dapatkan-diskon-hingga-rp2600000-di-traveloka-jpizvn",
+      "verified": true,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "bni-traveloka-bnicc100",
+      "category": "penginapan",
+      "app": "Traveloka x BNI",
+      "title": "Diskon Rp100.000 di Traveloka dengan Kartu Kredit BNI",
+      "detail": "Potongan Rp100.000 untuk hotel dan produk Traveloka lain, minimum transaksi Rp3.000.000, 10 transaksi pertama per hari. Berlaku s.d. 31 Des 2026, tanggal menginap bebas.",
+      "code": "BNICC100",
+      "discount": "Rp100.000",
+      "minSpend": "Rp3.000.000",
+      "validUntil": "2026-12-31",
+      "url": "https://bniexperience.bni.co.id/promo/detail/nikmati-diskon-rp100000-di-traveloka-szchva",
+      "verified": true,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "bni-tiketcom-kk-desember",
+      "category": "penginapan",
+      "app": "tiket.com x BNI",
+      "title": "Diskon s.d. Rp1 juta + cashback di tiket.com pakai Kartu Kredit BNI",
+      "detail": "Diskon hingga Rp1.000.000 plus cashback hingga 200.000 Blibli Tiket Points, termasuk hotel kecuali jaringan Accor, IHG, Hilton, Marriott, OYO dan bayar di hotel. 7-31 Des 2026, via aplikasi, 1x per hari.",
+      "code": null,
+      "discount": "s.d. Rp1.000.000 + cashback",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://bniexperience.bni.co.id/promo/detail/dapatkan-diskon-hingga-rp1000000-di-tiketcom-zmnigc",
+      "verified": true,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "bni-tiketcom-debit-nybni240",
+      "category": "penginapan",
+      "app": "tiket.com x BNI Debit",
+      "title": "Diskon Rp200 ribu + cashback Rp40 ribu di tiket.com (Debit BNI)",
+      "detail": "Kartu Debit BNI Mastercard, minimum transaksi Rp4.000.000, 7 transaksi pertama per hari, via aplikasi. 7 Des 2026 s.d. 3 Jan 2027.",
+      "code": "NYBNI240",
+      "discount": "Rp200.000 + cashback Rp40.000",
+      "minSpend": "Rp4.000.000",
+      "validUntil": "2027-01-03",
+      "url": "https://bniexperience.bni.co.id/promo/detail/dapatkan-diskon-hingga-rp1000000-di-tiketcom-zmnigc",
+      "verified": true,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "mandiri-tiketcom-1212-nymdrcc",
+      "category": "penginapan",
+      "app": "tiket.com x Mandiri",
+      "title": "Promo 12.12 tiket.com Mandiri Kartu Kredit, s.d. Rp1,2 juta",
+      "detail": "Semua produk tiket.com termasuk hotel, 7 Des 2026 s.d. 3 Jan 2027, Mandiri Kartu Kredit Gold ke atas. Min Rp2 juta diskon Rp100.000 + cashback Rp20.000 (NYMDRCC120), min Rp4 juta diskon Rp200.000 (NYMDRCC240).",
+      "code": "NYMDRCC120",
+      "discount": "Rp100.000 s.d. Rp1.200.000",
+      "minSpend": "Rp2.000.000",
+      "validUntil": "2027-01-03",
+      "url": "https://www.mandirikartukredit.com/hot-offer/promo-12-12-di-tiket-com-potongan-hingga-rp1-juta-cashback-hingga-rp200-ribu-dengan-mandiri-kartu-kredit",
+      "verified": true,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "mandiri-traveloka-everyday-deals",
+      "category": "penginapan",
+      "app": "Traveloka x Mandiri",
+      "title": "Traveloka Everyday Deals Mandiri, s.d. Rp450 ribu",
+      "detail": "Hotel dan produk lain s.d. 31 Des 2026. Kartu Mandiri Traveloka min Rp5,5 juta diskon Rp150.000 (TMC150); kartu Mandiri lain diskon Rp125.000 (BMRICC125); tier min Rp15 juta s.d. Rp450.000.",
+      "code": "TMC150",
+      "discount": "Rp125.000 s.d. Rp450.000",
+      "minSpend": "Rp5.500.000",
+      "validUntil": "2026-12-31",
+      "url": "https://www.mandirikartukredit.com/hot-offer/traveloka-everyday-deals-2026",
+      "verified": true,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "bankmega-tiketcom-1212",
+      "category": "penginapan",
+      "app": "tiket.com x Bank Mega",
+      "title": "Promo 12.12 Bank Mega di tiket.com, diskon Rp100 ribu",
+      "detail": "Kartu Kredit Bank Mega, semua kategori 7-24 Des 2026: min Rp2 juta diskon Rp100.000 + 20.000 poin, min Rp4 juta diskon Rp200.000.",
+      "code": null,
+      "discount": "Rp100.000 s.d. Rp500.000",
+      "minSpend": "Rp2.000.000",
+      "validUntil": "2026-12-24",
+      "url": "https://blog.bankmega.com/promo-12-12-bank-mega-2026/",
+      "verified": true,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "bri-hut131-traveloka-tiketcom",
+      "category": "penginapan",
+      "app": "Traveloka / tiket.com x BRI",
+      "title": "HUT ke-131 BRI, diskon Rp150 ribu s.d. Rp1,31 juta",
+      "detail": "Diskon di tiket.com dan Traveloka, min transaksi Rp2,5 juta s.d. Rp15 juta, 14-20 Des 2026, semua BRI Kartu Kredit kecuali Corporate. Kode per tier belum disebut.",
+      "code": null,
+      "discount": "Rp150.000 s.d. Rp1.310.000",
+      "minSpend": "Rp2.500.000",
+      "validUntil": "2026-12-20",
+      "url": "https://www.infokotabatu.com/2026/12/rayakan-hut-ke-131-bri-kartu-kredit.html",
+      "verified": false,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "bca-tiketcom-hotelbcaworld",
+      "category": "penginapan",
+      "app": "tiket.com x BCA",
+      "title": "Diskon hotel 10% s.d. Rp1,5 juta tanpa minimum (BCA Mastercard World)",
+      "detail": "Khusus Kartu Kredit BCA Mastercard World, tanpa minimum transaksi, 1x per minggu per kartu, 16 Nov 2026 s.d. 14 Feb 2027. Untuk kamar Rp500 ribu potongannya sekitar Rp50 ribu.",
+      "code": "HOTELBCAWORLD",
+      "discount": "10% maks Rp1.500.000",
+      "minSpend": null,
+      "validUntil": "2027-02-14",
+      "url": "https://momsmoney.kontan.co.id/news/liburan-nataru-makin-hemat-cek-promo-tiketcom-diskon-hingga-rp-15-juta-pakai-bca",
+      "verified": false,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "santika-year-end-sale-2026",
+      "category": "penginapan",
+      "app": "Santika (web/MySantika)",
+      "title": "Santika Year End Sale, diskon s.d. 45% mulai Rp280 ribu",
+      "detail": "Kamar termasuk sarapan 2 orang di hotel Santika pilihan, booking 23 Nov s.d. 23 Des 2026, menginap s.d. 31 Jan 2027, untuk member MyValue. Cek apakah Santika Purwokerto dan Santika Premiere Malang ikut.",
+      "code": null,
+      "discount": "s.d. 45%, mulai Rp280.000",
+      "minSpend": null,
+      "validUntil": "2026-12-23",
+      "url": "https://suarabaru.id/2026/12/07/santika-indonesia-hotels-resorts-hadirkan-year-end-sale-festive-celebration-ada-diskon-hingga-45",
+      "verified": false,
+      "cities": [
+        "purwokerto",
+        "malang"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "bni-alana-malang-47",
+      "category": "penginapan",
+      "app": "The Alana Hotel Malang x BNI",
+      "title": "The Alana Hotel Malang diskon s.d. 47% dengan BNI",
+      "detail": "Kamar Deluxe/Deluxe Premier termasuk sarapan, bayar Kartu Kredit/Debit BNI di EDC hotel, s.d. 31 Des 2026. Tidak berlaku Natal dan Tahun Baru.",
+      "code": null,
+      "discount": "s.d. 47%",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://bniexperience.bni.co.id/promo/detail/dapatkan-diskon-hingga-47-di-the-alana-hotel-malang-ionwtz",
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "archipelago-1212-flash-sale",
+      "category": "penginapan",
+      "app": "Archipelago Hotels",
+      "title": "Flash sale 12.12 Archipelago, kamar diskon 50% (malam ini)",
+      "detail": "Aston, The Alana, Neo, Quest, fave, Harper: booking hanya 12 Des 2026 sampai pukul 00.00 di situs resmi brand, menginap 12-31 Des 2026, maks 2 kamar. Cek properti di Purwokerto, Malang, Yogyakarta, Cilacap.",
+      "code": null,
+      "discount": "50%",
+      "minSpend": null,
+      "validUntil": "2026-12-12",
+      "url": "https://wartaekonomi.co.id/read654053/cuma-12-jam-promo-1212-tawarkan-diskon-hotel-50-persen-catat-jadwal-booking-nya",
+      "verified": false,
+      "cities": [
+        "purwokerto",
+        "malang",
+        "yogyakarta",
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "baturraden-nataru-diskon-30",
+      "category": "hiburan",
+      "app": "Lokawisata Baturraden",
+      "title": "Tiket Baturraden diskon 30%, mulai Rp14 ribu",
+      "detail": "Hari kerja Rp14.000 (normal Rp20.000), akhir pekan dan libur Rp17.500 (normal Rp25.000). Satu tiket sudah termasuk kolam renang, waterboom, perahu kayuh, pemandian air panas, dan air mancur. Banyumas, dekat Purwokerto.",
+      "code": null,
+      "discount": "30%",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://inilahjateng.com/sambut-libur-natal-dan-tahun-baru-2027-harga-tiket-lokawisata-baturraden-turun-jadi-rp14-ribu/",
+      "verified": true,
+      "cities": [
+        "purwokerto"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "menara-teratai-panen-diskon-30",
+      "category": "hiburan",
+      "app": "Menara Teratai Purwokerto",
+      "title": "Menara Teratai diskon 30% sampai akhir Desember",
+      "detail": "Program Banyumas Panen Diskon 2026: hari kerja Rp14.000 (normal Rp20.000), akhir pekan Rp17.500 (normal Rp25.000). Konfirmasi ke pengelola sebelum datang.",
+      "code": null,
+      "discount": "30%",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://sdnkaranglo.banyumaskab.go.id/read/58848/banyumas-panen-diskon",
+      "verified": true,
+      "cities": [
+        "purwokerto"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "aston-purwokerto-ayce-bbq-sewarege",
+      "category": "makanan",
+      "app": "Aston Purwokerto",
+      "title": "Buffet: AYCE BBQ Jumat Rp150 ribu, lunch Asia Rp99 ribu",
+      "detail": "BBQ Friday Night all you can eat tiap Jumat 18.00-21.00 WIB Rp150.000 nett/pax; lunch AYCE Senin-Kamis 12.00-15.00 WIB Rp99.000 nett/pax. Diluncurkan Mei 2026, tanyakan dulu apakah masih berjalan.",
+      "code": null,
+      "discount": "Rp99.000 s.d. Rp150.000/pax",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://suarabanyumas.co.id/aston-purwokerto-hadirkan-sensasi-kuliner-tanpa-batas-dari-makan-siang-asia-hingga-bbq-premium/",
+      "verified": false,
+      "cities": [
+        "purwokerto"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "cgv-kb-bank-buy1get2",
+      "category": "hiburan",
+      "app": "CGV x KB Bank",
+      "title": "CGV beli 1 gratis 2 tiket pakai kartu KB Bank",
+      "detail": "Auditorium reguler tiap Kamis dan Sabtu untuk semua kartu KB Bank; Special Auditorium hanya Sabtu untuk kartu tertentu. CGV ada di Purwokerto, Jogja, dan Malang; outlet peserta tidak dirinci.",
+      "code": null,
+      "discount": "Beli 1 gratis 2",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://katalogpromosi.com/promo-cgv-kb-bank-buy-1-get-2-tiket/",
+      "verified": true,
+      "cities": [
+        "purwokerto",
+        "yogyakarta",
+        "malang"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "havana-hills-food-fun-bundling",
+      "category": "hiburan",
+      "app": "Havana Hills Cilacap",
+      "title": "Havana Hills paket makan + tiket mulai Rp30 ribu",
+      "detail": "Food & Fun Bundling di Jeruklegi, Kabupaten Cilacap, sudah termasuk tiket masuk, sepanjang Desember 2026. Bukan di Kroya, tapi masih Cilacap.",
+      "code": null,
+      "discount": "Mulai Rp30.000 termasuk tiket",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://kabarjawa.com/warta/promo-12-12-cilacap-2026-diskon-makanan-dan-minuman-di-cilacap-dan-sekitarnya",
+      "verified": true,
+      "cities": [
+        "kroya"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "atria-malang-nye-ayce",
+      "category": "makanan",
+      "app": "Atria Hotel Malang",
+      "title": "Buffet: NYE dinner AYCE Rp250 ribu/pax",
+      "detail": "31 Desember 2026, AYCE dinner Rp250.000 nett/dewasa, Rp125.000 anak 5-10 tahun; paket menginap mulai Rp1.400.000 termasuk dinner untuk 2 orang.",
+      "code": null,
+      "discount": "Rp250.000/pax",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://malang-post.com/2026/11/09/sambut-tahun-baru-2027-atria-hotel-malang-gelar-flower-carnival-dan-promo-early-bird/",
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "savana-malang-nye-hawaiian",
+      "category": "makanan",
+      "app": "Savana Hotel Malang",
+      "title": "Buffet: Hawaiian NYE dinner AYCE Rp300 ribu/pax",
+      "detail": "31 Desember 2026, 19.00 WIB sampai tengah malam, AYCE dinner Rp300.000 nett/orang, atau paket Deluxe + sarapan + dinner untuk 2 orang Rp1.598.000.",
+      "code": null,
+      "discount": "Rp300.000/pax",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://malang.disway.id/malang-melintang/read/27743/rayakan-tahun-baru-2027-dengan-hawaiian-dinner-di-savana-malang",
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "grand-mercure-mirama-nye-early-bird",
+      "category": "makanan",
+      "app": "Grand Mercure Malang Mirama",
+      "title": "Buffet: gala dinner NYE 200 menu, early bird s.d. 24 Des",
+      "detail": "31 Desember 2026, sekitar 200 menu Meksiko dan Nusantara, dinner mulai Rp555.000 nett/pax. Early bird untuk reservasi sebelum 25 Desember.",
+      "code": null,
+      "discount": "Mulai Rp555.000/pax",
+      "minSpend": null,
+      "validUntil": "2026-12-24",
+      "url": "https://ketik.com/malang/wisata-kuliner/sambut-tahun-baru-2027-grand-mercure-malang-mirama-resmi-luncurkan-new-years-eve-hadirkan-sajian-mexico",
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "jtp-1212-megasale",
+      "category": "hiburan",
+      "app": "Jatim Park Group (jtp.id)",
+      "title": "12.12 Megasale JTP diskon 15%, beli s.d. 13 Des",
+      "detail": "10 wahana JTP di Batu (Eco Active Park, Museum Tubuh, Batu Love Garden, dan lain-lain). Hanya beli online di jtp.id 11-13 Des, kunjungan 11-16 Des, tanpa refund. Mulai 21 Des 2026 semua JTP memakai tarif akhir pekan.",
+      "code": null,
+      "discount": "15%",
+      "minSpend": null,
+      "validUntil": "2026-12-13",
+      "url": "https://www.jtp.id/1212-megasale/",
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "malang-night-paradise-nataru",
+      "category": "hiburan",
+      "app": "Malang Night Paradise",
+      "title": "Tiket Nataru Malang Night Paradise mulai Rp80 ribu",
+      "detail": "11 Des 2026 s.d. 10 Jan 2027: Reguler Rp80.000, Terusan 1 Rp110.000, Terusan 2 Rp165.000 (naik Rp5.000 khusus 31 Des), ada doorprize tahun baru. Harga resmi Nataru, bukan diskon.",
+      "code": null,
+      "discount": "Mulai Rp80.000",
+      "minSpend": null,
+      "validUntil": "2027-01-10",
+      "url": "https://radarbojonegoro.jawapos.com/wisata/2612100037/malang-night-paradise-sambut-nataru-tiket-reguler-mulai-rp80-ribu",
+      "verified": true,
+      "cities": [
+        "malang"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "xxi-bank-mega-syariah-b1g1",
+      "category": "hiburan",
+      "app": "Cinema XXI (m.tix) x Bank Mega Syariah",
+      "title": "XXI beli 1 gratis 1 pakai kartu Mega Syariah",
+      "detail": "Min 2 tiket studio Deluxe via m.tix, tiap Jumat-Minggu, kartu kredit Bank Mega Syariah Gold/Platinum, 1x per kartu per minggu, tidak untuk IMAX dan The Premiere.",
+      "code": null,
+      "discount": "Beli 1 gratis 1",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://www.suara.com/entertainment/2025/12/15/110601/promo-buy-1-get-1-nonton-bioskop-xxi-pakai-bank-mega-syariah-simak-syaratnya",
+      "verified": true,
+      "cities": [
+        "malang",
+        "yogyakarta"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "cinepolis-bank-mestika-cashback-50",
+      "category": "hiburan",
+      "app": "Cinepolis x Bank Mestika",
+      "title": "Cinepolis beli 2 tiket cashback 50% tiap Kamis",
+      "detail": "Bayar dengan debit GPN, QRIS, atau MiND by Bank Mestika. Batas cashback tidak disebut. Cinepolis ada di Lippo Plaza Jogja dan Matos Malang.",
+      "code": null,
+      "discount": "Cashback 50%",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://katalogpromosi.com/promo-cinepolis-bank-mestika-beli-2-tiket-cashback-50/",
+      "verified": true,
+      "cities": [
+        "yogyakarta",
+        "malang"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "1o1-style-jogja-nye-buy3get1",
+      "category": "makanan",
+      "app": "1O1 Style Yogyakarta Malioboro",
+      "title": "Buffet: Christmas Rp101 ribu, NYE dinner beli 3 gratis 1",
+      "detail": "Christmas Eve Dinner Buffet 25 Des early bird Rp101.000 nett/pax (normal Rp130.000). NYE Dinner 31 Des Rp300.000 nett/pax, beli 3 gratis 1 untuk pesanan s.d. 20 Des.",
+      "code": null,
+      "discount": "Beli 3 gratis 1",
+      "minSpend": null,
+      "validUntil": "2026-12-20",
+      "url": "https://www.harianjogja.com/r-1281958/1o1-style-yogyakarta-hadirkan-perayaan-natal-dan-tahun-baru-bertema-galaksi",
+      "verified": true,
+      "cities": [
+        "yogyakarta"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "alana-jogja-christmas-buffet",
+      "category": "makanan",
+      "app": "The Alana Hotel Yogyakarta",
+      "title": "Buffet: Christmas AYCE early bird Rp150 ribu",
+      "detail": "Dinner AYCE 24 Des (18.30-21.00) early bird Rp150.000 nett/pax (normal Rp175.000), lunch 25 Des early bird Rp125.000. Early bird untuk pesanan s.d. 20 Des.",
+      "code": null,
+      "discount": "Mulai Rp125.000/pax",
+      "minSpend": null,
+      "validUntil": "2026-12-20",
+      "url": "https://jogja.idntimes.com/travel/destination/7-promo-makan-malam-natal-di-hotel-jogja-2026-mulai-rp100-ribuan-c1c2-01-5fz5v-71rkc8",
+      "verified": true,
+      "cities": [
+        "yogyakarta"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "grand-senyum-jogja-christmas-b5g1",
+      "category": "makanan",
+      "app": "Grand Senyum Hotel Jogja",
+      "title": "Buffet: Christmas AYCE Rp150 ribu, beli 5 gratis 1",
+      "detail": "Forest Restaurant, 24 dan 25 Des pukul 19.00 WIB, early bird Rp150.000 nett/pax (normal Rp180.000), beli 5 gratis 1 untuk rombongan.",
+      "code": null,
+      "discount": "Beli 5 gratis 1",
+      "minSpend": null,
+      "validUntil": "2026-12-25",
+      "url": "https://jogja.idntimes.com/travel/destination/7-promo-makan-malam-natal-di-hotel-jogja-2026-mulai-rp100-ribuan-c1c2-01-5fz5v-71rkc8",
+      "verified": true,
+      "cities": [
+        "yogyakarta"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "satoria-jogja-christmas-buy5get6",
+      "category": "makanan",
+      "app": "Satoria Hotel Jogja",
+      "title": "Christmas dinner Rp125 ribu, beli 5 dapat 6",
+      "detail": "24 Des 18.30-22.00 WIB di Coriander Restaurant, pesan sebelum 15 Des. Sumber tidak menyebut apakah formatnya buffet.",
+      "code": null,
+      "discount": "Beli 5 dapat 6",
+      "minSpend": null,
+      "validUntil": "2026-12-14",
+      "url": "https://jogja.idntimes.com/travel/destination/7-promo-makan-malam-natal-di-hotel-jogja-2026-mulai-rp100-ribuan-c1c2-01-5fz5v-71rkc8",
+      "verified": true,
+      "cities": [
+        "yogyakarta"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "wyndham-garden-jogja-nye-buffet",
+      "category": "makanan",
+      "app": "Wyndham Garden & Ramada Yogyakarta",
+      "title": "Buffet: NYE buffet internasional Rp199 ribu/pax",
+      "detail": "31 Des 2026, buffet internasional plus countdown, doorprize, live music. Paket kamar mulai Rp920.260 termasuk sarapan dan dinner untuk 2 orang.",
+      "code": null,
+      "discount": "Rp199.000/pax",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://wyndhamgardenjogja.com/new-year-eve-2027/",
+      "verified": true,
+      "cities": [
+        "yogyakarta"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "innside-jogja-nye-buy5get1",
+      "category": "makanan",
+      "app": "INNSiDE by Melia Yogyakarta",
+      "title": "NYE dinner Rp185 ribu, beli 5 gratis 1",
+      "detail": "31 Des 18.00-22.00 WIB di Syndeo Cafe Rp185.000 nett/pax, beli 5 gratis 1 untuk rombongan; dinner + countdown party Rp227.000.",
+      "code": null,
+      "discount": "Beli 5 gratis 1",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://www.inews.id/regional/yogya/malam-tahun-baru-makin-spesial-innside-by-melia-yogyakarta-tawarkan-promo-dinner-dan-countdown-party",
+      "verified": true,
+      "cities": [
+        "yogyakarta"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "marriott-jogja-christmas-brunch-b1g1",
+      "category": "makanan",
+      "app": "Yogyakarta Marriott Hotel",
+      "title": "Buffet: Christmas Brunch Rp628 ribu beli 1 gratis 1",
+      "detail": "27 Des 2026 di Soiree Lounge & Grill, Rp628.000 nett/pax dengan beli 1 gratis 1 (jadi sekitar Rp314 ribu per orang). Syarat tidak dirinci.",
+      "code": null,
+      "discount": "Beli 1 gratis 1",
+      "minSpend": null,
+      "validUntil": "2026-12-27",
+      "url": "https://jogja.suara.com/read/2026/11/30/143619/yogyakarta-marriott-hotel-hadirkan-perayaan-akhir-tahun-2026-ada-kolaborasi-cadbury-dan-gala-mewah",
+      "verified": true,
+      "cities": [
+        "yogyakarta"
+      ],
+      "addedAt": "2026-12-12"
+    },
+    {
+      "id": "atrium-premiere-jogja-nye-ayce",
+      "category": "makanan",
+      "app": "Atrium Premiere Hotel Yogyakarta",
+      "title": "Buffet: NYE dinner AYCE Rp150 ribu/pax",
+      "detail": "31 Des 2026 mulai 19.00 WIB, Rp150.000/pax. Paket Superior 2 malam mulai Rp2.100.000 termasuk sarapan dan dinner untuk 2 orang.",
+      "code": null,
+      "discount": "Rp150.000/pax",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://jogja.idntimes.com/travel/destination/promo-malam-tahun-baru-2027-hotel-jogja-c1c2-01-5fz5v-w872s4",
+      "verified": true,
+      "cities": [
+        "yogyakarta"
+      ],
+      "addedAt": "2026-12-12"
     }
   ],
   "sources": [
@@ -1177,6 +1756,41 @@
       "category": "pakaian",
       "app": "Promo BCA: H&M",
       "url": "https://promo.bca.co.id/en/all/2025/11/21/18/HnM"
+    },
+    {
+      "category": "penginapan",
+      "app": "BNI: promo travel",
+      "url": "https://bniexperience.bni.co.id/promo/kategori/travel"
+    },
+    {
+      "category": "penginapan",
+      "app": "Mandiri Kartu Kredit: travel",
+      "url": "https://www.mandirikartukredit.com/hot-offer?kategori=travel"
+    },
+    {
+      "category": "penginapan",
+      "app": "Bank Mega 12.12",
+      "url": "https://blog.bankmega.com/promo-12-12-bank-mega-2026/"
+    },
+    {
+      "category": "hiburan",
+      "app": "Jatim Park Group",
+      "url": "https://www.jtp.id/"
+    },
+    {
+      "category": "hiburan",
+      "app": "Owabong (harga tiket)",
+      "url": "https://owabong.id/tour/harga-tiket-wahana/"
+    },
+    {
+      "category": "hiburan",
+      "app": "Wyndham Garden Yogyakarta",
+      "url": "https://wyndhamgardenjogja.com/new-year-eve-2027/"
+    },
+    {
+      "category": "makanan",
+      "app": "Daftar AYCE Desember 2026 (IDN Times)",
+      "url": "https://www.idntimes.com/food/dining-guide/daftar-promo-ayce-selama-desember-2026-00-z5hk4-58dyrv"
     }
   ],
   "routes": [
@@ -1286,5 +1900,157 @@
         }
       ]
     }
-  ]
+  ],
+  "stays": {
+    "note": "Harga terendah per malam yang tampil di halaman kota Traveloka, dilihat 12 Des 2026. Harga berubah per tanggal; 22 Des sampai 4 Jan biasanya lebih mahal (PHRI DIY menyepakati kenaikan hingga 40%).",
+    "budget": 500000,
+    "cities": [
+      {
+        "city": "Purwokerto",
+        "hotels": [
+          {
+            "name": "Nava Hotel Purwokerto",
+            "area": "Purwokerto Selatan",
+            "priceFrom": "Rp260.000"
+          },
+          {
+            "name": "Hotel Besar Purwokerto",
+            "area": "Purwokerto Selatan",
+            "priceFrom": "Rp278.262"
+          },
+          {
+            "name": "Hotel Verde Purwokerto",
+            "area": "Purwokerto Timur",
+            "priceFrom": "Rp278.998"
+          },
+          {
+            "name": "Kenz Hotel Purwokerto",
+            "area": "Purwokerto Timur",
+            "priceFrom": "Rp283.671"
+          },
+          {
+            "name": "ARON Hotel Purwokerto",
+            "area": "dekat Stasiun Purwokerto",
+            "priceFrom": "Rp360.003"
+          },
+          {
+            "name": "Hotel Santika Purwokerto",
+            "area": "Jl. Gerilya Barat",
+            "priceFrom": "Rp459.052",
+            "deal": "Cek Santika Year End Sale s.d. 45%, booking s.d. 23 Des"
+          }
+        ],
+        "url": "https://www.traveloka.com/en-id/hotel/indonesia/area/purwokerto-107858/cheap-hotels-in-purwokerto"
+      },
+      {
+        "city": "Malang",
+        "hotels": [
+          {
+            "name": "Urbanview Hotel de Kopen by RedDoorz",
+            "area": "Klojen",
+            "priceFrom": "Rp199.499"
+          },
+          {
+            "name": "Riche Heritage Hotel Kayutangan",
+            "area": "Kayutangan",
+            "priceFrom": "Rp247.918"
+          },
+          {
+            "name": "Everyday Smart Hotel Malang",
+            "area": "Lowokwaru",
+            "priceFrom": "Rp287.564"
+          },
+          {
+            "name": "Boutique B21 Malang",
+            "area": "Klojen",
+            "priceFrom": "Rp295.917"
+          },
+          {
+            "name": "Amaris Hotel Malang",
+            "area": "Klojen",
+            "priceFrom": "Rp399.242"
+          },
+          {
+            "name": "The Alana Hotel Malang",
+            "area": "Jl. Ahmad Yani",
+            "priceFrom": null,
+            "deal": "Diskon s.d. 47% dengan BNI, kecuali Natal dan Tahun Baru"
+          }
+        ],
+        "url": "https://www.traveloka.com/en-id/hotel/indonesia/city/malang-103760/cheap-hotels-in-malang"
+      },
+      {
+        "city": "Yogyakarta",
+        "hotels": [
+          {
+            "name": "Malioboro Garden Hotel",
+            "area": "Malioboro",
+            "priceFrom": "Rp285.686"
+          },
+          {
+            "name": "POP! Hotel Timoho",
+            "area": "Umbulharjo",
+            "priceFrom": "Rp301.758"
+          },
+          {
+            "name": "Hotel Citradream Tugu",
+            "area": "Tugu",
+            "priceFrom": "Rp350.766"
+          },
+          {
+            "name": "Swiss-Belexpress Yogyakarta",
+            "area": "Umbulharjo",
+            "priceFrom": "Rp425.444"
+          },
+          {
+            "name": "POP! Hotel Malioboro",
+            "area": "Malioboro",
+            "priceFrom": "Rp425.597"
+          },
+          {
+            "name": "Whiz Hotel Malioboro",
+            "area": "Malioboro",
+            "priceFrom": "Rp444.996"
+          }
+        ],
+        "url": "https://www.traveloka.com/en-id/hotel/indonesia/city/yogyakarta-107442/cheap-hotels-in-yogyakarta"
+      },
+      {
+        "city": "Kroya dan Cilacap",
+        "hotels": [
+          {
+            "name": "Vins Homestay Kroya Mitra RedDoorz",
+            "area": "Kroya",
+            "priceFrom": "Rp216.449"
+          },
+          {
+            "name": "RedDoorz Sena Home dekat Stasiun Kroya",
+            "area": "Kroya",
+            "priceFrom": "Rp286.474"
+          },
+          {
+            "name": "Hotel Dafam Cilacap",
+            "area": "Cilacap, sekitar 25 km",
+            "priceFrom": "Rp265.001"
+          },
+          {
+            "name": "Sindoro Hotel Cilacap",
+            "area": "Cilacap, sekitar 25 km",
+            "priceFrom": "Rp281.597"
+          },
+          {
+            "name": "Whiz Prime Hotel Sudirman Cilacap",
+            "area": "Cilacap, sekitar 25 km",
+            "priceFrom": "Rp303.684"
+          },
+          {
+            "name": "favehotel Cilacap",
+            "area": "Cilacap, sekitar 25 km",
+            "priceFrom": "Rp339.353"
+          }
+        ],
+        "url": "https://www.traveloka.com/id-id/hotel/indonesia/area/kroya-106781"
+      }
+    ]
+  }
 }

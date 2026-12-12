@@ -199,6 +199,7 @@ function renderBoard() {
   meta.innerHTML = `${active} promo berlaku · data dikurasi ${esc(updated)}${nNew ? ` · <strong>${nNew} baru dalam 24 jam terakhir</strong>` : ''}`;
 
   renderRoutes();
+  renderStays();
   rows.innerHTML = list.map(rowHTML).join('');
   if (list.length) { box.innerHTML = ''; return; }
   const catLabel = (state.cat === 'all' ? '' : ' ' + CAT[state.cat].label) + (state.big ? ' besar' : '') + (state.route ? ' untuk rute Anda' : '');
@@ -240,6 +241,30 @@ function renderRoutes() {
         </li>`).join('')}
       </ol>
     </section>`).join('');
+}
+
+// Papan penginapan hemat per kota: tampil di kategori Penginapan atau saat "Rute & kota saya" aktif.
+function renderStays() {
+  const el = $('#stayBoard');
+  const st = state.data?.stays;
+  el.hidden = !(state.cat === 'penginapan' || state.route) || !st?.cities?.length;
+  if (el.hidden) return;
+  const budget = new Intl.NumberFormat('id-ID').format(st.budget);
+  el.innerHTML = `<h2 class="route__name">Penginapan di bawah Rp${budget} per malam</h2>
+    <p class="stay__note">${esc(st.note)}</p>
+    ${st.cities.map((c) => `
+    <section class="route__trip" aria-label="Penginapan ${esc(c.city)}">
+      <h3 class="stay__city">${flapHTML('penginapan')} ${esc(c.city)}</h3>
+      <ul class="stay__list">${c.hotels.map((h) => `
+        <li class="stay__item">
+          <span class="stay__name">${esc(h.name)}</span>
+          <span class="stay__area">${esc(h.area || '')}</span>
+          <span class="stay__price">${h.priceFrom ? 'sekitar ' + esc(h.priceFrom) : 'cek harga'}</span>
+          ${h.deal ? `<span class="stay__deal">${esc(h.deal)}</span>` : ''}
+        </li>`).join('')}
+      </ul>
+      <p class="route__links"><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Lihat harga terbaru di ${esc(c.city)}</a></p>
+    </section>`).join('')}`;
 }
 
 /* ---------- Render: pantau ---------- */
