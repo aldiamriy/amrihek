@@ -18,6 +18,8 @@ Unggah folder ini ke hosting statis HTTPS (Netlify, Vercel, GitHub Pages, Cloudf
 
 ## Kabar promo otomatis (tab Kabar)
 
+Sumber: Google Berita (per kategori dan per rute, termasuk MomsMoney lewat `site:`) dan RSS katalogpromosi.com per tag. Threads hanya dibuka lewat tombol pencarian: membaca unggahan publik lewat API perlu izin `threads_keyword_search` dari Meta App Review, dan pengambilan otomatis tanpa izin dilarang aturan Threads.
+
 Polanya sama dengan amritrading: fungsi Vercel `api/feed.js` (logika di `lib/feed.js`) menarik Google Berita lewat RSS publik
 untuk tiap kategori, 7 hari terakhir, lalu menyaring judul yang memang menyebut promo dan kategori itu. Tanpa API key dan tanpa jadwal:
 data ditarik saat ada yang membuka, disimpan 10 menit di server, dan aplikasi memuat ulang sendiri tiap 10 menit selama terbuka.
@@ -32,7 +34,7 @@ data ditarik saat ada yang membuka, disimpan 10 menit di server, dan aplikasi me
 
 GitHub Actions menjalankan `scripts/notify.mjs` tiap 15 menit (`.github/workflows/notify.yml`):
 
-- **WhatsApp** (lewat Fonnte): langsung, hanya promo penting, yaitu promo besar (diskon 40% ke atas, potongan Rp100 ribu ke atas, gratis), promo di rute Anda (Bali ⇄ Merauke, Merauke ⇄ Jayapura, Denpasar ⇄ Yogyakarta), atau yang ada kode promonya. Juga pengingat promo besar yang berakhir besok.
+- **WhatsApp** (lewat Fonnte, atau CallMeBot sebagai cadangan gratis): langsung, hanya promo penting, yaitu promo besar (diskon 40% ke atas, potongan Rp100 ribu ke atas, gratis), promo di rute Anda (Bali ⇄ Merauke, Merauke ⇄ Jayapura, Denpasar ⇄ Yogyakarta), atau yang ada kode promonya. Juga pengingat promo besar yang berakhir besok.
 - **Email** (lewat Resend): ringkasan semua promo baru, paling sering satu kali per jam.
 
 Nomor, email, dan token **tidak** ditulis di kode karena repo ini publik. Isi sebagai secret di GitHub: Settings > Secrets and variables > Actions > New repository secret.
@@ -41,6 +43,7 @@ Nomor, email, dan token **tidak** ditulis di kode karena repo ini publik. Isi se
 |---|---|
 | `FONNTE_TOKEN` | Token perangkat dari fonnte.com (daftar, sambungkan WhatsApp lewat scan QR) |
 | `WA_TARGET` | Nomor tujuan, contoh `08xxxxxxxxxx` |
+| `CALLMEBOT_KEY` | Pengganti gratis Fonnte, hanya ke nomor sendiri: simpan kontak +34 621 34 34 03, kirim WhatsApp "I allow callmebot to send me messages", balasannya berisi apikey. Layanan pihak ketiga tanpa jaminan. |
 | `RESEND_API_KEY` | API key dari resend.com |
 | `EMAIL_TO` | Alamat email tujuan. Tanpa domain sendiri, Resend hanya mengirim ke email yang dipakai mendaftar Resend. |
 

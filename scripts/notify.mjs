@@ -2,6 +2,7 @@
 // Nomor, email, dan token hanya dibaca dari secret repo, tidak pernah ditulis di kode karena repo ini publik.
 //
 //   FONNTE_TOKEN, WA_TARGET     -> WhatsApp, langsung untuk promo penting
+//   CALLMEBOT_KEY, WA_TARGET    -> WhatsApp gratis cadangan bila Fonnte tidak dipakai (hanya ke nomor sendiri)
 //   RESEND_API_KEY, EMAIL_TO    -> email ringkasan semua promo baru, paling sering 1 kali per jam
 //   SITE (opsional)             -> alamat app, bawaan https://amrihek.vercel.app
 
@@ -111,13 +112,24 @@ function emailHTML(items, headline) {
 const DRY = process.env.DRY_RUN === '1';
 async function sendWA(text) {
   if (DRY) return console.log('--- WA (uji kering)\n' + text);
-  const { FONNTE_TOKEN: token, WA_TARGET: target } = process.env;
-  if (!token || !target) return console.log('WA dilewati: secret FONNTE_TOKEN/WA_TARGET belum diisi');
+  const { FONNTE_TOKEN: token, WA_TARGET: target, CALLMEBOT_KEY: cmb } = process.env;
+  if (!token && cmb && target) return sendCallMeBot(target, cmb, text);
+  if (!token || !target) return console.log('WA dilewati: secret FONNTE_TOKEN (atau CALLMEBOT_KEY) dan WA_TARGET belum diisi');
   const body = new URLSearchParams({ target, message: text, countryCode: '62' });
   const r = await fetch('https://api.fonnte.com/send', { method: 'POST', headers: { Authorization: token }, body });
   const j = await r.json().catch(() => ({}));
   console.log('WA:', r.status, j.status === true ? 'terkirim' : JSON.stringify(j.reason || j.detail || j));
   if (!r.ok || j.status === false) throw new Error('WA gagal');
+}
+
+// CallMeBot memakai GET, jadi pesan dipotong supaya alamatnya tidak terlalu panjang.
+async function sendCallMeBot(target, key, text) {
+  const phone = '+62' + target.replace(/\D/g, '').replace(/^(62|0)/, '');
+  const msg = text.length > 1800 ? text.slice(0, 1780) + '\n...' : text;
+  const r = await fetch(`https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(phone)}&text=${encodeURIComponent(msg)}&apikey=${encodeURIComponent(key)}`);
+  const body = (await r.text()).replace(/<[^>]+>/g, ' ').slice(0, 160);
+  console.log('WA (CallMeBot):', r.status, /queued|sent/i.test(body) ? 'terkirim' : body.trim());
+  if (r.status !== 200) throw new Error('WA gagal');
 }
 
 async function sendEmail(subject, html) {
