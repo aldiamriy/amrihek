@@ -2258,6 +2258,40 @@
       "cities": [
         "bali"
       ]
+    },
+    {
+      "id": "boutique-b21-malang-ayce-breakfast",
+      "category": "ayce",
+      "app": "Boutique B21 Malang",
+      "title": "Sarapan Nusantara sepuasnya Rp45 ribu, tiap Sabtu dan Minggu",
+      "detail": "Terbuka untuk umum, Jl. Baluran 21 (Azana Hotels). Menu bergantian tiap akhir pekan: nasi goreng sei, pecel, soto, nasi kuning, lontong cap gomeh, udang goreng tepung. Diluncurkan April 2026 tanpa tanggal akhir, jadi tanyakan dulu ke hotel apakah masih jalan.",
+      "code": null,
+      "discount": "Rp45.000/orang",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://bacamalang.com/boutique-b21-malang-luncurkan-sarapan-menu-nusantara-all-you-can-eat-di-akhir-pekan/",
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "cities": [
+        "malang"
+      ]
+    },
+    {
+      "id": "aston-malang-splash-breakfast",
+      "category": "ayce",
+      "app": "Aston Malang Hotel",
+      "title": "Splash & Breakfast Rp100 ribu: sarapan buffet plus berenang",
+      "detail": "Paket untuk umum: buffet sarapan (menu Arabian seperti nasi mandhi dan kebuli, plus Nusantara dan internasional) sekaligus akses kolam renang. Diumumkan April 2026 tanpa tanggal akhir, jadi tanyakan dulu ke hotel apakah masih jalan.",
+      "code": null,
+      "discount": "Rp100.000 nett/orang",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://timesindonesia.co.id/foto/2078/aston-malang-angkat-cita-rasa-timur-tengah-ke-meja-sarapan",
+      "verified": false,
+      "addedAt": "2026-12-13",
+      "cities": [
+        "malang"
+      ]
     }
   ],
   "sources": [
