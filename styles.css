@@ -434,3 +434,9 @@ body { max-width: var(--app-w); margin: 0 auto; min-height: 100dvh; box-shadow: 
 .intl__item { text-decoration: none; color: inherit; }
 .intl__item:hover { border-color: var(--muted); }
 .gs__list > li { list-style: none; }
+
+/* Sumber harga penginapan: Agoda didahulukan pemilik, Booking.com sebagai pembanding. */
+.stay__name a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.stay__name a:hover { text-decoration-color: currentColor; }
+.stay__src { font-size: .78rem; font-weight: 600; padding: 2px 8px; border-radius: var(--r-sm); border: 1px solid var(--line); color: var(--ink); }
+.stay__src--ag { background: var(--surface); }

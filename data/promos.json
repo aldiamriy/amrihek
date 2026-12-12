@@ -1938,7 +1938,7 @@
   "stays": {
     "budget": 500000,
     "dates": "rute 25 Des 2026 sampai 5 Jan 2027",
-    "note": "Harga Booking.com untuk 2 dewasa, 1 kamar, sudah termasuk pajak, dicek 12 Des 2026. Diurutkan dari skor ulasan. Musim Nataru, kamar murah cepat habis.",
+    "note": "Agoda didahulukan: harga per malam belum termasuk pajak dan biaya, 2 dewasa, 1 kamar, dicek 12 Des 2026. Persen diskon dihitung Agoda dari harga tertinggi kamar itu setahun terakhir. Dua pilihan Booking.com di bawahnya sudah termasuk pajak. Musim Nataru, kamar murah cepat habis.",
     "cities": [
       {
         "city": "Yogyakarta",
@@ -1946,20 +1946,73 @@
         "url": "https://www.booking.com/searchresults.id.html?ss=Yogyakarta&checkin=2026-12-25&checkout=2026-12-26&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70",
         "hotels": [
           {
+            "name": "Sleepy Raccoon Hostel",
+            "area": "Kota Gede, 1,2 km dari pusat",
+            "priceFrom": "Rp295.988/malam",
+            "score": "9,2",
+            "reviews": "747",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=14018&checkIn=2026-12-25&los=1&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000",
+            "disc": "Diskon 24%"
+          },
+          {
+            "name": "Rumah Hoho Guest House",
+            "area": "Dekat Bandara Adisutjipto, 7,8 km dari pusat",
+            "priceFrom": "Rp242.522/malam",
+            "score": "9,2",
+            "reviews": "1.188",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=14018&checkIn=2026-12-25&los=1&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000",
+            "disc": "Diskon 33%"
+          },
+          {
+            "name": "Ndalem Diajeng Homestay",
+            "area": "Pusat kota",
+            "priceFrom": "Rp333.221/malam",
+            "score": "9,2",
+            "reviews": "896",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=14018&checkIn=2026-12-25&los=1&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000",
+            "disc": "Diskon 33%"
+          },
+          {
+            "name": "Tembok Batu Residence",
+            "area": "Depok, 1,2 km dari pusat",
+            "priceFrom": "Rp389.015/malam",
+            "score": "8,8",
+            "reviews": "2.942",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=14018&checkIn=2026-12-25&los=1&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000",
+            "disc": "Diskon 46%"
+          },
+          {
+            "name": "Sastro Place",
+            "area": "Wirobrajan, 0,2 km dari pusat",
+            "priceFrom": "Rp441.443/malam",
+            "score": "9,3",
+            "reviews": "391",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=14018&checkIn=2026-12-25&los=1&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000",
+            "disc": "Diskon 29%"
+          },
+          {
+            "name": "Sans Hotel Kumbang by RedDoorz",
+            "area": "Kota Gede, 0,6 km dari pusat",
+            "priceFrom": "Rp437.379/malam",
+            "score": "9,1",
+            "reviews": "723",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=14018&checkIn=2026-12-25&los=1&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000",
+            "disc": "Diskon 62%"
+          },
+          {
             "name": "Griya Jene Homestay Syariah",
             "area": "Kamar Double · 2 km dari pusat",
             "priceFrom": "Rp338.400/malam",
             "score": "9,2",
             "reviews": "66",
-            "promo": true
-          },
-          {
-            "name": "Sleepy Raccoon Hostel",
-            "area": "Double, toilet bersama · 3,8 km dari pusat",
-            "priceFrom": "Rp381.900/malam",
-            "score": "9,3",
-            "reviews": "447",
-            "promo": false
+            "promo": true,
+            "src": "Booking.com"
           },
           {
             "name": "Abrakadabra 747",
@@ -1967,31 +2020,18 @@
             "priceFrom": "Rp447.273/malam",
             "score": "8,8",
             "reviews": "217",
-            "promo": false
+            "promo": false,
+            "src": "Booking.com"
+          }
+        ],
+        "links": [
+          {
+            "label": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=14018&checkIn=2026-12-25&los=1&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000"
           },
           {
-            "name": "Ndalem Diajeng",
-            "area": "Double AC, kamar mandi bersama · 1,2 km dari pusat",
-            "priceFrom": "Rp450.000/malam",
-            "score": "9,1",
-            "reviews": "335",
-            "promo": false
-          },
-          {
-            "name": "Rumah Gandrung",
-            "area": "Standard Double, kipas angin · 1,1 km dari pusat",
-            "priceFrom": "Rp475.000/malam",
-            "score": "9,0",
-            "reviews": "170",
-            "promo": false
-          },
-          {
-            "name": "Rumah Sawah",
-            "area": "Standard Twin · 3,3 km dari pusat",
-            "priceFrom": "Rp500.000/malam",
-            "score": "9,8",
-            "reviews": "128",
-            "promo": false
+            "label": "Booking.com",
+            "url": "https://www.booking.com/searchresults.id.html?ss=Yogyakarta&checkin=2026-12-25&checkout=2026-12-26&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70"
           }
         ]
       },
@@ -2001,22 +2041,80 @@
         "url": "https://www.booking.com/searchresults.id.html?ss=Purwokerto&checkin=2026-12-26&checkout=2026-12-28&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70",
         "hotels": [
           {
+            "name": "RedDoorz Syariah near Stasiun Purwokerto",
+            "area": "1,1 km dari pusat, dekat stasiun",
+            "priceFrom": "Rp241.447/malam",
+            "score": "9,6",
+            "reviews": "200",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/reddoorz-syariah-near-stasiun-purwokerto/hotel/purwokerto-id.html?checkIn=2026-12-26&los=2&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp482.894 untuk 2 malam",
+            "disc": "Diskon 52%"
+          },
+          {
+            "name": "Halona Residence",
+            "area": "Purwokerto Utara, pusat kota",
+            "priceFrom": "Rp234.691/malam",
+            "score": "8,6",
+            "reviews": "761",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/halona-residence/hotel/purwokerto-id.html?checkIn=2026-12-26&los=2&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp469.382 untuk 2 malam",
+            "disc": "Diskon 34%"
+          },
+          {
+            "name": "Urbanview Grand Lotus Hotel",
+            "area": "Purwokerto Utara, pusat kota",
+            "priceFrom": "Rp352.068/malam",
+            "score": "9,1",
+            "reviews": "295",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/urbanview-grand-lotus-hotel/hotel/purwokerto-id.html?checkIn=2026-12-26&los=2&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp704.136 untuk 2 malam",
+            "disc": "Diskon 52%"
+          },
+          {
+            "name": "Wyn Inn Purwokerto",
+            "area": "Purwokerto Utara, pusat kota",
+            "priceFrom": "Rp377.369/malam",
+            "score": "9,0",
+            "reviews": "756",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/wyn-inn-purwokerto/hotel/purwokerto-id.html?checkIn=2026-12-26&los=2&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp754.738 untuk 2 malam",
+            "disc": "Diskon 29%"
+          },
+          {
+            "name": "Surya Yudha Purwokerto",
+            "area": "Purwokerto Selatan, 1,2 km dari pusat",
+            "priceFrom": "Rp386.858/malam",
+            "score": "8,7",
+            "reviews": "2.133",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/surya-yudha-purwokerto/hotel/purwokerto-id.html?checkIn=2026-12-26&los=2&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp773.716 untuk 2 malam",
+            "disc": "Diskon 43%"
+          },
+          {
+            "name": "Casaluna Bed & Breakfast",
+            "area": "Purwokerto Selatan, 0,1 km dari pusat",
+            "priceFrom": "Rp451.756/malam",
+            "score": "9,1",
+            "reviews": "824",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/casaluna-bed-breakfast-purwokerto/hotel/purwokerto-id.html?checkIn=2026-12-26&los=2&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp903.512 untuk 2 malam",
+            "disc": "Diskon 57%"
+          },
+          {
             "name": "Cahya Nirwana Hotel Purwokerto",
             "area": "Standard Twin · 0,5 km dari pusat",
             "priceFrom": "Rp276.250/malam",
             "total": "Total 2 malam Rp552.500",
             "score": "10",
             "reviews": "1",
-            "promo": false
-          },
-          {
-            "name": "RedDoorz Syariah near UNSOED",
-            "area": "Standard Double · 4,3 km dari pusat",
-            "priceFrom": "Rp341.533/malam",
-            "total": "Total 2 malam Rp683.066",
-            "score": "9,0",
-            "reviews": "5",
-            "promo": true
+            "promo": false,
+            "src": "Booking.com"
           },
           {
             "name": "RedDoorz at Syariah House Purwokerto",
@@ -2025,25 +2123,18 @@
             "total": "Total 2 malam Rp771.418",
             "score": "8,4",
             "reviews": "25",
-            "promo": true
+            "promo": true,
+            "src": "Booking.com"
+          }
+        ],
+        "links": [
+          {
+            "label": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=161737&checkIn=2026-12-26&los=2&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000"
           },
           {
-            "name": "RedDoorz Syariah near Alun Alun Purwokerto 2",
-            "area": "Twin · 2,4 km dari pusat",
-            "priceFrom": "Rp396.543/malam",
-            "total": "Total 2 malam Rp793.086",
-            "score": "8,3",
-            "reviews": "3",
-            "promo": true
-          },
-          {
-            "name": "Sans Stay Syariah Asyifa Purwokerto",
-            "area": "Superior Double, bintang 3 · 1,2 km dari pusat",
-            "priceFrom": "Rp497.395/malam",
-            "total": "Total 2 malam Rp994.790",
-            "score": "10",
-            "reviews": "1",
-            "promo": true
+            "label": "Booking.com",
+            "url": "https://www.booking.com/searchresults.id.html?ss=Purwokerto&checkin=2026-12-26&checkout=2026-12-28&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70"
           }
         ]
       },
@@ -2053,13 +2144,91 @@
         "url": "https://www.booking.com/searchresults.id.html?ss=Salatiga&checkin=2026-12-28&checkout=2026-12-31&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70",
         "hotels": [
           {
+            "name": "Urbanview Syariah Zidney 3 Salatiga",
+            "area": "Salatiga",
+            "priceFrom": "Rp152.048/malam",
+            "score": "8,4",
+            "reviews": "399",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/urbanview-syariah-zidney-3-salatiga/hotel/salatiga-id.html?checkIn=2026-12-28&los=3&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp456.144 untuk 3 malam",
+            "disc": "Diskon 74%"
+          },
+          {
+            "name": "Amanda Hills Hotel",
+            "area": "Bandungan, dekat Ambarawa",
+            "priceFrom": "Rp217.897/malam",
+            "score": "8,2",
+            "reviews": "978",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/amanda-hills-hotel/hotel/semarang-id.html?checkIn=2026-12-28&los=3&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp653.691 untuk 3 malam",
+            "disc": "Diskon 44%"
+          },
+          {
+            "name": "Nirvana House Guest House Syariah",
+            "area": "Salatiga",
+            "priceFrom": "Rp254.228/malam",
+            "score": "8,9",
+            "reviews": "111",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/nirvana-house-guest-house-syari-ah/hotel/salatiga-id.html?checkIn=2026-12-28&los=3&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp762.684 untuk 3 malam",
+            "disc": "Diskon 29%"
+          },
+          {
+            "name": "ANA INN Ambarawa",
+            "area": "Ambarawa",
+            "priceFrom": "Rp269.351/malam",
+            "score": "8,2",
+            "reviews": "353",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/ana-inn-ambarawa/hotel/semarang-id.html?checkIn=2026-12-28&los=3&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp808.053 untuk 3 malam",
+            "disc": "Diskon 69%"
+          },
+          {
+            "name": "Hotel 168 Salatiga",
+            "area": "Salatiga",
+            "priceFrom": "Rp309.312/malam",
+            "score": "8,7",
+            "reviews": "269",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/hotel-168-salatiga/hotel/all/salatiga-id.html?checkIn=2026-12-28&los=3&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp927.936 untuk 3 malam",
+            "disc": "Diskon 34%"
+          },
+          {
+            "name": "SANS Stay Onengan Inn Salatiga",
+            "area": "Salatiga",
+            "priceFrom": "Rp371.326/malam",
+            "score": "8,8",
+            "reviews": "129",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/sans-stay-onengan-inn-salatiga/hotel/salatiga-id.html?checkIn=2026-12-28&los=3&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp1.113.978 untuk 3 malam",
+            "disc": "Diskon 54%"
+          },
+          {
+            "name": "Nuwis Hotel & Convention",
+            "area": "Bandungan, dekat Ambarawa",
+            "priceFrom": "Rp472.333/malam",
+            "score": "9,2",
+            "reviews": "112",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/nuwis-hotel-convention/hotel/semarang-id.html?checkIn=2026-12-28&los=3&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp1.416.999 untuk 3 malam",
+            "disc": "Diskon 11%"
+          },
+          {
             "name": "Crown Guest House",
             "area": "Double/Twin, kamar mandi bersama · Ambarawa, 2,1 km dari pusat",
             "priceFrom": "Rp250.000/malam",
             "total": "Total 3 malam Rp750.000",
             "score": "8,7",
             "reviews": "41",
-            "promo": false
+            "promo": false,
+            "src": "Booking.com"
           },
           {
             "name": "Hotel Arjuna Sari Bandungan",
@@ -2068,43 +2237,18 @@
             "total": "Total 3 malam Rp721.404",
             "score": "9,0",
             "reviews": "1",
-            "promo": true
+            "promo": true,
+            "src": "Booking.com"
+          }
+        ],
+        "links": [
+          {
+            "label": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=106070&checkIn=2026-12-28&los=3&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000"
           },
           {
-            "name": "Urbanview Syariah Zidney 3 Salatiga",
-            "area": "Superior Double · Salatiga, 1,3 km dari pusat",
-            "priceFrom": "Rp248.611/malam",
-            "total": "Total 3 malam Rp745.834",
-            "score": "7,7",
-            "reviews": "3",
-            "promo": true
-          },
-          {
-            "name": "Nirvana House (Guest House Syariah)",
-            "area": "Kamar Twin · Salatiga, 1,3 km dari pusat",
-            "priceFrom": "Rp378.000/malam",
-            "total": "Total 3 malam Rp1.134.000",
-            "score": "8,7",
-            "reviews": "16",
-            "promo": false
-          },
-          {
-            "name": "Hotel 168 Salatiga",
-            "area": "Standard Double, bintang 3 · Salatiga, 1,9 km dari pusat",
-            "priceFrom": "Rp400.000/malam",
-            "total": "Total 3 malam Rp1.200.000",
-            "score": "8,8",
-            "reviews": "28",
-            "promo": false
-          },
-          {
-            "name": "Kencana INN",
-            "area": "Kamar Twin · 6 km dari Ambarawa",
-            "priceFrom": "Rp421.500/malam",
-            "total": "Total 3 malam Rp1.264.500",
-            "score": "7,2",
-            "reviews": "5",
-            "promo": false
+            "label": "Booking.com",
+            "url": "https://www.booking.com/searchresults.id.html?ss=Salatiga&checkin=2026-12-28&checkout=2026-12-31&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70"
           }
         ]
       },
@@ -2114,31 +2258,90 @@
         "url": "https://www.booking.com/searchresults.id.html?ss=Malang&checkin=2026-12-31&checkout=2027-01-05&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70",
         "hotels": [
           {
+            "name": "Bobopod Alun-Alun Malang",
+            "area": "Malang pusat",
+            "priceFrom": "Rp209.044/malam",
+            "score": "9,3",
+            "reviews": "2.276",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/bobobox-alun-alun-malang/hotel/malang-id.html?checkIn=2026-12-31&los=5&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp1.045.220 untuk 5 malam",
+            "disc": "Diskon 54%"
+          },
+          {
+            "name": "Terima Kasih Malang",
+            "area": "Malang pusat",
+            "priceFrom": "Rp238.130/malam",
+            "score": "9,3",
+            "reviews": "264",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/terima-kasih-malang-by-zzz/hotel/malang-id.html?checkIn=2026-12-31&los=5&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp1.190.650 untuk 5 malam"
+          },
+          {
+            "name": "Casa de Vie Homestay",
+            "area": "Malang pusat",
+            "priceFrom": "Rp250.295/malam",
+            "score": "9,1",
+            "reviews": "630",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/casa-de-vie-homestay/hotel/dau-id.html?checkIn=2026-12-31&los=5&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp1.251.475 untuk 5 malam",
+            "disc": "Diskon 56%"
+          },
+          {
+            "name": "INNI Homestay",
+            "area": "Malang pusat",
+            "priceFrom": "Rp306.044/malam",
+            "score": "9,7",
+            "reviews": "1.745",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/inni-homestay/hotel/malang-id.html?checkIn=2026-12-31&los=5&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp1.530.220 untuk 5 malam",
+            "disc": "Diskon 19%"
+          },
+          {
+            "name": "RedDoorz Syariah near RRI Malang",
+            "area": "Malang pusat",
+            "priceFrom": "Rp313.318/malam",
+            "score": "9,4",
+            "reviews": "845",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/reddoorz-syariah-near-rri-malang/hotel/malang-id.html?checkIn=2026-12-31&los=5&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp1.566.590 untuk 5 malam",
+            "disc": "Diskon 35%"
+          },
+          {
+            "name": "The Aliante Hotel (bintang 4)",
+            "area": "Malang pusat",
+            "priceFrom": "Rp405.550/malam",
+            "score": "8,6",
+            "reviews": "3.272",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/ollino-garden-hotel/hotel/malang-id.html?checkIn=2026-12-31&los=5&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp2.027.750 untuk 5 malam",
+            "disc": "Diskon 75%"
+          },
+          {
+            "name": "Hotel Pelangi, Kayutangan Heritage (bintang 4)",
+            "area": "Malang pusat",
+            "priceFrom": "Rp475.444/malam",
+            "score": "8,6",
+            "reviews": "1.383",
+            "src": "Agoda",
+            "url": "https://www.agoda.com/id-id/hotel-pelangi-malang/hotel/malang-id.html?checkIn=2026-12-31&los=5&rooms=1&adults=2&children=0&currencyCode=IDR",
+            "total": "≈ Rp2.377.220 untuk 5 malam",
+            "disc": "Diskon 54%"
+          },
+          {
             "name": "Nafaka Hostel and Tours",
             "area": "Double, kamar mandi bersama · 4,1 km dari pusat",
             "priceFrom": "Rp240.000/malam",
             "total": "Total 5 malam Rp1.200.000",
             "score": "9,7",
             "reviews": "27",
-            "promo": false
-          },
-          {
-            "name": "Terima Kasih Malang Hostel",
-            "area": "Kamar Double · 2 km dari pusat",
-            "priceFrom": "Rp261.943/malam",
-            "total": "Total 5 malam Rp1.309.713",
-            "score": "9,5",
-            "reviews": "223",
-            "promo": true
-          },
-          {
-            "name": "Bobopod Alun-Alun Malang",
-            "area": "Sky Double (kapsul) · 0,8 km dari pusat",
-            "priceFrom": "Rp344.383/malam",
-            "total": "Total 5 malam Rp1.721.917",
-            "score": "8,7",
-            "reviews": "328",
-            "promo": false
+            "promo": false,
+            "src": "Booking.com"
           },
           {
             "name": "KalaKoala Hostel",
@@ -2147,25 +2350,18 @@
             "total": "Total 5 malam Rp1.773.420",
             "score": "9,4",
             "reviews": "283",
-            "promo": true
+            "promo": true,
+            "src": "Booking.com"
+          }
+        ],
+        "links": [
+          {
+            "label": "Agoda",
+            "url": "https://www.agoda.com/id-id/search?city=5414&checkIn=2026-12-31&los=5&rooms=1&adults=2&children=0&currencyCode=IDR&sort=reviewAll&priceFrom=150000&priceTo=500000"
           },
           {
-            "name": "INNI Homestay",
-            "area": "Double atau Twin · 5 km dari pusat",
-            "priceFrom": "Rp455.000/malam",
-            "total": "Total 5 malam Rp2.275.000",
-            "score": "9,7",
-            "reviews": "778",
-            "promo": false
-          },
-          {
-            "name": "Casa de Vie Tunggulwulung",
-            "area": "Deluxe Double · 6 km dari pusat",
-            "priceFrom": "Rp470.000/malam",
-            "total": "Total 5 malam Rp2.350.000",
-            "score": "9,0",
-            "reviews": "221",
-            "promo": false
+            "label": "Booking.com",
+            "url": "https://www.booking.com/searchresults.id.html?ss=Malang&checkin=2026-12-31&checkout=2027-01-05&group_adults=2&no_rooms=1&group_children=0&selected_currency=IDR&order=bayesian_review_score&nflt=price%3DIDR-min-500000-1%3Breview_score%3D70"
           }
         ]
       }

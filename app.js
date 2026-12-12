@@ -313,14 +313,14 @@ function renderStays() {
       <h3 class="stay__city">${flapHTML('penginapan')} ${esc(c.city)}${c.when ? ` <span class="stay__when">${esc(c.when)}</span>` : ''}</h3>
       <ul class="stay__list">${c.hotels.map((h) => `
         <li class="stay__item">
-          <span class="stay__name">${esc(h.name)}</span>
+          <span class="stay__name">${h.url ? `<a href="${esc(h.url)}" target="_blank" rel="noopener noreferrer">${esc(h.name)}</a>` : esc(h.name)}</span>
           <span class="stay__area">${esc(h.area || '')}</span>
           <span class="stay__price">${h.priceFrom ? esc(h.priceFrom) : 'cek harga'}</span>
           ${h.total ? `<span class="stay__total">${esc(h.total)}</span>` : ''}
-          <span class="stay__chips">${h.score ? `<span class="stay__score">Skor ${esc(h.score)}${h.reviews ? ` · ${esc(h.reviews)} ulasan` : ''}</span>` : ''}${h.promo ? '<span class="tag tag--big">Promo akhir tahun</span>' : ''}${h.deal ? `<span class="stay__deal">${esc(h.deal)}</span>` : ''}</span>
+          <span class="stay__chips">${h.src ? `<span class="stay__src stay__src--${h.src === 'Agoda' ? 'ag' : 'bk'}">${esc(h.src)}</span>` : ''}${h.disc ? `<span class="stay__deal">${esc(h.disc)}</span>` : ''}${h.score ? `<span class="stay__score">Skor ${esc(h.score)}${h.reviews ? ` · ${esc(h.reviews)} ulasan` : ''}</span>` : ''}${h.promo ? '<span class="tag tag--big">Promo akhir tahun</span>' : ''}${h.deal ? `<span class="stay__deal">${esc(h.deal)}</span>` : ''}</span>
         </li>`).join('')}
       </ul>
-      <p class="route__links"><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Cek ketersediaan di ${esc(c.city)}</a></p>
+      <p class="route__links">${(c.links || [{ label: '', url: c.url }]).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">Cek ${esc(c.city)}${l.label ? ' di ' + esc(l.label) : ''}</a>`).join('')}</p>
     </section>`).join('')}`;
 }
 
