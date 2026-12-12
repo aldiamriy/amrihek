@@ -254,7 +254,7 @@ function renderStays() {
     <p class="stay__note">${esc(st.note)}</p>
     ${st.cities.map((c) => `
     <section class="route__trip" aria-label="Penginapan ${esc(c.city)}">
-      <h3 class="stay__city">${flapHTML('penginapan')} ${esc(c.city)}</h3>
+      <h3 class="stay__city">${flapHTML('penginapan')} ${esc(c.city)}${c.when ? ` <span class="stay__when">${esc(c.when)}</span>` : ''}</h3>
       <ul class="stay__list">${c.hotels.map((h) => `
         <li class="stay__item">
           <span class="stay__name">${esc(h.name)}</span>

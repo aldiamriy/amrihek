@@ -403,3 +403,4 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .stay__area { color: var(--muted); font-size: .9rem; }
 .stay__price { font: 600 .95rem var(--f-mono); }
 .stay__deal { font-size: .88rem; background: var(--c-penginapan); color: var(--flap-ink); padding: 2px 8px; border-radius: var(--r-sm); justify-self: start; }
+.stay__when { font: 500 .9rem var(--f-mono); color: var(--muted); }
