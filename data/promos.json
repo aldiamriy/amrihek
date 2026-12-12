@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2159,6 +2159,20 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-12"
+    },
+    {
+      "id": "tripcom-newuser-flight-2026",
+      "category": "pesawat",
+      "app": "Trip.com",
+      "title": "Pengguna baru: diskon 10% tiket pesawat s.d Rp150rb",
+      "detail": "Kupon diklaim di halaman My First Trip, tanpa mengetik kode. Domestik 10% s.d Rp150.000, internasional 10% s.d Rp250.000, tanpa minimum transaksi. Kuota diisi ulang tiap Selasa dan cepat habis: saat dicek 13 Des stok minggu ini sudah habis, isi ulang berikutnya Selasa 15 Des. Hanya untuk akun Trip.com yang belum pernah memesan.",
+      "code": null,
+      "discount": "10% s.d Rp150rb domestik, Rp250rb internasional",
+      "minSpend": null,
+      "validUntil": "2026-12-31",
+      "url": "https://id.trip.com/sale/w/40091/newuser.html",
+      "verified": true,
+      "addedAt": "2026-12-13"
     }
   ],
   "sources": [
@@ -2171,6 +2185,11 @@
       "category": "pesawat",
       "app": "tiket.com",
       "url": "https://www.tiket.com/promo"
+    },
+    {
+      "category": "pesawat",
+      "app": "Trip.com",
+      "url": "https://id.trip.com/hot/articles/promo-tiket-pesawat.html"
     },
     {
       "category": "pesawat",
