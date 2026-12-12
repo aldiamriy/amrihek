@@ -1,16 +1,17 @@
 'use strict';
 
 // Ikon digambar sendiri, satu bentuk per kategori, isi penuh supaya terbaca di ubin kecil.
+// Urutan tab mengikuti prioritas pemilik: kuliner dan hiburan dulu, transportasi menyusul.
 const CAT = {
-  pesawat: { code: 'PSW', label: 'Pesawat', icon: 'M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z' },
-  kereta: { code: 'KA', label: 'Kereta', icon: 'M12 2C8 2 4 2.5 4 6v9.5A3.5 3.5 0 0 0 7.5 19L6 20.5v.5h2l2-2h4l2 2h2v-.5L16.5 19a3.5 3.5 0 0 0 3.5-3.5V6c0-3.5-4-4-8-4zM7.5 17a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM11 10H6V6h5zm2 0V6h5v4zm3.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z' },
-  bus: { code: 'BUS', label: 'Bus', icon: 'M4 16c0 .9.4 1.7 1 2.2V20a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h8v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1.8c.6-.5 1-1.3 1-2.2V6c0-3.5-3.6-4-8-4S4 2.5 4 6zm3.5 1a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM18 11H6V6h12z' },
   makanan: { code: 'MKN', label: 'Makanan', icon: 'M11 9H9V2H7v7H5V2H3v7c0 2.1 1.7 3.8 3.8 4V22h2.5v-9c2-.2 3.7-1.9 3.7-4V2h-2zm5-3v8h2.5v8H21V2c-2.8 0-5 2.2-5 4z' },
   minuman: { code: 'MNM', label: 'Minuman', icon: 'M5 6h14v2H5zm1 3h12l-1.5 13h-9zm6.4-7.6 4 .9-.4 1.9-2.2-.5-.3 1.3h-2z' },
-  barang: { code: 'BRG', label: 'Barang', icon: 'M12 1a5 5 0 0 0-5 5v1H3v15h18V7h-4V6a5 5 0 0 0-5-5zm0 2a3 3 0 0 1 3 3v1H9V6a3 3 0 0 1 3-3z', evenodd: true },
-  pakaian: { code: 'PKN', label: 'Pakaian', icon: 'M8 2 2 5.5 4 10l2.5-1V22h11V9l2.5 1 2-4.5L16 2c-.5 1.7-2.1 3-4 3S8.5 3.7 8 2z' },
   hiburan: { code: 'HBR', label: 'Hiburan', icon: 'M2 6h20v4a2 2 0 0 0 0 4v4H2v-4a2 2 0 0 0 0-4zm13 2v2h1.5V8zm0 3v2h1.5v-2zm0 3v2h1.5v-2z', evenodd: true },
+  pakaian: { code: 'PKN', label: 'Pakaian', icon: 'M8 2 2 5.5 4 10l2.5-1V22h11V9l2.5 1 2-4.5L16 2c-.5 1.7-2.1 3-4 3S8.5 3.7 8 2z' },
+  bus: { code: 'BUS', label: 'Bus', icon: 'M4 16c0 .9.4 1.7 1 2.2V20a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h8v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1.8c.6-.5 1-1.3 1-2.2V6c0-3.5-3.6-4-8-4S4 2.5 4 6zm3.5 1a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM18 11H6V6h12z' },
   penginapan: { code: 'INP', label: 'Penginapan', icon: 'M2 5h2.5v8.5H11V8h7.5A3.5 3.5 0 0 1 22 11.5V20h-2.5v-3h-15v3H2zm5.5 2.5a2.25 2.25 0 1 1 0 4.5 2.25 2.25 0 0 1 0-4.5z' },
+  pesawat: { code: 'PSW', label: 'Pesawat', icon: 'M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z' },
+  kereta: { code: 'KA', label: 'Kereta', icon: 'M12 2C8 2 4 2.5 4 6v9.5A3.5 3.5 0 0 0 7.5 19L6 20.5v.5h2l2-2h4l2 2h2v-.5L16.5 19a3.5 3.5 0 0 0 3.5-3.5V6c0-3.5-4-4-8-4zM7.5 17a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM11 10H6V6h5zm2 0V6h5v4zm3.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z' },
+  barang: { code: 'BRG', label: 'Barang', icon: 'M12 1a5 5 0 0 0-5 5v1H3v15h18V7h-4V6a5 5 0 0 0-5-5zm0 2a3 3 0 0 1 3 3v1H9V6a3 3 0 0 1 3-3z', evenodd: true },
 };
 const catIcon = (k) => CAT[k] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path ${CAT[k].evenodd ? 'fill-rule="evenodd" ' : ''}d="${CAT[k].icon}"/></svg>` : '';
 const flapHTML = (k, extra = '') => `<span class="flap flap--${esc(k)}${extra}">${catIcon(k)}${CAT[k]?.code ?? '?'}</span>`;
@@ -181,7 +182,7 @@ function renderBoard() {
   if (!state.data && !state.error) {
     board.setAttribute('aria-busy', 'true');
     rows.innerHTML = '';
-    box.innerHTML = `<div class="loading" aria-hidden="true">${Object.keys(CAT).map((k) => flapHTML(k)).join('')}</div><p>Memuat papan promo…</p>`;
+    box.innerHTML = `<div class="loading" aria-hidden="true">${Object.keys(CAT).slice(0, 4).map((k) => flapHTML(k)).join('')}</div><p>Memuat papan promo…</p>`;
     return;
   }
   board.setAttribute('aria-busy', 'false');
@@ -198,7 +199,13 @@ function renderBoard() {
   const active = all.filter((p) => statusOf(p).key !== 'expired').length;
   const updated = state.data?.updated ? fmtDate.format(new Date(state.data.updated + 'T00:00:00')) : '';
   const nNew = state.newIds.size;
-  meta.innerHTML = `${active} promo berlaku · data dikurasi ${esc(updated)}${nNew ? ` · <strong>${nNew} baru dalam 24 jam terakhir</strong>` : ''}`;
+  const today = all.filter((p) => daysLeft(p.validUntil) === 0).length;
+  meta.innerHTML = [
+    `<strong>${active} promo berlaku</strong>`,
+    nNew ? `${nNew} baru hari ini` : '',
+    today ? `<span class="meta--hot">${today} berakhir hari ini</span>` : '',
+    `dicek ${esc(updated)}`,
+  ].filter(Boolean).join(' · ');
 
   renderRoutes();
   renderStays();
@@ -262,7 +269,8 @@ function renderStays() {
           <span class="stay__name">${esc(h.name)}</span>
           <span class="stay__area">${esc(h.area || '')}</span>
           <span class="stay__price">${h.priceFrom ? esc(h.priceFrom) : 'cek harga'}</span>
-          ${h.deal ? `<span class="stay__deal">${esc(h.deal)}</span>` : ''}
+          ${h.total ? `<span class="stay__total">${esc(h.total)}</span>` : ''}
+          <span class="stay__chips">${h.score ? `<span class="stay__score">Skor ${esc(h.score)}${h.reviews ? ` · ${esc(h.reviews)} ulasan` : ''}</span>` : ''}${h.promo ? '<span class="tag tag--big">Promo akhir tahun</span>' : ''}${h.deal ? `<span class="stay__deal">${esc(h.deal)}</span>` : ''}</span>
         </li>`).join('')}
       </ul>
       <p class="route__links"><a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Cek ketersediaan di ${esc(c.city)}</a></p>
@@ -282,9 +290,14 @@ function renderWatch() {
 
   const muted = new Set(read(LS.muted, []));
   const apps = appsList();
+  // Ratusan aplikasi menjadi tembok tombol di HP, jadi tampilkan 12 dulu dan sisanya lewat tombol.
+  const FOLD = 12;
+  const shown = state.followAll ? apps : apps.slice(0, FOLD);
   $('#followList').innerHTML = apps.length
-    ? apps.map((a) => `<button type="button" class="chip" data-follow="${esc(a)}" aria-pressed="${!muted.has(a)}"><span class="chip__mark" aria-hidden="true"></span>${esc(a)}</button>`).join('')
+    ? shown.map((a) => `<button type="button" class="chip" data-follow="${esc(a)}" aria-pressed="${!muted.has(a)}"><span class="chip__mark" aria-hidden="true"></span>${esc(a)}</button>`).join('')
+      + (apps.length > FOLD ? `<button type="button" class="btn btn--ghost follow__more" data-act="follow-more" aria-expanded="${!!state.followAll}">${state.followAll ? 'Ringkas daftar' : `Tampilkan semua ${apps.length} aplikasi`}</button>` : '')
     : '<p class="hint">Daftar aplikasi muncul setelah data termuat.</p>';
+  $('#followCount').textContent = apps.length ? `${apps.length - muted.size} dari ${apps.length} diikuti` : '';
 
   const soon = list.filter((p) => statusOf(p).key === 'soon').length;
   const badge = $('#watchCount');
@@ -312,11 +325,13 @@ function renderSources() {
 /* ---------- Kabar otomatis ---------- */
 const feed = { data: null, error: null, loading: false, cat: 'all', big: false, route: false, newIds: new Set(), at: 0 };
 const relTime = new Intl.RelativeTimeFormat('id-ID', { numeric: 'auto' });
+// Versi ringkas supaya sumber dan waktu muat satu baris di HP.
 function ago(iso) {
-  const min = Math.round((Date.parse(iso) - Date.now()) / 60000);
-  if (min > -60) return relTime.format(Math.min(min, 0), 'minute');
-  if (min > -1440) return relTime.format(Math.round(min / 60), 'hour');
-  return relTime.format(Math.round(min / 1440), 'day');
+  const min = Math.max(0, Math.round((Date.now() - Date.parse(iso)) / 60000));
+  if (min < 1) return 'baru saja';
+  if (min < 60) return `${min} mnt lalu`;
+  if (min < 1440) return `${Math.round(min / 60)} jam lalu`;
+  return `${Math.round(min / 1440)} hari lalu`;
 }
 
 async function loadFeed() {
@@ -374,8 +389,9 @@ function feedRowHTML(it) {
   return `<li class="row"><a class="feed__link" href="${esc(it.link)}" target="_blank" rel="noopener noreferrer">
     <span class="row__flap">${flapHTML(it.category)}</span>
     <span>
-      <span class="feed__src">${esc(it.source || 'Sumber berita')} <span class="feed__time">${esc(ago(it.publishedAt))}</span> ${tags}</span>
+      <span class="feed__src"><span class="feed__name">${esc(it.source || 'Sumber berita')}</span> · <span class="feed__time">${esc(ago(it.publishedAt))}</span></span>
       <span class="feed__title">${esc(it.title)}</span>
+      ${tags ? `<span class="feed__tags">${tags}</span>` : ''}
     </span>
   </a></li>`;
 }
@@ -395,7 +411,7 @@ const SOCIAL_Q = {
 };
 function renderSocial() {
   const qs = SOCIAL_Q[feed.cat] || SOCIAL_Q.all;
-  $('#socialLinks').innerHTML = 'Cari juga di Threads: ' + qs.map((q) =>
+  $('#socialLinks').innerHTML = '<span class="social__lbl">Cari juga di Threads</span>' + qs.map((q) =>
     `<a href="https://www.threads.com/search?q=${encodeURIComponent(q)}&serp_type=default" target="_blank" rel="noopener noreferrer">${esc(q)}</a>`).join('');
 }
 
@@ -415,7 +431,7 @@ function renderFeed() {
         <p>${navigator.onLine ? 'Server kabar tidak menjawab. Coba lagi sebentar.' : 'Perangkat sedang offline.'} Papan promo tetap bisa dibuka.</p>
         <button class="btn btn--primary" type="button" data-act="feed-retry">Coba muat lagi</button>`;
     } else {
-      box.innerHTML = `<div class="loading" aria-hidden="true">${Object.keys(CAT).map((k) => flapHTML(k)).join('')}</div><p>Menarik kabar promo terbaru…</p>`;
+      box.innerHTML = `<div class="loading" aria-hidden="true">${Object.keys(CAT).slice(0, 4).map((k) => flapHTML(k)).join('')}</div><p>Menarik kabar promo terbaru…</p>`;
     }
     return;
   }
@@ -659,6 +675,7 @@ function bind() {
     const act = e.target.closest('[data-act]')?.dataset.act;
     if (act === 'retry') loadData();
     if (act === 'feed-retry') loadFeed();
+    if (act === 'follow-more') { state.followAll = !state.followAll; renderWatch(); }
     if (act === 'clear') { state.q = ''; $('#q').value = ''; renderBoard(); $('#q').focus(); }
     const chip = e.target.closest('[data-follow]');
     if (chip) {

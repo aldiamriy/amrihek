@@ -272,7 +272,7 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .state { padding: 36px 12px; display: grid; gap: 12px; justify-items: start; max-width: 56ch; }
 .state p { margin: 0; }
 .state__title { font: 700 1.3rem/1.2 var(--f-display); }
-.state .loading { display: flex; gap: 4px; }
+.state .loading { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
 .loading .flap { animation: none; }
 @media (prefers-reduced-motion: no-preference) {
   .loading .flap { animation: flip 1s steps(2, jump-none) infinite; }
@@ -394,9 +394,11 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 }
 .feed__link:hover { background: var(--surface); }
 .feed__link .row__flap { grid-area: auto; padding-top: 2px; }
-.feed__src { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: .88rem; color: var(--muted); }
+.feed__src { display: flex; align-items: baseline; gap: 6px; min-width: 0; font-size: .85rem; color: var(--muted); }
+.feed__name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.feed__tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .feed__title { display: block; font: 600 1.1rem/1.3 var(--f-display); margin-top: 2px; overflow-wrap: anywhere; }
-.feed__time { font-family: var(--f-mono); font-size: .8rem; }
+.feed__time { flex: none; white-space: nowrap; }
 .tag--app { border: 1px solid var(--line); color: var(--ink); }
 .tag--code { background: var(--tile); color: var(--tile-ink); font-family: var(--f-mono); }
 @media (min-width: 900px) { .feed__link { padding: 14px 12px; grid-template-columns: 64px 1fr; } }
@@ -407,8 +409,10 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .tag--big { background: var(--accent); color: var(--on-accent); }
 .tag--route { background: var(--c-pesawat); color: var(--flap-ink); }
 .feed__link .flap .ico, .row__flap .flap .ico { margin-right: .25em; }
-.social { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; margin: 12px 0 0; color: var(--muted); font-size: .92rem; }
-.social a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--ink); }
+.social { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0 0; color: var(--muted); font-size: .9rem; }
+.social__lbl { flex-basis: 100%; font-weight: 600; }
+.social a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 12px; border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--surface); font-weight: 600; color: var(--ink); text-decoration: none; }
+.social a:hover { border-color: var(--muted); }
 
 /* Papan penginapan hemat */
 .stay__note { color: var(--muted); font-size: .92rem; margin: 0 0 12px; }
@@ -420,3 +424,10 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .stay__price { font: 600 .95rem var(--f-mono); }
 .stay__deal { font-size: .88rem; background: var(--c-penginapan); color: var(--flap-ink); padding: 2px 8px; border-radius: var(--r-sm); justify-self: start; }
 .stay__when { font: 500 .9rem var(--f-mono); color: var(--muted); }
+
+.meta--hot { color: var(--danger); font-weight: 600; }
+.follow__more { min-height: 44px; }
+.stay__total { font-size: .85rem; color: var(--muted); }
+.stay__chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.stay__score { font-size: .82rem; font-weight: 600; background: var(--c-penginapan); color: var(--flap-ink); padding: 2px 8px; border-radius: var(--r-sm); }
+.stay__chips .tag { height: auto; padding: 3px 8px; }

@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=11">
+  <link rel="stylesheet" href="styles.css?v=12">
   <script>
     (function () {
       // Kunci baru sejak tema pastel: pilihan gelap lama dibuang supaya semua mulai dari terang.
@@ -121,7 +121,7 @@
         </div>
         <button class="btn btn--ghost" type="button" id="feedReload">Muat ulang kabar</button>
       </div>
-      <p class="hint">Ditarik otomatis dari Google Berita dan katalogpromosi.com setiap 10 menit, 7 hari terakhir. Ini judul, belum dicek satu per satu: buka sumbernya untuk syarat lengkap, lalu catat ke papan bila cocok.</p>
+      <p class="hint">Berita promo 7 hari terakhir dari Google Berita dan katalogpromosi.com, diperbarui tiap 10 menit. Ketuk judul untuk baca syarat lengkapnya.</p>
       <div class="seg" role="radiogroup" aria-label="Kategori kabar" id="feedSeg"></div>
       <div class="quick" aria-label="Saring kabar">
         <button type="button" class="chip chip--toggle" data-toggle="feed.big" aria-pressed="false"><span class="chip__mark" aria-hidden="true"></span>Promo besar</button>
@@ -146,13 +146,13 @@
         <button class="btn btn--primary" type="button" id="notifBtn">Nyalakan notifikasi</button>
       </div>
 
-      <h2 class="h2">Aplikasi yang diikuti</h2>
-      <p class="hint">Semua aplikasi diikuti, termasuk yang baru masuk papan. Promo baru dari aplikasi yang diikuti ditandai <span class="tag tag--new">Baru</span> dan dikirim sebagai notifikasi. Ketuk untuk berhenti mengikuti.</p>
-      <div class="follow" id="followList"></div>
-
       <h2 class="h2">Promo tersimpan</h2>
       <ol class="rows" id="savedRows"></ol>
       <div class="state" id="savedState"></div>
+
+      <h2 class="h2">Aplikasi yang diikuti</h2>
+      <p class="hint"><strong id="followCount"></strong>. Promo baru dari aplikasi ini ditandai <span class="tag tag--new">Baru</span> dan dikirim sebagai notifikasi. Ketuk nama aplikasi untuk berhenti mengikuti.</p>
+      <div class="follow" id="followList"></div>
     </section>
 
     <!-- SUMBER -->
@@ -200,15 +200,15 @@
       <label class="field">
         <span>Kategori</span>
         <select name="category" required>
-          <option value="pesawat">Pesawat</option>
-          <option value="kereta">Kereta</option>
-          <option value="bus">Bus</option>
           <option value="makanan">Makanan</option>
           <option value="minuman">Minuman</option>
-          <option value="barang">Barang</option>
-          <option value="pakaian">Pakaian</option>
-          <option value="penginapan">Penginapan</option>
           <option value="hiburan">Hiburan</option>
+          <option value="pakaian">Pakaian</option>
+          <option value="bus">Bus</option>
+          <option value="penginapan">Penginapan</option>
+          <option value="pesawat">Pesawat</option>
+          <option value="kereta">Kereta</option>
+          <option value="barang">Barang</option>
         </select>
       </label>
       <label class="field">
@@ -251,6 +251,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=11" defer></script>
+  <script src="app.js?v=12" defer></script>
 </body>
 </html>

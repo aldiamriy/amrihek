@@ -1904,7 +1904,7 @@
   "stays": {
     "budget": 500000,
     "dates": "rute 25 Des 2026 sampai 5 Jan 2027",
-    "note": "Booking.com, 2 dewasa 1 kamar, dicek 12 Des 2026 malam, sudah termasuk pajak. Urutan per kota dari skor ulasan. Harga dan kamar bisa berubah sewaktu-waktu, jadi pesan secepatnya. Total termurah keempat kota sekitar Rp2,8 juta; kombinasi dengan ulasan lebih banyak sekitar Rp3,2 juta.",
+    "note": "Harga Booking.com untuk 2 dewasa, 1 kamar, sudah termasuk pajak, dicek 12 Des 2026. Diurutkan dari skor ulasan. Musim Nataru, kamar murah cepat habis.",
     "cities": [
       {
         "city": "Yogyakarta",
@@ -1915,37 +1915,49 @@
             "name": "Griya Jene Homestay Syariah",
             "area": "Kamar Double · 2 km dari pusat",
             "priceFrom": "Rp338.400/malam",
-            "deal": "Total Rp338.400 · skor 9,2 (66 ulasan) · Promo Akhir Tahun"
+            "score": "9,2",
+            "reviews": "66",
+            "promo": true
           },
           {
             "name": "Sleepy Raccoon Hostel",
             "area": "Double, toilet bersama · 3,8 km dari pusat",
             "priceFrom": "Rp381.900/malam",
-            "deal": "Total Rp381.900 · skor 9,3 (447 ulasan)"
+            "score": "9,3",
+            "reviews": "447",
+            "promo": false
           },
           {
             "name": "Abrakadabra 747",
             "area": "Double, kamar mandi pribadi · 1,5 km dari pusat",
             "priceFrom": "Rp447.273/malam",
-            "deal": "Total Rp447.273 · skor 8,8 (217 ulasan)"
+            "score": "8,8",
+            "reviews": "217",
+            "promo": false
           },
           {
             "name": "Ndalem Diajeng",
             "area": "Double AC, kamar mandi bersama · 1,2 km dari pusat",
             "priceFrom": "Rp450.000/malam",
-            "deal": "Total Rp450.000 · skor 9,1 (335 ulasan)"
+            "score": "9,1",
+            "reviews": "335",
+            "promo": false
           },
           {
             "name": "Rumah Gandrung",
             "area": "Standard Double, kipas angin · 1,1 km dari pusat",
             "priceFrom": "Rp475.000/malam",
-            "deal": "Total Rp475.000 · skor 9,0 (170 ulasan)"
+            "score": "9,0",
+            "reviews": "170",
+            "promo": false
           },
           {
             "name": "Rumah Sawah",
             "area": "Standard Twin · 3,3 km dari pusat",
             "priceFrom": "Rp500.000/malam",
-            "deal": "Total Rp500.000 · skor 9,8 (128 ulasan)"
+            "score": "9,8",
+            "reviews": "128",
+            "promo": false
           }
         ]
       },
@@ -1958,31 +1970,46 @@
             "name": "Cahya Nirwana Hotel Purwokerto",
             "area": "Standard Twin · 0,5 km dari pusat",
             "priceFrom": "Rp276.250/malam",
-            "deal": "Total 2 malam Rp552.500 · skor 10 (1 ulasan)"
+            "total": "Total 2 malam Rp552.500",
+            "score": "10",
+            "reviews": "1",
+            "promo": false
           },
           {
             "name": "RedDoorz Syariah near UNSOED",
             "area": "Standard Double · 4,3 km dari pusat",
             "priceFrom": "Rp341.533/malam",
-            "deal": "Total 2 malam Rp683.066 · skor 9,0 (5 ulasan) · Promo Akhir Tahun"
+            "total": "Total 2 malam Rp683.066",
+            "score": "9,0",
+            "reviews": "5",
+            "promo": true
           },
           {
             "name": "RedDoorz at Syariah House Purwokerto",
             "area": "Standard Double · 1,6 km dari pusat",
             "priceFrom": "Rp385.709/malam",
-            "deal": "Total 2 malam Rp771.418 · skor 8,4 (25 ulasan) · Promo Akhir Tahun"
+            "total": "Total 2 malam Rp771.418",
+            "score": "8,4",
+            "reviews": "25",
+            "promo": true
           },
           {
             "name": "RedDoorz Syariah near Alun Alun Purwokerto 2",
             "area": "Twin · 2,4 km dari pusat",
             "priceFrom": "Rp396.543/malam",
-            "deal": "Total 2 malam Rp793.086 · skor 8,3 (3 ulasan) · Promo Akhir Tahun"
+            "total": "Total 2 malam Rp793.086",
+            "score": "8,3",
+            "reviews": "3",
+            "promo": true
           },
           {
             "name": "Sans Stay Syariah Asyifa Purwokerto",
             "area": "Superior Double, bintang 3 · 1,2 km dari pusat",
             "priceFrom": "Rp497.395/malam",
-            "deal": "Total 2 malam Rp994.790 · skor 10 (1 ulasan) · Promo Akhir Tahun"
+            "total": "Total 2 malam Rp994.790",
+            "score": "10",
+            "reviews": "1",
+            "promo": true
           }
         ]
       },
@@ -1995,37 +2022,55 @@
             "name": "Crown Guest House",
             "area": "Double/Twin, kamar mandi bersama · Ambarawa, 2,1 km dari pusat",
             "priceFrom": "Rp250.000/malam",
-            "deal": "Total 3 malam Rp750.000 · skor 8,7 (41 ulasan)"
+            "total": "Total 3 malam Rp750.000",
+            "score": "8,7",
+            "reviews": "41",
+            "promo": false
           },
           {
             "name": "Hotel Arjuna Sari Bandungan",
             "area": "Budget Double · Bandungan, 7,7 km dari Ambarawa",
             "priceFrom": "Rp240.468/malam",
-            "deal": "Total 3 malam Rp721.404 · skor 9,0 (1 ulasan) · Promo Akhir Tahun"
+            "total": "Total 3 malam Rp721.404",
+            "score": "9,0",
+            "reviews": "1",
+            "promo": true
           },
           {
             "name": "Urbanview Syariah Zidney 3 Salatiga",
             "area": "Superior Double · Salatiga, 1,3 km dari pusat",
             "priceFrom": "Rp248.611/malam",
-            "deal": "Total 3 malam Rp745.834 · skor 7,7 (3 ulasan) · Promo Akhir Tahun"
+            "total": "Total 3 malam Rp745.834",
+            "score": "7,7",
+            "reviews": "3",
+            "promo": true
           },
           {
             "name": "Nirvana House (Guest House Syariah)",
             "area": "Kamar Twin · Salatiga, 1,3 km dari pusat",
             "priceFrom": "Rp378.000/malam",
-            "deal": "Total 3 malam Rp1.134.000 · skor 8,7 (16 ulasan)"
+            "total": "Total 3 malam Rp1.134.000",
+            "score": "8,7",
+            "reviews": "16",
+            "promo": false
           },
           {
             "name": "Hotel 168 Salatiga",
             "area": "Standard Double, bintang 3 · Salatiga, 1,9 km dari pusat",
             "priceFrom": "Rp400.000/malam",
-            "deal": "Total 3 malam Rp1.200.000 · skor 8,8 (28 ulasan)"
+            "total": "Total 3 malam Rp1.200.000",
+            "score": "8,8",
+            "reviews": "28",
+            "promo": false
           },
           {
             "name": "Kencana INN",
             "area": "Kamar Twin · 6 km dari Ambarawa",
             "priceFrom": "Rp421.500/malam",
-            "deal": "Total 3 malam Rp1.264.500 · skor 7,2 (5 ulasan)"
+            "total": "Total 3 malam Rp1.264.500",
+            "score": "7,2",
+            "reviews": "5",
+            "promo": false
           }
         ]
       },
@@ -2038,37 +2083,55 @@
             "name": "Nafaka Hostel and Tours",
             "area": "Double, kamar mandi bersama · 4,1 km dari pusat",
             "priceFrom": "Rp240.000/malam",
-            "deal": "Total 5 malam Rp1.200.000 · skor 9,7 (27 ulasan)"
+            "total": "Total 5 malam Rp1.200.000",
+            "score": "9,7",
+            "reviews": "27",
+            "promo": false
           },
           {
             "name": "Terima Kasih Malang Hostel",
             "area": "Kamar Double · 2 km dari pusat",
             "priceFrom": "Rp261.943/malam",
-            "deal": "Total 5 malam Rp1.309.713 · skor 9,5 (223 ulasan) · Promo Akhir Tahun"
+            "total": "Total 5 malam Rp1.309.713",
+            "score": "9,5",
+            "reviews": "223",
+            "promo": true
           },
           {
             "name": "Bobopod Alun-Alun Malang",
             "area": "Sky Double (kapsul) · 0,8 km dari pusat",
             "priceFrom": "Rp344.383/malam",
-            "deal": "Total 5 malam Rp1.721.917 · skor 8,7 (328 ulasan)"
+            "total": "Total 5 malam Rp1.721.917",
+            "score": "8,7",
+            "reviews": "328",
+            "promo": false
           },
           {
             "name": "KalaKoala Hostel",
             "area": "Kamar Twin · 2,9 km dari pusat",
             "priceFrom": "Rp354.684/malam",
-            "deal": "Total 5 malam Rp1.773.420 · skor 9,4 (283 ulasan) · Promo Akhir Tahun"
+            "total": "Total 5 malam Rp1.773.420",
+            "score": "9,4",
+            "reviews": "283",
+            "promo": true
           },
           {
             "name": "INNI Homestay",
             "area": "Double atau Twin · 5 km dari pusat",
             "priceFrom": "Rp455.000/malam",
-            "deal": "Total 5 malam Rp2.275.000 · skor 9,7 (778 ulasan)"
+            "total": "Total 5 malam Rp2.275.000",
+            "score": "9,7",
+            "reviews": "778",
+            "promo": false
           },
           {
             "name": "Casa de Vie Tunggulwulung",
             "area": "Deluxe Double · 6 km dari pusat",
             "priceFrom": "Rp470.000/malam",
-            "deal": "Total 5 malam Rp2.350.000 · skor 9,0 (221 ulasan)"
+            "total": "Total 5 malam Rp2.350.000",
+            "score": "9,0",
+            "reviews": "221",
+            "promo": false
           }
         ]
       }
