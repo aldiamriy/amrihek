@@ -165,8 +165,8 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 
 /* Controls */
 .controls { display: grid; gap: 12px; margin-bottom: 16px; }
-.seg { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; }
-.seg::-webkit-scrollbar { display: none; }
+/* Kategori dibungkus, bukan digeser: semua pilihan terlihat sekaligus. */
+.seg { display: flex; flex-wrap: wrap; gap: 6px; padding: 2px; }
 .seg__btn {
   flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px;
   border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--surface);
@@ -187,6 +187,22 @@ main { max-width: 1120px; margin: 0 auto; padding: var(--gap); outline: none; }
 .seg__btn[aria-checked="true"]:not([data-cat="all"]):not([data-fcat="all"]) { color: var(--flap-ink); border-color: var(--flap-ink); }
 .seg__btn { padding-left: 8px; }
 .seg__btn[data-cat="all"], .seg__btn[data-fcat="all"] { padding-left: 16px; }
+.seg__ico--all { background: transparent; color: currentColor; }
+/* HP: grid 5 kolom, ikon di atas label, jadi 10 kategori muat dalam 2 baris. */
+@media (max-width: 599px) {
+  .seg { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .seg .seg__btn, .seg .seg__btn[data-cat="all"], .seg .seg__btn[data-fcat="all"] {
+    flex-direction: column; justify-content: center; gap: 4px;
+    min-height: 66px; padding: 8px 0; min-width: 0;
+    font-size: .7rem; letter-spacing: -.01em; line-height: 1.1; text-align: center;
+  }
+  .seg .seg__ico { margin: 0; }
+  .seg__lbl { white-space: nowrap; }
+}
+@media (max-width: 359px) {
+  .seg { gap: 4px; }
+  .seg .seg__btn, .seg .seg__btn[data-cat="all"], .seg .seg__btn[data-fcat="all"] { font-size: .62rem; letter-spacing: -.02em; }
+}
 .controls__row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .search {
   flex: 1 1 260px; display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px;

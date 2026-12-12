@@ -15,8 +15,10 @@ const CAT = {
 const catIcon = (k) => CAT[k] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path ${CAT[k].evenodd ? 'fill-rule="evenodd" ' : ''}d="${CAT[k].icon}"/></svg>` : '';
 const flapHTML = (k, extra = '') => `<span class="flap flap--${esc(k)}${extra}">${catIcon(k)}${CAT[k]?.code ?? '?'}</span>`;
 function segHTML(attr) {
-  return `<button type="button" role="radio" class="seg__btn" ${attr}="all" aria-checked="true">Semua</button>` +
-    Object.entries(CAT).map(([k, c]) => `<button type="button" role="radio" class="seg__btn" ${attr}="${k}" aria-checked="false"><span class="seg__ico flap--${k}">${catIcon(k)}</span>${c.label}</button>`).join('');
+  // "Semua" memakai ikon empat kotak: semua kategori sekaligus.
+  const all = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>';
+  return `<button type="button" role="radio" class="seg__btn" ${attr}="all" aria-checked="true"><span class="seg__ico seg__ico--all">${all}</span><span class="seg__lbl">Semua</span></button>` +
+    Object.entries(CAT).map(([k, c]) => `<button type="button" role="radio" class="seg__btn" ${attr}="${k}" aria-checked="false"><span class="seg__ico flap--${k}">${catIcon(k)}</span><span class="seg__lbl">${c.label}</span></button>`).join('');
 }
 
 // Rute yang dipantau dan aturan "promo besar", dipakai untuk filter cepat di Papan dan Kabar.
