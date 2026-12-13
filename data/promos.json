@@ -3455,9 +3455,9 @@
       },
       {
         "name": "Museum Angkut",
-        "tip": "Pertunjukan Man on Fire tiap hari jam 15.15 di Gangster Town, gratis, dan areanya padat. Menurut Metro TV buka 08.30 sampai 16.30, loket terakhir 15.00. Tiket sekitar Rp110.000.",
+        "tip": "Pertunjukan Man on Fire tiap hari jam 15.15 di Gangster Town, gratis, dan areanya padat. Jam buka beda antarsumber: Metro TV menulis 08.30 sampai 16.30, Traveloka menulis 12.00 sampai 20.00 (penukaran terakhir 19.00), jadi cek dulu. Tiket sekitar Rp110.000.",
         "id": "angkut",
-        "when": "Sebelum 15.00 (loket terakhir), show 15.15"
+        "when": "Show 15.15, cek jam buka dulu"
       },
       {
         "name": "Jatim Park 3",
