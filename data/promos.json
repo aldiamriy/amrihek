@@ -3445,6 +3445,22 @@
       {
         "label": "Metro TV (tiket JP1 dan Angkut)",
         "url": "https://www.metrotvnews.com/read/bD2Cwo4o-tiket-jatim-park-1-museum-tubuh-dan-museum-angkut-mulai-rp40-ribuan"
+      },
+      {
+        "label": "detikJatim (tiket Selecta, Jul 2026)",
+        "url": "https://www.detik.com/jatim/wisata/d-8566616/taman-rekreasi-selecta-batu-wisata-ikonik-malang-yang-masih-jadi-favorit"
+      },
+      {
+        "label": "Disway Malang (tiket Songgoriti, Sep 2026)",
+        "url": "https://malang.disway.id/kulineran-pelesiran/read/22799/songgoriti-hot-springs-batu-tiket-rp40-ribu-jacuzzi-air-belerang-dan-kuliner-di-tengah-bukit"
+      },
+      {
+        "label": "harga.web.id (tiket Sengkaling, Mar 2025)",
+        "url": "https://harga.web.id/lokasi-wahana-dan-harga-tiket-sengkaling-di-malang.info"
+      },
+      {
+        "label": "Lestelita (Klub Bunga, Apr 2026)",
+        "url": "https://www.lestelita.com/2026/04/tak-hanya-menginap-di-villa-klub-bunga.html"
       }
     ],
     "plan": {
@@ -4084,7 +4100,8 @@
               "name": "Tiket terusan",
               "price": "Rp80.000",
               "inc": "Masing-masing sekali main: Dino Ranch, Bioskop 4D, Bianglala, Garden Tram, Sky Bike, Paddle Boat, Mini Bumper Car, Dino Ride, Tagada Disco, waterpark, kolam renang",
-              "warn": "Tidak termasuk parkir; wahana tutup saat cuaca buruk"
+              "warn": "Tidak termasuk parkir; wahana tutup saat cuaca buruk",
+              "hi": "Rp80.000"
             },
             {
               "name": "Paket berempat, tiket masuk",
@@ -4098,7 +4115,10 @@
             "Tunjukkan e-voucher dan KTP di loket, sekali masuk.",
             "Tidak bisa refund atau ganti jadwal.",
             "Dilarang bawa makanan, minuman, dan hewan."
-          ]
+          ],
+          "nataru": true,
+          "hiSrc": "detikJatim",
+          "nataruNote": "detikJatim (9 Jul 2026): paket wahana Rp80.000 berlaku sama di hari biasa, akhir pekan, dan musim ramai. Untuk tiket masuk dan paket berempat, sumber tidak menyebut harga libur."
         },
         {
           "place": "songgoriti",
@@ -4108,17 +4128,24 @@
           "items": [
             {
               "name": "Tiket masuk hari kerja",
-              "price": "Rp40.000"
+              "price": "Rp40.000",
+              "hi": "Rp40.000",
+              "hiWhen": "Kamis 31 Des, Senin 4 Jan, Selasa 5 Jan"
             },
             {
               "name": "Tiket masuk akhir pekan",
-              "price": "Rp50.000"
+              "price": "Rp50.000",
+              "hi": "Rp50.000",
+              "hiWhen": "Jumat 1 Jan sampai Minggu 3 Jan"
             }
           ],
           "rules": [
             "Traveloka menandainya bisa refund dan ganti jadwal.",
             "Isi tiket dan aturan anak tidak tercantum."
-          ]
+          ],
+          "nataru": true,
+          "hiSrc": "Disway",
+          "nataruNote": "Disway (18 Sep 2026): Senin sampai Kamis Rp40.000, Jumat sampai Minggu Rp50.000, anak 0 sampai 3 tahun gratis. Tarif khusus libur nasional tidak disebut, jadi 31 Des bisa saja ikut harga akhir pekan."
         },
         {
           "place": "kusuma",
@@ -4141,7 +4168,8 @@
           "rules": [
             "Anak di bawah 3 tahun gratis, di bawah 5 tahun wajib didampingi.",
             "Tidak bisa refund, ganti jadwal, atau masuk ulang."
-          ]
+          ],
+          "nataruNote": "Harga khusus Nataru belum ditemukan di berita atau akun resmi. Cek ulang di loket atau Traveloka sebelum berangkat."
         },
         {
           "place": "klubbunga",
@@ -4160,7 +4188,8 @@
           ],
           "rules": [
             "Isi paket dan aturan tidak tercantum di halaman."
-          ]
+          ],
+          "nataruNote": "Ulasan April 2026 menyebut reguler Rp40.000 dan terusan Rp120.000 tanpa beda harga akhir pekan. Harga khusus Nataru belum ditemukan."
         },
         {
           "place": "sengkaling",
@@ -4171,18 +4200,25 @@
             {
               "name": "Tiket masuk hari kerja",
               "price": "Rp30.000",
-              "inc": "Senin sampai Jumat kecuali libur nasional"
+              "inc": "Senin sampai Jumat kecuali libur nasional",
+              "hi": "Rp30.000",
+              "hiWhen": "Kamis 31 Des (bukan libur nasional), Senin 4 Jan, Selasa 5 Jan"
             },
             {
               "name": "Tiket masuk akhir pekan dan libur",
               "price": "Rp35.000",
-              "inc": "Sabtu, Minggu, dan libur nasional"
+              "inc": "Sabtu, Minggu, dan libur nasional",
+              "hi": "Rp35.000",
+              "hiWhen": "1 Jan (tanggal merah), 2 dan 3 Jan (akhir pekan)"
             }
           ],
           "rules": [
             "Jam buka hari Minggu tidak tercantum.",
             "Traveloka menandainya bisa refund."
-          ]
+          ],
+          "nataru": true,
+          "hiSrc": "harga 2025",
+          "nataruNote": "Daftar harga Maret 2025: hari biasa Rp30.000, akhir pekan Rp35.000, terusan Rp65.000. Belum ada pengumuman harga Nataru 2026, dan Sengkaling kini dikelola UMM, jadi harga bisa berubah."
         }
       ],
       "rules": [
@@ -4229,7 +4265,7 @@
       "season": {
         "hari": "Hari biasa",
         "nataru": "Libur Nataru",
-        "note": "Dicek di tiket.com tanggal 13 Des untuk 31 Des sampai 5 Jan. Hanya Senin 4 Jan yang dihitung hari biasa; 31 Des, 1 sampai 3 Jan, dan Selasa 5 Jan memakai harga akhir pekan atau musim libur, dan tiket hari kerja tidak dijual."
+        "note": "Dicek di tiket.com tanggal 13 Des (tempat yang tidak dijual di tiket.com memakai berita dan ulasan terbaru, sumbernya tertulis di tiap tempat) untuk 31 Des sampai 5 Jan. Hanya Senin 4 Jan yang dihitung hari biasa; 31 Des, 1 sampai 3 Jan, dan Selasa 5 Jan memakai harga akhir pekan atau musim libur, dan tiket hari kerja tidak dijual."
       }
     }
   }
