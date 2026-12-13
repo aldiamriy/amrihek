@@ -1325,60 +1325,6 @@
       "addedAt": "2026-12-12"
     },
     {
-      "id": "atria-malang-nye-ayce",
-      "category": "ayce",
-      "app": "Atria Hotel Malang",
-      "title": "NYE dinner AYCE Rp250 ribu/pax",
-      "detail": "31 Desember 2026, AYCE dinner Rp250.000 nett/dewasa, Rp125.000 anak 5-10 tahun; paket menginap mulai Rp1.400.000 termasuk dinner untuk 2 orang.",
-      "code": null,
-      "discount": "Rp250.000/pax",
-      "minSpend": null,
-      "validUntil": "2026-12-31",
-      "url": "https://malang-post.com/2026/11/09/sambut-tahun-baru-2027-atria-hotel-malang-gelar-flower-carnival-dan-promo-early-bird/",
-      "verified": true,
-      "cities": [
-        "malang"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Rp250rb/orang"
-    },
-    {
-      "id": "savana-malang-nye-hawaiian",
-      "category": "ayce",
-      "app": "Savana Hotel Malang",
-      "title": "Hawaiian NYE dinner AYCE Rp300 ribu/pax",
-      "detail": "31 Desember 2026, 19.00 WIB sampai tengah malam, AYCE dinner Rp300.000 nett/orang, atau paket Deluxe + sarapan + dinner untuk 2 orang Rp1.598.000.",
-      "code": null,
-      "discount": "Rp300.000/pax",
-      "minSpend": null,
-      "validUntil": "2026-12-31",
-      "url": "https://malang.disway.id/malang-melintang/read/27743/rayakan-tahun-baru-2027-dengan-hawaiian-dinner-di-savana-malang",
-      "verified": true,
-      "cities": [
-        "malang"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Rp300rb/orang"
-    },
-    {
-      "id": "grand-mercure-mirama-nye-early-bird",
-      "category": "ayce",
-      "app": "Grand Mercure Malang Mirama",
-      "title": "gala dinner NYE 200 menu, early bird s.d. 24 Des",
-      "detail": "31 Desember 2026, sekitar 200 menu Meksiko dan Nusantara, dinner mulai Rp555.000 nett/pax. Early bird untuk reservasi sebelum 25 Desember.",
-      "code": null,
-      "discount": "Mulai Rp555.000/pax",
-      "minSpend": null,
-      "validUntil": "2026-12-24",
-      "url": "https://ketik.com/malang/wisata-kuliner/sambut-tahun-baru-2027-grand-mercure-malang-mirama-resmi-luncurkan-new-years-eve-hadirkan-sajian-mexico",
-      "verified": true,
-      "cities": [
-        "malang"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Mulai Rp555rb/orang"
-    },
-    {
       "id": "jtp-1212-megasale",
       "category": "hiburan",
       "app": "Jatim Park Group (jtp.id)",
@@ -1554,24 +1500,6 @@
         "yogyakarta"
       ],
       "addedAt": "2026-12-12"
-    },
-    {
-      "id": "marriott-jogja-christmas-brunch-b1g1",
-      "category": "ayce",
-      "app": "Yogyakarta Marriott Hotel",
-      "title": "Christmas Brunch Rp628 ribu beli 1 gratis 1",
-      "detail": "27 Des 2026 di Soiree Lounge & Grill, Rp628.000 nett/pax dengan beli 1 gratis 1 (jadi sekitar Rp314 ribu per orang). Syarat tidak dirinci.",
-      "code": null,
-      "discount": "Beli 1 gratis 1",
-      "minSpend": null,
-      "validUntil": "2026-12-27",
-      "url": "https://jogja.suara.com/read/2026/11/30/143619/yogyakarta-marriott-hotel-hadirkan-perayaan-akhir-tahun-2026-ada-kolaborasi-cadbury-dan-gala-mewah",
-      "verified": true,
-      "cities": [
-        "yogyakarta"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Rp314rb/orang (Rp628rb berdua)"
     },
     {
       "id": "atrium-premiere-jogja-nye-ayce",
@@ -1809,24 +1737,6 @@
       "addedAt": "2026-12-12"
     },
     {
-      "id": "mandiri-boga-group-20",
-      "category": "ayce",
-      "app": "Boga Group x Mandiri",
-      "title": "Kintan Buffet, Shaburi, Pepper Lunch dan Boga Group diskon 20%",
-      "detail": "Kartu Kredit Mandiri Platinum ke atas. Sabtu-Minggu (Kintan Buffet dan Shaburi Jumat-Minggu), maks. Rp75-200 ribu, min. Rp100 ribu-1 juta tergantung brand. Makan di tempat, EDC Mandiri, tidak bisa split bill. Program FOMO Year End 1 Des 2026 sampai 10 Jan 2027. Ada gerai di Surabaya, Semarang, Bandung, Bali.",
-      "code": null,
-      "discount": "Diskon 20%",
-      "minSpend": null,
-      "validUntil": "2027-01-10",
-      "url": "https://www.mandirikartukredit.com/hot-offer/promo-boga-group-hemat-20",
-      "verified": true,
-      "addedAt": "2026-12-12",
-      "cities": [
-        "bali"
-      ],
-      "price": "Harga menu resto, diskon 20%"
-    },
-    {
       "id": "mandiri-gyukaku-livin-poin",
       "category": "makanan",
       "app": "Gyu Kaku x Livin Poin",
@@ -1918,24 +1828,6 @@
       "price": "Rp150rb/orang"
     },
     {
-      "id": "grand-mercure-mirama-christmas-268",
-      "category": "ayce",
-      "app": "Grand Mercure Malang Mirama",
-      "title": "Christmas dinner buffet Rp268 ribu, Accor+ diskon 30%",
-      "detail": "24 dan 25 Des 2026: international buffet sampai barbeque grill. Anggota ALL Accor+ Explorer diskon 30%.",
-      "code": null,
-      "discount": "Mulai Rp268.000",
-      "minSpend": null,
-      "validUntil": "2026-12-25",
-      "url": "https://kabarterdepan.com/grand-mercure-malang-mirama-promo-nataru-2026/",
-      "verified": true,
-      "cities": [
-        "malang"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Mulai Rp268rb/orang"
-    },
-    {
       "id": "atria-malang-taste-of-asia",
       "category": "ayce",
       "app": "Atria Hotel Malang",
@@ -1952,114 +1844,6 @@
       ],
       "addedAt": "2026-12-12",
       "price": "Rp150rb/orang"
-    },
-    {
-      "id": "golden-tulip-batu-christmas-eve",
-      "category": "ayce",
-      "app": "Golden Tulip Holland Resort Batu",
-      "title": "AYCE malam Natal di Eateria by Branche, Batu",
-      "detail": "24 Des 2026: Christmas Eve at Golden Candy Land, menu Skandinavia, Nusantara, dan Asia, live music. Harga tidak disebut sumber, tanyakan ke hotel.",
-      "code": null,
-      "discount": "AYCE malam Natal",
-      "minSpend": null,
-      "validUntil": "2026-12-24",
-      "url": "https://jatimtimes.com/baca/3331355126/20261210/140700/sambut-nataru-golden-tulip-batu-hadirkan-all-you-can-eat-menu-scandinavian-hingga-live-music-bareng-titi-dj",
-      "verified": true,
-      "cities": [
-        "malang"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Harga belum diumumkan"
-    },
-    {
-      "id": "trans-resort-bali-christmas-megacc",
-      "category": "ayce",
-      "app": "The Trans Resort Bali x Bank Mega",
-      "title": "Christmas Across Asia buffet diskon 20-25% (early bird s.d. 15 Des)",
-      "detail": "Seminyak, 25 Des 2026 pukul 12.30-15.30 WITA. Normal Rp1.000.000++ dewasa, Rp350.000++ anak. Kartu Kredit Bank Mega: MegaFirst Infinite 25%, kartu Mega lain 20%. Reservasi early bird sampai 15 Des via WA +62 811-3820-1212.",
-      "code": null,
-      "discount": "Diskon s.d. 25%",
-      "minSpend": null,
-      "validUntil": "2026-12-15",
-      "url": "https://blog.bankmega.com/promo-christmas-buffet-trans-resort-bali/",
-      "verified": true,
-      "cities": [
-        "bali"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Rp750rb-800rb++/orang"
-    },
-    {
-      "id": "pullman-legian-captains-christmas",
-      "category": "ayce",
-      "app": "Pullman Bali Legian Beach",
-      "title": "Christmas Eve feast Rp600 ribu++, anak 50%",
-      "detail": "Legian, 24 Des 2026 pukul 19.00-21.30 WITA di Montage: live station, grill, dessert. Anak 6-11 tahun diskon 50%, anggota ALL Accor diskon 10% makanan. Malam tahun baru: Grand Treasure Feast Rp2,2 juta nett termasuk minuman. Reservasi WA +62 811 376 2500.",
-      "code": null,
-      "discount": "Rp600.000++",
-      "minSpend": null,
-      "validUntil": "2026-12-24",
-      "url": "https://www.baliekbis.com/the-tales-of-seven-seas-2026-mengawali-perjalanan-untuk-perayaan-natal-dan-tahun-baru-di-pullman-bali-legian-beach/",
-      "verified": true,
-      "cities": [
-        "bali"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Rp600rb++/orang"
-    },
-    {
-      "id": "sofitel-nusa-dua-christmas-eve",
-      "category": "ayce",
-      "app": "Sofitel Bali Nusa Dua",
-      "title": "Christmas Eve buffet mulai Rp899 ribu",
-      "detail": "Nusa Dua, 24 Des 2026 pukul 18.00-23.00 WITA di Gamelan Ballroom. Anak 6-12 tahun Rp495.000. Harga reguler acara, bukan diskon.",
-      "code": null,
-      "discount": "Mulai Rp899.000",
-      "minSpend": null,
-      "validUntil": "2026-12-24",
-      "url": "https://www.detik.com/bali/kuliner/d-8793753/christmas-eve-dining-2026-di-nusa-dua-bali-cek-menu-dan-harga-4-hotel-mewah",
-      "verified": true,
-      "cities": [
-        "bali"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Rp899rb/orang"
-    },
-    {
-      "id": "apurva-kempinski-christmas-eve",
-      "category": "ayce",
-      "app": "The Apurva Kempinski Bali",
-      "title": "Christmas Eve buffet di Pala mulai Rp1,25 juta",
-      "detail": "Nusa Dua, 24 Des 2026 pukul 18.00-22.30 WITA. Anak Rp625.000. Harga reguler acara, bukan diskon.",
-      "code": null,
-      "discount": "Mulai Rp1.250.000",
-      "minSpend": null,
-      "validUntil": "2026-12-24",
-      "url": "https://www.detik.com/bali/kuliner/d-8793753/christmas-eve-dining-2026-di-nusa-dua-bali-cek-menu-dan-harga-4-hotel-mewah",
-      "verified": true,
-      "cities": [
-        "bali"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Rp1,25jt/orang"
-    },
-    {
-      "id": "paradisus-bali-christmas-buffet",
-      "category": "ayce",
-      "app": "Paradisus by Melia Bali",
-      "title": "Christmas buffet Malva dan Kanna Rp1,32 juta",
-      "detail": "Nusa Dua, paket per orang termasuk beberapa minuman, ada paduan suara anak dan live music. Tanggal pasti tidak disebut sumber, tanyakan hotel.",
-      "code": null,
-      "discount": "Rp1.320.000",
-      "minSpend": null,
-      "validUntil": "2026-12-25",
-      "url": "https://www.detik.com/bali/kuliner/d-8793753/christmas-eve-dining-2026-di-nusa-dua-bali-cek-menu-dan-harga-4-hotel-mewah",
-      "verified": true,
-      "cities": [
-        "bali"
-      ],
-      "addedAt": "2026-12-12",
-      "price": "Rp1,32jt/orang"
     },
     {
       "id": "auto-lo37lh",
@@ -2370,6 +2154,118 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDBBbExTSVNvT0g0LUNjMi1pVjVWalI3RHRoblBGVm8yaXEyMnFBU1F1dXhrRndzVW1BUWNYSEZnR1lTc0NyQzljTElMVHU5RzlWYjBHTjNQNUdwYktZS0xBQTJXYjN4WjVyLXpEanJPSG5nWUhQV1hZSlFRbUdOcHhqWlFBX3o3WmlDYk1FTmFvQ2t1d205czZ6RW1DUmlBdFJ0LTJiOWZvMDBVTG9tTUROTHpBUW5YbkNYTEhZancwM0nSAcsBQVVfeXFMTTdlT0VjX0ptSFByb1oyRHZma3FXYWhWVHVBeV9DMmw5UWlSbmU1Q3liQ1M1Nldzb2dqa3hiQ2czNTQyNDJ3dnEwZEJuVXM4dVVoVzkxdW1yQTliVVZNWVlFV29ZQ3VWZ3FwTEY0eDJDRWFDYkF1cFZpcThVTS03eE9ZMlVCaDhYZHhRMGpEc082STJ0b2VpSklJRDFRRGtSRkFwQ3RqdVphX2k0RmJGc0ZLT2pSbUhuZy1FbGNtdl9WNXVXN2dtQUpIZ0E?oc=5",
       "verified": false,
       "auto": true,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "sports-station-year-end-sale-2026",
+      "category": "pakaian",
+      "app": "Sports Station",
+      "title": "Year End Sale diskon hingga 70%, sneakers dan baju olahraga pria",
+      "detail": "Online dan di toko, 1 Desember 2026 sampai 5 Januari 2027. Diskon berlaku untuk produk pilihan; cek label harga di tiap barang. Sumber: katalogpromosi.com.",
+      "code": null,
+      "discount": "Hingga 70%",
+      "minSpend": null,
+      "validUntil": "2027-01-05",
+      "url": "https://katalogpromosi.com/promo-sports-station-year-end-sale/",
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "adidas-eoss-2026",
+      "category": "pakaian",
+      "app": "Adidas",
+      "title": "End of Season Sale diskon hingga 50%, sepatu dan pakaian pria",
+      "detail": "Produk adidas Performance pilihan, 7 Desember 2026 sampai 10 Januari 2027. Pilih kategori Pria di aplikasi atau situs adidas. Sumber: katalogpromosi.com.",
+      "code": null,
+      "discount": "Hingga 50%",
+      "minSpend": null,
+      "validUntil": "2027-01-10",
+      "url": "https://katalogpromosi.com/promo-adidas-end-of-season-sale-diskon-hingga-50/",
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "uniqlo-limited-offers-11-17-des",
+      "category": "pakaian",
+      "app": "Uniqlo",
+      "title": "Limited Offers mulai Rp199 ribu, 11 sampai 17 Desember",
+      "detail": "Harga promo Year End Deals untuk koleksi pria, wanita, dan anak; pilih koleksi pria di UNIQLO App. Berlaku di semua toko kecuali toko bandara, UNIQLO App, dan uniqlo.com, selama stok ada. Sumber: katalogpromosi.com.",
+      "code": null,
+      "discount": "Mulai Rp199.000",
+      "minSpend": null,
+      "validUntil": "2026-12-17",
+      "url": "https://katalogpromosi.com/promo-uniqlo-limited-offers-minggu-ini/",
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "converse-cash-rebate-des-2026",
+      "category": "pakaian",
+      "app": "Converse",
+      "title": "Cashback Rp300 ribu sampai Rp500 ribu untuk sepatu dan pakaian",
+      "detail": "Cashback Rp300.000 untuk belanja min. Rp1,5 juta, Rp500.000 untuk min. Rp2 juta. Berlaku untuk barang harga normal dan diskon 0% sampai 30%, boleh campur kategori. 4 sampai 17 Desember 2026. Sumber: katalogpromosi.com.",
+      "code": null,
+      "discount": "Cashback Rp500.000",
+      "minSpend": "Rp1.500.000",
+      "validUntil": "2026-12-17",
+      "url": "https://katalogpromosi.com/promo-converse-cash-rebate-hingga-rp500-000/",
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "levis-eoss-2026",
+      "category": "pakaian",
+      "app": "Levi's",
+      "title": "End of Season Sale diskon hingga 50% dan beli 1 gratis 1 koleksi pilihan",
+      "detail": "Di Original Levi's Store. Tanggal berakhir belum diumumkan; tahun lalu sale serupa berjalan 5 Desember sampai 5 Januari. Beli 1 gratis 1 hanya untuk koleksi tertentu, tanyakan di toko. Sumber: katalogpromosi.com.",
+      "code": null,
+      "discount": "Hingga 50%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://katalogpromosi.com/promo-levis-end-of-season-sale-diskon-hingga-50/",
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "calvin-klein-eoss-2026",
+      "category": "pakaian",
+      "app": "Calvin Klein",
+      "title": "End of Season Sale diskon hingga 50%, denim dan basic pria",
+      "detail": "Selected styles, termasuk denim dan modern essentials. Tanggal berakhir belum diumumkan. Sumber: katalogpromosi.com.",
+      "code": null,
+      "discount": "Hingga 50%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://katalogpromosi.com/promo-calvin-klein-end-of-season-sale-diskon-hingga-50/",
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "nike-diskon-50-des-2026",
+      "category": "pakaian",
+      "app": "Nike",
+      "title": "Diskon hingga 50% untuk sepatu, apparel, dan aksesori pilihan",
+      "detail": "Produk pilihan saja. Tanggal berakhir belum diumumkan; cek bagian Sale kategori Pria. Sumber: katalogpromosi.com.",
+      "code": null,
+      "discount": "Hingga 50%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://katalogpromosi.com/promo-nike-diskon-hingga-50-untuk-produk-pilihan/",
+      "verified": false,
+      "addedAt": "2026-12-13"
+    },
+    {
+      "id": "guess-eoss-2026",
+      "category": "pakaian",
+      "app": "GUESS",
+      "title": "End of Season Sale diskon hingga 70%, termasuk koleksi pria",
+      "detail": "Selected styles untuk pakaian pria, wanita, anak, tas, dan jam tangan. Tanggal berakhir belum diumumkan. Sumber: katalogpromosi.com.",
+      "code": null,
+      "discount": "Hingga 70%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://katalogpromosi.com/promo-guess-end-of-season-sale-diskon-hingga-70/",
+      "verified": false,
       "addedAt": "2026-12-13"
     }
   ],
