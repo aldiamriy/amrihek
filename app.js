@@ -392,6 +392,7 @@ function renderTips() {
   el.innerHTML = `<h2 class="route__name">${flapHTML('hiburan')} ${esc(t.title)}</h2>
     <p class="stay__note">${esc(t.note)}</p>
     ${t.plan ? '<div id="planBox" class="plan"></div>' : ''}
+    ${t.tickets?.groups?.length ? '<section id="tixBox" class="tix" aria-labelledby="tixTitle"></section>' : ''}
     <details class="tips__more"><summary>Data keramaian libur tahun lalu (${t.days.length})</summary>
       <ul class="tips__days">${t.days.map((d) => `
         <li class="tips__day tips__day--${esc(d.level)}">
@@ -408,6 +409,7 @@ function renderTips() {
       <p class="stay__note tips__src">${t.sources.map(link).join(', ')}.</p>
     </details>`;
   if (t.plan) renderPlan();
+  if (t.tickets?.groups?.length) renderTix();
 }
 
 // Pilihan perencana disimpan di perangkat ini saja, supaya tidak perlu memilih ulang saat membuka lagi.
@@ -417,6 +419,8 @@ function planState() {
   return { day: v.day || null, from: v.from || null, places: Array.isArray(v.places) ? v.places : [] };
 }
 function setPlan(kind, val) {
+  if (kind === 'tixpick') return pickTix(val, false);
+  if (kind === 'tix') return pickTix(val, true);
   const s = planState();
   if (kind === 'day') s.day = s.day === val ? null : val;
   if (kind === 'from') s.from = s.from === val ? null : val;
@@ -444,7 +448,7 @@ function renderPlan(refocus) {
       <p class="plan__like">Mirip ${esc(day.like)}</p></div>`);
   if (from) out.push(`<div class="plan__card"><p class="plan__head">Rute dari ${esc(from.label)}</p><p>${esc(from.text)}</p></div>`);
   if (picked.length) out.push(`<div class="plan__card"><p class="plan__head">Tempat pilihan Anda</p><ul class="plan__places">${picked.map((p) => `
-      <li><b>${esc(p.name)}</b>${p.when ? ` <span class="plan__when">${esc(p.when)}</span>` : ''}<span class="tips__tip">${esc(p.tip)}</span></li>`).join('')}</ul></div>`);
+      <li><b>${esc(p.name)}</b>${p.when ? ` <span class="plan__when">${esc(p.when)}</span>` : ''}<span class="tips__tip">${esc(p.tip)}</span>${tixFrom(p.id)}</li>`).join('')}</ul></div>`);
   if (out.length) out.push('<p class="plan__park"><b>Parkir:</b> minta karcis resmi; jukir tanpa rompi tidak resmi dan tanpa karcis jangan bayar.</p>');
   box.innerHTML = `
     <fieldset class="plan__q"><legend>1. Kapan ke Batu?</legend>
@@ -464,6 +468,49 @@ function renderPlan(refocus) {
   // Tanggal terpilih digeser ke dalam pandangan, karena baris tanggal bisa digeser ke samping.
   $('.plan__date[aria-checked="true"]', box)?.scrollIntoView({ block: 'nearest', inline: 'center' });
   if (refocus) $(refocus, box)?.focus({ preventScroll: true });
+}
+
+// Pemilih tiket: satu tempat wisata tampil penuh (isi paket, aturan, peringatan) supaya tidak perlu membuka aplikasi tiket.
+const TIX_KEY = 'amrihek.tiketBatu';
+const rpNum = (v) => Number(String(v || '').replace(/\D/g, '')) || Infinity;
+function tixGroup(place) { return state.data?.tips?.tickets?.groups?.find((g) => g.place === place); }
+function tixFrom(place) {
+  const g = tixGroup(place);
+  if (!g) return '';
+  const min = g.items.reduce((m, it) => (rpNum(it.price) < rpNum(m.price) ? it : m), g.items[0]);
+  return `<button type="button" class="plan__tixlink" data-plan="tix" data-val="${esc(place)}">Tiket mulai ${esc(min.price)}, lihat ${g.items.length} varian</button>`;
+}
+function renderTix(scroll) {
+  const box = $('#tixBox');
+  const tk = state.data?.tips?.tickets;
+  if (!box || !tk) return;
+  let cur = read(TIX_KEY, null);
+  const g = tk.groups.find((x) => x.place === cur) || tk.groups[0];
+  box.innerHTML = `<h3 class="stay__city" id="tixTitle">${esc(tk.title)}</h3>
+    <p class="plan__hint">${esc(tk.note)}</p>
+    <div class="plan__opts tix__places" role="radiogroup" aria-label="Tempat wisata">${tk.groups.map((x) =>
+      `<button type="button" class="plan__opt" role="radio" aria-checked="${x === g}" data-plan="tixpick" data-val="${esc(x.place)}">${esc(x.name)}</button>`).join('')}</div>
+    <div class="tix__panel">
+      <p class="plan__head">${esc(g.name)}${g.hours ? ` <span class="plan__hint">Jam buka ${esc(g.hours)}</span>` : ''}</p>
+      <ul class="tix__list">${g.items.map((it) => `
+        <li class="tix__item">
+          <span class="tix__name">${esc(it.name)}</span>
+          <span class="tix__price">${esc(it.price)}${it.normal && it.normal !== it.price ? ` <s>${esc(it.normal)}</s>` : ''}</span>
+          ${it.inc ? `<span class="tix__inc">${esc(it.inc)}</span>` : ''}
+          ${it.warn ? `<span class="tix__warn">${esc(it.warn)}</span>` : ''}
+        </li>`).join('')}
+      </ul>
+      ${g.rules?.length ? `<ul class="tix__rules">${g.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
+      ${g.url ? `<a class="btn btn--ghost btn--sm tix__open" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">Buka ${esc(g.name)} di Traveloka</a>` : ''}
+    </div>
+    ${tk.picks?.length ? `<details class="tips__more"><summary>Bingung pilih? (${tk.picks.length})</summary><ul class="tix__rules">${tk.picks.map((x) => `<li><b>${esc(x.q)}:</b> ${esc(x.a)}</li>`).join('')}</ul></details>` : ''}
+    ${tk.rules?.length ? `<details class="tips__more"><summary>Aturan tiket yang berlaku umum (${tk.rules.length})</summary><ul class="tix__rules">${tk.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></details>` : ''}`;
+  if (scroll) box.scrollIntoView({ block: 'start', behavior: 'smooth' });
+}
+function pickTix(place, scroll) {
+  try { localStorage.setItem(TIX_KEY, JSON.stringify(place)); } catch {}
+  renderTix(scroll);
+  if (!scroll) $(`[data-plan="tixpick"][data-val="${place}"]`, $('#tixBox'))?.focus({ preventScroll: true });
 }
 
 /* ---------- Render: pantau ---------- */

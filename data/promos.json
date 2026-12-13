@@ -3460,6 +3460,12 @@
         "when": "Show 15.15, cek jam buka dulu"
       },
       {
+        "id": "jp2",
+        "name": "Jatim Park 2 (Batu Secret Zoo)",
+        "when": "Pagi",
+        "tip": "Polisi memperkirakan macet di sekitar Jatim Park 2 saat Nataru lalu. Dari Malang lewat Krematorium, Tlekung, Oro-oro Ombo: lebih jauh tapi lancar."
+      },
+      {
         "name": "Jatim Park 3",
         "tip": "Sekitar 2.500 pengunjung sehari saat Natal lalu, mirip akhir pekan biasa tapi hampir setiap hari. Hindari datang jam makan siang karena jalan depannya tersendat.",
         "id": "jp3",
@@ -3639,6 +3645,159 @@
           "id": "batu",
           "label": "Sudah di Batu",
           "text": "Hindari Jl Diponegoro saat jam makan dan Simpang Tiga Bendo sore hari. Titik macet lain: exit Songgoriti di Jl Trunojoyo, Simpang Empat Arhanud, Alun-alun, Simpang Tiga Suhat, dan antrean Santerra."
+        }
+      ]
+    },
+    "tickets": {
+      "title": "Pilih tiket wisata Batu dan Malang",
+      "note": "Harga di Traveloka per 13 Des 2026, angka dalam kurung harga normal. Traveloka tidak menyebut hari biasa atau akhir pekan; menurut Metro TV Desember lalu akhir pekan sekitar Rp20 ribu lebih mahal, jadi pilih tanggal di aplikasi untuk harga pasti. tiket.com belum dicek.",
+      "groups": [
+        {
+          "place": "jp1",
+          "name": "Jatim Park 1",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/jatim-park-1-tickets-2000625477092",
+          "items": [
+            {
+              "name": "Jatim Park 1 saja",
+              "price": "Rp108.900",
+              "normal": "Rp110.000"
+            },
+            {
+              "name": "JP1 + Museum Tubuh",
+              "price": "Rp118.800",
+              "normal": "Rp120.000",
+              "inc": "Harus di hari yang sama"
+            },
+            {
+              "name": "JP1 + Eco Active Park",
+              "price": "Rp118.800",
+              "normal": "Rp120.000",
+              "inc": "Harus di hari yang sama"
+            },
+            {
+              "name": "JP1 + Museum Angkut",
+              "price": "Rp158.400",
+              "normal": "Rp160.000",
+              "inc": "Hari yang sama, mulai dari JP1 dulu"
+            },
+            {
+              "name": "JP1 + Museum Tubuh + Museum Angkut",
+              "price": "Rp178.200",
+              "normal": "Rp180.000",
+              "inc": "Harus di hari yang sama"
+            },
+            {
+              "name": "Museum Tubuh saja",
+              "price": "Rp39.600",
+              "normal": "Rp40.000"
+            },
+            {
+              "name": "Mega Science Center dan Budaya + Museum Tubuh, 2 hari",
+              "price": "Rp89.100",
+              "normal": "Rp180.000",
+              "inc": "Berlaku 2 hari berturut-turut"
+            }
+          ]
+        },
+        {
+          "place": "jp2",
+          "name": "Jatim Park 2 (Batu Secret Zoo)",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/jatim-park-2-batu-secret-zoo-museum-satwa-entrance-tickets-2000625477100",
+          "items": [
+            {
+              "name": "Jatim Park 2 saja",
+              "price": "Rp148.500",
+              "normal": "Rp150.000",
+              "inc": "Secret Zoo, Museum Satwa, Sweet Memories, Rumah Hantu, Convoy Car, Bumper Car"
+            },
+            {
+              "name": "JP2 + Drive-Thru Park",
+              "price": "Rp173.250",
+              "normal": "Rp175.000",
+              "inc": "Plus safari naik mobil, hari yang sama"
+            },
+            {
+              "name": "JP2 + Eco Active Park",
+              "price": "Rp173.250",
+              "normal": "Rp175.000",
+              "inc": "Hari yang sama"
+            },
+            {
+              "name": "JP2 + Drive Thru atau Eco Active, 2 hari",
+              "price": "Rp227.700",
+              "normal": "Rp230.000",
+              "inc": "Dibagi ke 2 hari"
+            },
+            {
+              "name": "Drive Thru + Museum Satwa + Eco Active (hari biasa)",
+              "price": "Rp108.900",
+              "normal": "Rp110.000",
+              "warn": "Tidak termasuk Batu Secret Zoo"
+            }
+          ]
+        },
+        {
+          "place": "jp3",
+          "name": "Jatim Park 3",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/dino-park-tickets-jatim-park-3-2000625477091",
+          "items": [
+            {
+              "name": "Dino Park + The Legend Star",
+              "price": "Rp138.600",
+              "normal": "Rp140.000",
+              "inc": "Hari yang sama"
+            },
+            {
+              "name": "Dino Park + 5 wahana dalam ruang",
+              "price": "Rp158.400",
+              "normal": "Rp160.000",
+              "inc": "Infinite World, Museum Musik Dunia, Fun Tech Plaza, Magic Mirror, 7D Cinema",
+              "warn": "Tidak termasuk The Legend Star"
+            }
+          ]
+        },
+        {
+          "place": "angkut",
+          "name": "Museum Angkut",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/museum-angkut-tickets-jatim-park-group-2000625477098",
+          "items": [
+            {
+              "name": "Museum Angkut saja",
+              "price": "Rp108.900",
+              "normal": "Rp110.000"
+            },
+            {
+              "name": "Gabung dengan JP1",
+              "price": "Rp158.400",
+              "normal": "Rp160.000",
+              "inc": "Lihat varian Jatim Park 1"
+            }
+          ]
+        }
+      ],
+      "rules": [
+        "Anak di bawah 85 cm gratis.",
+        "Hanya berlaku di tanggal yang dipilih, sekali masuk.",
+        "Tidak bisa refund atau ganti jadwal.",
+        "E-voucher ditukar gelang di loket; bawa KTP asli, bukti bayar tidak diterima.",
+        "JP1: kamera dikenai Rp30.000."
+      ],
+      "picks": [
+        {
+          "q": "Sehari, ingin kebun binatang",
+          "a": "Jatim Park 2 saja"
+        },
+        {
+          "q": "Sehari di area JP1",
+          "a": "JP1 + Museum Angkut"
+        },
+        {
+          "q": "Anak suka dinosaurus",
+          "a": "Dino Park + The Legend Star"
+        },
+        {
+          "q": "Punya waktu 2 hari",
+          "a": "Varian 2 hari JP2, lebih hemat dari beli terpisah"
         }
       ]
     }

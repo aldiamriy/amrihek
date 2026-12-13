@@ -507,6 +507,22 @@ legend .plan__hint { display: inline; margin: 0 0 0 4px; }
 .plan__places li { display: grid; gap: 2px; }
 .plan__when { justify-self: start; font-size: .8rem; font-weight: 600; padding: 1px 7px; border-radius: var(--r-sm); background: var(--c-hiburan); color: var(--flap-ink); }
 .plan__park { margin: 0; font-size: .88rem; color: var(--muted); }
+.plan__tixlink { justify-self: start; min-height: 44px; padding: 0; background: none; border: 0; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; text-align: left; }
+/* Pemilih tiket */
+.tix { display: grid; gap: 10px; margin: 0 0 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.tix .stay__city { margin: 0; }
+.tix__panel { display: grid; gap: 10px; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--surface); }
+.tix__panel .plan__head { margin: 0; }
+.tix__list { list-style: none; margin: 0; padding: 0; display: grid; }
+.tix__item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.tix__item:first-child { border-top: 0; padding-top: 0; }
+.tix__name { font-weight: 600; }
+.tix__price { font: 700 .98rem/1.3 var(--f-mono); text-align: right; white-space: nowrap; }
+.tix__price s { display: block; font-weight: 400; font-size: .8rem; color: var(--muted); }
+.tix__inc { grid-column: 1 / -1; font-size: .88rem; color: var(--muted); }
+.tix__warn { grid-column: 1 / -1; justify-self: start; font-size: .82rem; font-weight: 600; padding: 2px 8px; border-radius: var(--r-sm); background: var(--accent); color: var(--on-accent); }
+.tix__rules { margin: 0; padding-left: 1.2em; font-size: .9rem; display: grid; gap: 4px; }
+.tix__open { justify-self: start; }
 .tips__more > summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font: 600 1.02rem/1.2 var(--f-display); }
 .tips__more > summary::-webkit-details-marker { display: none; }
 /* Tanda + dan minus menggantikan segitiga bawaan yang hilang karena summary dibuat flex. */
