@@ -505,6 +505,8 @@ function renderTix(scroll) {
     </div>
     ${tk.picks?.length ? `<details class="tips__more"><summary>Bingung pilih? (${tk.picks.length})</summary><ul class="tix__rules">${tk.picks.map((x) => `<li><b>${esc(x.q)}:</b> ${esc(x.a)}</li>`).join('')}</ul></details>` : ''}
     ${tk.rules?.length ? `<details class="tips__more"><summary>Aturan tiket yang berlaku umum (${tk.rules.length})</summary><ul class="tix__rules">${tk.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></details>` : ''}`;
+  // Baris tempat wisata digeser ke samping; pilihan aktif selalu dibawa ke tengah.
+  $('.tix__places [aria-checked="true"]', box)?.scrollIntoView({ block: 'nearest', inline: 'center' });
   if (scroll) box.scrollIntoView({ block: 'start', behavior: 'smooth' });
 }
 function pickTix(place, scroll) {

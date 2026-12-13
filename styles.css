@@ -511,6 +511,8 @@ legend .plan__hint { display: inline; margin: 0 0 0 4px; }
 /* Pemilih tiket */
 .tix { display: grid; gap: 10px; margin: 0 0 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .tix .stay__city { margin: 0; }
+.tix__places { flex-wrap: nowrap; overflow-x: auto; padding: 2px 2px 8px; scroll-snap-type: x proximity; }
+.tix__places .plan__opt { flex: none; scroll-snap-align: start; }
 .tix__panel { display: grid; gap: 10px; padding: 12px 14px; border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--surface); }
 .tix__panel .plan__head { margin: 0; }
 .tix__list { list-style: none; margin: 0; padding: 0; display: grid; }

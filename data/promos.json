@@ -3650,7 +3650,7 @@
     },
     "tickets": {
       "title": "Pilih tiket wisata Batu dan Malang",
-      "note": "Harga di Traveloka per 13 Des 2026, angka dalam kurung harga normal. Traveloka tidak menyebut hari biasa atau akhir pekan; menurut Metro TV Desember lalu akhir pekan sekitar Rp20 ribu lebih mahal, jadi pilih tanggal di aplikasi untuk harga pasti. tiket.com belum dicek.",
+      "note": "Harga di Traveloka per 13 Des 2026, angka dicoret harga normal. Jika halaman tidak menyebut hari, pilih tanggal di aplikasi untuk harga pasti; menurut Metro TV Desember lalu akhir pekan Jatim Park sekitar Rp20 ribu lebih mahal. tiket.com belum dicek. Hawai Waterpark sedang habis, sedangkan Santerra, Coban Rondo, dan Paralayang hanya dijual dalam paket tur.",
       "groups": [
         {
           "place": "jp1",
@@ -3753,7 +3753,27 @@
               "normal": "Rp160.000",
               "inc": "Infinite World, Museum Musik Dunia, Fun Tech Plaza, Magic Mirror, 7D Cinema",
               "warn": "Tidak termasuk The Legend Star"
+            },
+            {
+              "name": "The Legend Star saja",
+              "price": "Rp69.300",
+              "normal": "Rp70.000"
+            },
+            {
+              "name": "Milenial Glow Garden saja",
+              "price": "Rp89.100",
+              "normal": "Rp90.000",
+              "inc": "Buka 11.30 sampai 20.30, cocok sore sampai malam",
+              "warn": "Pengunjung di atas 70 tahun tidak boleh masuk"
+            },
+            {
+              "name": "Dino Park + Milenial Glow Garden",
+              "price": "Rp158.400",
+              "normal": "Rp160.000"
             }
+          ],
+          "rules": [
+            "Halaman Legend Star menyebut kombo akhir pekan Rp168.300, tapi daftar tiketnya hanya Rp138.600. Cek saat memilih tanggal."
           ]
         },
         {
@@ -3773,13 +3793,289 @@
               "inc": "Lihat varian Jatim Park 1"
             }
           ]
+        },
+        {
+          "place": "bns",
+          "name": "Batu Night Spectacular (BNS)",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/batu-night-spectacular-bns-tickets-jatim-park-group-2000625477069",
+          "hours": "15.00 sampai 23.00",
+          "items": [
+            {
+              "name": "Tiket masuk hari kerja",
+              "price": "Rp44.550",
+              "normal": "Rp45.000",
+              "inc": "Senin sampai Kamis kecuali libur nasional, gratis Maze of Horror dan Trick Art Gallery",
+              "warn": "Wahana lain bayar terpisah"
+            },
+            {
+              "name": "Tiket masuk akhir pekan",
+              "price": "Rp64.350",
+              "normal": "Rp65.000",
+              "inc": "Jumat sampai Minggu dan libur nasional, gratis Maze of Horror dan Trick Art Gallery",
+              "warn": "Wahana lain bayar terpisah"
+            },
+            {
+              "name": "Tiket masuk + wahana",
+              "price": "Rp113.850",
+              "normal": "Rp115.000",
+              "inc": "Sebagian besar wahana, misalnya Crazy Bike, Gravitron, Flying Swinger, Haunted House. Deskripsi halaman menyebutnya harga hari kerja; akhir pekan dan musim liburan disebut Rp125.000",
+              "warn": "Tidak termasuk Go Kart, Go Kart Tandem, Arena Ketangkasan"
+            }
+          ],
+          "rules": [
+            "Air mancur dan laser show jam 20.30 dan 22.30.",
+            "Halaman versi Indonesia menyebut tiket masuk berisi Lampion Garden, Maze of Horror, dan Stunt Show; versi Inggris menyebut Maze of Horror dan Trick Art Gallery.",
+            "Aturan refund tidak tercantum."
+          ]
+        },
+        {
+          "place": "baloga",
+          "name": "Batu Love Garden (Baloga)",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/batu-love-garden-tickets-6682474973311",
+          "hours": "08.30 sampai 16.30",
+          "items": [
+            {
+              "name": "Tiket masuk reguler",
+              "price": "Rp49.500",
+              "normal": "Rp50.000",
+              "warn": "Bisa tidak termasuk wahana"
+            },
+            {
+              "name": "Batu Love Garden Pass",
+              "price": "Rp89.100",
+              "normal": "Rp90.000",
+              "inc": "Isi paket tidak dirinci di halaman"
+            },
+            {
+              "name": "Reguler + BNS",
+              "price": "Rp79.200",
+              "normal": "Rp80.000",
+              "inc": "Wajib ke Baloga dulu, tukar e-voucher jadi gelang di loket Baloga"
+            },
+            {
+              "name": "Pass + BNS",
+              "price": "Rp118.800",
+              "normal": "Rp120.000",
+              "inc": "Wajib ke Baloga dulu"
+            },
+            {
+              "name": "Reguler + Museum Angkut",
+              "price": "Rp138.600",
+              "normal": "Rp140.000",
+              "inc": "Wajib ke Baloga dulu"
+            },
+            {
+              "name": "Pass + Museum Angkut",
+              "price": "Rp163.350",
+              "normal": "Rp165.000",
+              "inc": "Wajib ke Baloga dulu"
+            }
+          ],
+          "rules": [
+            "Traveloka punya 4 varian lain yang belum tercatat di sini."
+          ]
+        },
+        {
+          "place": "ecoactive",
+          "name": "Eco Active Park (dulu Eco Green Park)",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/eco-active-park-jatim-park-group-tickets-2000625477094",
+          "hours": "08.30 sampai 16.30",
+          "items": [
+            {
+              "name": "Tiket masuk",
+              "price": "Rp49.500",
+              "normal": "Rp50.000",
+              "warn": "Deskripsi halaman menyebut Rp53.350 hari biasa dan Rp72.750 akhir pekan atau musim liburan"
+            },
+            {
+              "name": "Mega Science Center + Eco Active Park",
+              "price": "Rp79.200",
+              "normal": "Rp110.000"
+            },
+            {
+              "name": "Drive Thru + Museum Satwa + Eco Active",
+              "price": "Rp108.900",
+              "normal": "Rp110.000",
+              "inc": "Hari biasa",
+              "warn": "Tidak termasuk Batu Secret Zoo"
+            },
+            {
+              "name": "Drive Thru + Eco Active + Mega Science Center",
+              "price": "Rp108.900",
+              "normal": "Rp110.000",
+              "inc": "Hari biasa"
+            },
+            {
+              "name": "Jatim Park 1 + Eco Active Park",
+              "price": "Rp118.800",
+              "normal": "Rp120.000",
+              "inc": "Harus di hari yang sama"
+            },
+            {
+              "name": "Jatim Park 2 + Eco Active Park",
+              "price": "Rp173.250",
+              "normal": "Rp175.000",
+              "inc": "Disarankan datang pagi"
+            },
+            {
+              "name": "Jatim Park 2 + Eco Active Park, 2 hari",
+              "price": "Rp227.700",
+              "normal": "Rp230.000"
+            }
+          ],
+          "rules": [
+            "Bawa baju renang dan baju ganti untuk outbound air.",
+            "Traveloka punya 5 varian lain yang belum tercatat di sini."
+          ]
+        },
+        {
+          "place": "bep",
+          "name": "Batu Ekonomis Park (dulu Predator Fun Park)",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/batu-ekonomis-park-bep-jatim-park-tickets-7706672365220",
+          "hours": "09.00 sampai 17.00",
+          "items": [
+            {
+              "name": "Voucher wahana Rp25.000",
+              "price": "Rp24.750",
+              "normal": "Rp25.000",
+              "inc": "Ditukar kupon di loket, kekurangan dibayar di lokasi",
+              "warn": "Sisa nilai yang tidak terpakai hangus"
+            },
+            {
+              "name": "Batu Ekonomis Park Pass",
+              "price": "Rp49.500",
+              "normal": "Rp50.000",
+              "inc": "Wahana antara lain Rumah Hantu, Croco Train, Bumper Car, Flying Fox, kolam renang, outbound, Rainbow Slide, Fun Jeep"
+            }
+          ],
+          "rules": [
+            "Lokasi di Jl. Raya Tlekung 315, bekas Predator Fun Park.",
+            "Tidak bisa refund atau ganti jadwal.",
+            "Dilarang bawa makanan, minuman, dan hewan peliharaan."
+          ]
+        },
+        {
+          "place": "selecta",
+          "name": "Taman Rekreasi Selecta",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/selecta-recreation-park-ticket-5304308093322",
+          "hours": "07.00 sampai 17.00",
+          "items": [
+            {
+              "name": "Tiket masuk",
+              "price": "Rp50.000",
+              "inc": "Taman bunga dan kolam renang",
+              "warn": "Tidak termasuk wahana dan parkir"
+            },
+            {
+              "name": "Tiket terusan",
+              "price": "Rp80.000",
+              "inc": "Masing-masing sekali main: Dino Ranch, Bioskop 4D, Bianglala, Garden Tram, Sky Bike, Paddle Boat, Mini Bumper Car, Dino Ride, Tagada Disco, waterpark, kolam renang",
+              "warn": "Tidak termasuk parkir; wahana tutup saat cuaca buruk"
+            },
+            {
+              "name": "Paket berempat, tiket masuk",
+              "price": "Rp188.000",
+              "normal": "Rp200.000",
+              "inc": "Tiket masuk untuk 4 orang"
+            }
+          ],
+          "rules": [
+            "Anak di bawah 2 tahun gratis.",
+            "Tunjukkan e-voucher dan KTP di loket, sekali masuk.",
+            "Tidak bisa refund atau ganti jadwal.",
+            "Dilarang bawa makanan, minuman, dan hewan."
+          ]
+        },
+        {
+          "place": "songgoriti",
+          "name": "Pemandian Air Panas Songgoriti",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/songgoriti-hot-springs-9893353794737",
+          "hours": "Senin sampai Kamis 09.00 sampai 21.00, Jumat sampai Minggu 07.00 sampai 22.00",
+          "items": [
+            {
+              "name": "Tiket masuk hari kerja",
+              "price": "Rp40.000"
+            },
+            {
+              "name": "Tiket masuk akhir pekan",
+              "price": "Rp50.000"
+            }
+          ],
+          "rules": [
+            "Traveloka menandainya bisa refund dan ganti jadwal.",
+            "Isi tiket dan aturan anak tidak tercantum."
+          ]
+        },
+        {
+          "place": "kusuma",
+          "name": "Kusuma Waterpark dan Agrowisata",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/kusuma-waterpark-agrotourism-ticket-2000112235945",
+          "hours": "08.00 sampai 16.00",
+          "items": [
+            {
+              "name": "Tiket masuk waterpark",
+              "price": "Rp25.000",
+              "inc": "Waterpark dan Kleine Holland"
+            },
+            {
+              "name": "Entry Pass",
+              "price": "Rp50.000",
+              "inc": "Waterpark, Kleine Holland, petik buah sesuai musim (jambu, jeruk, atau buah naga), memberi makan hewan, shuttle dalam area",
+              "warn": "Tidak termasuk makan dan minum"
+            }
+          ],
+          "rules": [
+            "Anak di bawah 3 tahun gratis, di bawah 5 tahun wajib didampingi.",
+            "Tidak bisa refund, ganti jadwal, atau masuk ulang."
+          ]
+        },
+        {
+          "place": "klubbunga",
+          "name": "Klub Bunga Theme Park",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/klub-bunga-theme-park-5631341082908",
+          "hours": "09.00 sampai 17.00",
+          "items": [
+            {
+              "name": "Tiket reguler",
+              "price": "Rp40.000"
+            },
+            {
+              "name": "Tiket all-access",
+              "price": "Rp120.000"
+            }
+          ],
+          "rules": [
+            "Isi paket dan aturan tidak tercantum di halaman."
+          ]
+        },
+        {
+          "place": "sengkaling",
+          "name": "Taman Rekreasi Sengkaling (Malang)",
+          "url": "https://www.traveloka.com/en-id/activities/indonesia/product/taman-rekreasi-sengkaling-6415623095757",
+          "hours": "Senin sampai Sabtu 07.00 sampai 17.00",
+          "items": [
+            {
+              "name": "Tiket masuk hari kerja",
+              "price": "Rp30.000",
+              "inc": "Senin sampai Jumat kecuali libur nasional"
+            },
+            {
+              "name": "Tiket masuk akhir pekan dan libur",
+              "price": "Rp35.000",
+              "inc": "Sabtu, Minggu, dan libur nasional"
+            }
+          ],
+          "rules": [
+            "Jam buka hari Minggu tidak tercantum.",
+            "Traveloka menandainya bisa refund."
+          ]
         }
       ],
       "rules": [
-        "Anak di bawah 85 cm gratis.",
-        "Hanya berlaku di tanggal yang dipilih, sekali masuk.",
-        "Tidak bisa refund atau ganti jadwal.",
-        "E-voucher ditukar gelang di loket; bawa KTP asli, bukti bayar tidak diterima.",
+        "Kebanyakan tempat: anak di bawah 85 cm gratis (Selecta di bawah 2 tahun, Kusuma di bawah 3 tahun).",
+        "Kebanyakan tiket hanya berlaku di tanggal yang dipilih dan sekali masuk.",
+        "Tiket Jatim Park Group tidak bisa refund atau ganti jadwal.",
+        "E-voucher ditukar gelang atau tiket di loket; bawa KTP asli, bukti bayar tidak diterima.",
         "JP1: kamera dikenai Rp30.000."
       ],
       "picks": [
@@ -3798,6 +4094,18 @@
         {
           "q": "Punya waktu 2 hari",
           "a": "Varian 2 hari JP2, lebih hemat dari beli terpisah"
+        },
+        {
+          "q": "Malam hari",
+          "a": "BNS, atau Baloga + BNS kalau mau mulai sore"
+        },
+        {
+          "q": "Hemat dengan anak kecil",
+          "a": "Batu Ekonomis Park Pass Rp49.500 atau Kusuma Entry Pass Rp50.000"
+        },
+        {
+          "q": "Main air dan taman bunga",
+          "a": "Selecta tiket terusan"
         }
       ]
     }
