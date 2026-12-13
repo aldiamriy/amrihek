@@ -3449,35 +3449,50 @@
     "places": [
       {
         "name": "Jatim Park 1",
-        "tip": "Antrean Sky Ride hampir selalu penuh saat libur, jadi naik paling awal begitu masuk. Desember lalu JP1 plus Museum Angkut Rp150.000 hari biasa, Rp170.000 akhir pekan."
+        "tip": "Antrean Sky Ride hampir selalu penuh saat libur, jadi naik paling awal begitu masuk. Desember lalu JP1 plus Museum Angkut Rp150.000 hari biasa, Rp170.000 akhir pekan.",
+        "id": "jp1",
+        "when": "Pagi, begitu buka"
       },
       {
         "name": "Museum Angkut",
-        "tip": "Pertunjukan Man on Fire tiap hari jam 15.15 di Gangster Town, gratis, dan areanya padat. Menurut Metro TV buka 08.30 sampai 16.30, loket terakhir 15.00. Tiket sekitar Rp110.000."
+        "tip": "Pertunjukan Man on Fire tiap hari jam 15.15 di Gangster Town, gratis, dan areanya padat. Menurut Metro TV buka 08.30 sampai 16.30, loket terakhir 15.00. Tiket sekitar Rp110.000.",
+        "id": "angkut",
+        "when": "Sebelum 15.00 (loket terakhir), show 15.15"
       },
       {
         "name": "Jatim Park 3",
-        "tip": "Sekitar 2.500 pengunjung sehari saat Natal lalu, mirip akhir pekan biasa tapi hampir setiap hari. Hindari datang jam makan siang karena jalan depannya tersendat."
+        "tip": "Sekitar 2.500 pengunjung sehari saat Natal lalu, mirip akhir pekan biasa tapi hampir setiap hari. Hindari datang jam makan siang karena jalan depannya tersendat.",
+        "id": "jp3",
+        "when": "Hindari jam makan siang"
       },
       {
         "name": "Selecta",
-        "tip": "Ramai 25 Des (sekitar 4.000 orang sampai jam 14.00) dan Sabtu 3 Jan. Pulangnya lewat Bendo macet sore hari, jadi keluar sebelum sore."
+        "tip": "Ramai 25 Des (sekitar 4.000 orang sampai jam 14.00) dan Sabtu 3 Jan. Pulangnya lewat Bendo macet sore hari, jadi keluar sebelum sore.",
+        "id": "selecta",
+        "when": "Pagi, pulang sebelum sore"
       },
       {
         "name": "Santerra De Laponte",
-        "tip": "Antrean masuknya termasuk tujuh titik macet versi polisi. Datang pagi."
+        "tip": "Antrean masuknya termasuk tujuh titik macet versi polisi. Datang pagi.",
+        "id": "santerra",
+        "when": "Pagi, antrean masuknya titik macet"
       },
       {
         "name": "Bukit Bintang",
-        "tip": "Malam tahun baru lalu antre sejak sore dan ditutup jam 22.00. Parkir mobil naik dari Rp10.000 jadi Rp50.000 (motor Rp5.000 jadi Rp10.000). Jalan licin setelah hujan."
+        "tip": "Malam tahun baru lalu antre sejak sore dan ditutup jam 22.00. Parkir mobil naik dari Rp10.000 jadi Rp50.000 (motor Rp5.000 jadi Rp10.000). Jalan licin setelah hujan.",
+        "id": "bukitbintang",
+        "when": "Malam tahun baru: sebelum 22.00"
       },
       {
         "name": "Alun-alun Kota Batu",
-        "tip": "Buka 24 jam, gratis, bianglala sekitar Rp5.000. Gerbang parkir otomatis belum jalan saat Nataru lalu, parkir tetap tunai. Tahun lalu Pemkot tidak menggelar kembang api, diganti doa bersama."
+        "tip": "Buka 24 jam, gratis, bianglala sekitar Rp5.000. Gerbang parkir otomatis belum jalan saat Nataru lalu, parkir tetap tunai. Tahun lalu Pemkot tidak menggelar kembang api, diganti doa bersama.",
+        "id": "alunalun",
+        "when": "Buka 24 jam"
       },
       {
         "name": "Paralayang",
-        "tip": "Tiket Rp10.000 hari biasa, Rp15.000 akhir pekan. Sekitar 20 sampai 30 menit naik motor dari Alun-alun."
+        "tip": "Tiket Rp10.000 hari biasa, Rp15.000 akhir pekan. Sekitar 20 sampai 30 menit naik motor dari Alun-alun.",
+        "id": "paralayang"
       }
     ],
     "sources": [
@@ -3529,6 +3544,103 @@
         "label": "Metro TV (tiket JP1 dan Angkut)",
         "url": "https://www.metrotvnews.com/read/bD2Cwo4o-tiket-jatim-park-1-museum-tubuh-dan-museum-angkut-mulai-rp40-ribuan"
       }
-    ]
+    ],
+    "plan": {
+      "note": "Perkiraan dicocokkan dengan hari serupa di libur tahun lalu, bukan data tahun ini.",
+      "days": [
+        {
+          "date": "2026-12-21",
+          "level": "ramai",
+          "like": "Sen 22 Des 2025, awal libur sekolah: ramai tapi lancar."
+        },
+        {
+          "date": "2026-12-22",
+          "level": "ramai",
+          "like": "Sel 23 Des 2025: ramai tapi lancar, kendaraan mulai naik."
+        },
+        {
+          "date": "2026-12-23",
+          "level": "ramai",
+          "like": "Sel 23 Des 2025: ramai tapi lancar, kendaraan mulai naik."
+        },
+        {
+          "date": "2026-12-24",
+          "level": "ramai",
+          "like": "Rab 24 Des 2025: 24.625 pengunjung di 12 tempat wisata, naik menjelang Natal."
+        },
+        {
+          "date": "2026-12-25",
+          "level": "padat",
+          "like": "Kam 25 Des 2025: hari paling ramai, 38.986 pengunjung dan kendaraan 150% di atas normal."
+        },
+        {
+          "date": "2026-12-26",
+          "level": "padat",
+          "like": "Sab 27 Des 2025: puncak menurut polisi."
+        },
+        {
+          "date": "2026-12-27",
+          "level": "padat",
+          "like": "Min 28 Des 2025: puncak, sekitar 1.700 kendaraan per jam masuk Batu."
+        },
+        {
+          "date": "2026-12-28",
+          "level": "longgar",
+          "like": "Sen 29 Des 2025: lancar seperti akhir pekan biasa."
+        },
+        {
+          "date": "2026-12-29",
+          "level": "longgar",
+          "like": "Sel 30 Des 2025: lancar seperti akhir pekan biasa."
+        },
+        {
+          "date": "2026-12-30",
+          "level": "longgar",
+          "like": "Rab 31 Des 2025 siang: semua jalan utama lancar jam 12.30."
+        },
+        {
+          "date": "2026-12-31",
+          "level": "ramai",
+          "like": "Rab 31 Des 2025: siang lancar, malamnya puncak kedua. Bukit Bintang ditutup jam 22.00."
+        },
+        {
+          "date": "2027-01-01",
+          "level": "ramai",
+          "like": "Kam 1 Jan 2026: Alun-alun ramai, pedagang paling laris."
+        },
+        {
+          "date": "2027-01-02",
+          "level": "ramai",
+          "like": "Sab 3 Jan 2026: lebih dari 12.000 kendaraan keluar tol Singosari, kebanyakan ke Batu."
+        },
+        {
+          "date": "2027-01-03",
+          "level": "ramai",
+          "like": "Min 4 Jan 2026: arus balik naik mulai sore."
+        }
+      ],
+      "advice": {
+        "padat": "Masuk Batu sebelum jam 08.00, langsung ke tempat yang antreannya panjang, dan keluar sebelum jam 15.00. Siapkan rute alternatif.",
+        "ramai": "Datang pagi, makan siang di luar jam 12.00 sampai 13.00, dan pulang sebelum sore saat jalan pulang mulai padat.",
+        "longgar": "Waktu terbaik. Jam berangkat lebih bebas, tapi tempat populer tetap lebih enak dikunjungi pagi."
+      },
+      "origins": [
+        {
+          "id": "malang",
+          "label": "Kota Malang",
+          "text": "Ke Jatim Park 2 dan sekitarnya: lewat Krematorium, Tlekung, Oro-oro Ombo (lebih jauh tapi lancar). Dari arah Dau: jalan Areng-areng tembus Proliman. Pulang ke Malang: lewat Oro-oro Ombo."
+        },
+        {
+          "id": "tol",
+          "label": "Tol Singosari (Surabaya)",
+          "text": "Hindari antrean Karanglo: dari Simpang 4 Karanglo belok kanan, kiri di Simpang 3 Masjid Mujamil, lurus lewat Desa Langlang sampai Simpang 4 Kepuharjo. Pulang ke Surabaya: lewat Pandanrejo, atau Jl Wukir khusus mobil kecil."
+        },
+        {
+          "id": "batu",
+          "label": "Sudah di Batu",
+          "text": "Hindari Jl Diponegoro saat jam makan dan Simpang Tiga Bendo sore hari. Titik macet lain: exit Songgoriti di Jl Trunojoyo, Simpang Empat Arhanud, Alun-alun, Simpang Tiga Suhat, dan antrean Santerra."
+        }
+      ]
+    }
   }
 }

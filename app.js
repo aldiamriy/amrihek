@@ -380,34 +380,90 @@ function renderIntl() {
 }
 
 // Tips waktu berkunjung (antre, macet) dari laporan libur tahun lalu, tampil di kategori Hiburan atau saat "Rute & kota saya" aktif.
+const TIPS_LVL = { padat: 'Paling padat', ramai: 'Ramai', longgar: 'Lebih longgar' };
+const fmtPlanDay = new Intl.DateTimeFormat('id-ID', { weekday: 'short', day: 'numeric', month: 'short' });
 function renderTips() {
   const el = $('#tipsBoard');
   const t = state.data?.tips;
   el.hidden = !(state.cat === 'hiburan' || state.route) || !t?.days?.length;
   if (el.hidden) return;
-  const LVL = { padat: 'Paling padat', ramai: 'Ramai', longgar: 'Lebih longgar' };
   const link = (s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`;
-  // Kalender tampil langsung; tips panjang dilipat supaya daftar promo di bawahnya tidak terdorong jauh.
+  // Perencana di atas (dipilih pengguna), data mentah dilipat di bawah supaya daftar promo tidak terdorong jauh.
   el.innerHTML = `<h2 class="route__name">${flapHTML('hiburan')} ${esc(t.title)}</h2>
     <p class="stay__note">${esc(t.note)}</p>
-    <h3 class="stay__city">Kalender keramaian</h3>
-    <ul class="tips__days">${t.days.map((d) => `
-      <li class="tips__day tips__day--${esc(d.level)}">
-        <span class="tips__date">${esc(d.date)}</span>
-        <span class="tips__lvl">${esc(LVL[d.level] || d.level)}</span>
-        <span class="tips__why">${esc(d.why)}</span>
-      </li>`).join('')}
-    </ul>
-    <details class="tips__more"><summary>Cara menghindari antre dan macet (${t.rules.length})</summary>
+    ${t.plan ? '<div id="planBox" class="plan"></div>' : ''}
+    <details class="tips__more"><summary>Data keramaian libur tahun lalu (${t.days.length})</summary>
+      <ul class="tips__days">${t.days.map((d) => `
+        <li class="tips__day tips__day--${esc(d.level)}">
+          <span class="tips__date">${esc(d.date)}</span>
+          <span class="tips__lvl">${esc(TIPS_LVL[d.level] || d.level)}</span>
+          <span class="tips__why">${esc(d.why)}</span>
+        </li>`).join('')}
+      </ul>
+    </details>
+    <details class="tips__more"><summary>Semua cara menghindari antre dan macet (${t.rules.length})</summary>
       <ul class="gs__rules tips__rules">${t.rules.map((r) => `<li><b>${esc(r.head)}.</b> ${esc(r.text)}</li>`).join('')}</ul>
     </details>
-    ${t.places?.length ? `<details class="tips__more"><summary>Per tempat wisata (${t.places.length})</summary>
-    <ul class="stay__list">${t.places.map((pl) => `
-      <li class="stay__item"><span class="stay__name">${esc(pl.name)}</span><span class="tips__tip">${esc(pl.tip)}</span></li>`).join('')}
-    </ul></details>` : ''}
     <details class="tips__more"><summary>Sumber berita (${t.sources.length})</summary>
       <p class="stay__note tips__src">${t.sources.map(link).join(', ')}.</p>
     </details>`;
+  if (t.plan) renderPlan();
+}
+
+// Pilihan perencana disimpan di perangkat ini saja, supaya tidak perlu memilih ulang saat membuka lagi.
+const PLAN_KEY = 'amrihek.rencanaBatu';
+function planState() {
+  const v = read(PLAN_KEY, {});
+  return { day: v.day || null, from: v.from || null, places: Array.isArray(v.places) ? v.places : [] };
+}
+function setPlan(kind, val) {
+  const s = planState();
+  if (kind === 'day') s.day = s.day === val ? null : val;
+  if (kind === 'from') s.from = s.from === val ? null : val;
+  if (kind === 'place') s.places = s.places.includes(val) ? s.places.filter((x) => x !== val) : [...s.places, val];
+  if (kind === 'reset') { s.day = null; s.from = null; s.places = []; }
+  try { localStorage.setItem(PLAN_KEY, JSON.stringify(s)); } catch {}
+  renderPlan(kind === 'reset' ? null : `[data-plan="${kind}"][data-val="${val}"]`);
+}
+function renderPlan(refocus) {
+  const box = $('#planBox');
+  const pl = state.data?.tips?.plan;
+  if (!box || !pl) return;
+  const t = state.data.tips;
+  const s = planState();
+  const day = pl.days.find((d) => d.date === s.day);
+  const from = pl.origins.find((o) => o.id === s.from);
+  const picked = t.places.filter((p) => s.places.includes(p.id));
+  const dayLabel = (iso) => fmtPlanDay.format(new Date(iso + 'T00:00:00'));
+  const btn = (kind, val, label, on, cls = '', role = 'radio') =>
+    `<button type="button" class="${cls}" role="${role}" ${role === 'radio' ? `aria-checked="${on}"` : `aria-pressed="${on}"`} data-plan="${kind}" data-val="${esc(val)}">${label}</button>`;
+  const out = [];
+  if (day) out.push(`<div class="plan__card plan__card--${esc(day.level)}">
+      <p class="plan__head"><span class="tips__lvl">${esc(TIPS_LVL[day.level])}</span> ${esc(dayLabel(day.date))} (perkiraan)</p>
+      <p>${esc(pl.advice[day.level])}</p>
+      <p class="plan__like">Mirip ${esc(day.like)}</p></div>`);
+  if (from) out.push(`<div class="plan__card"><p class="plan__head">Rute dari ${esc(from.label)}</p><p>${esc(from.text)}</p></div>`);
+  if (picked.length) out.push(`<div class="plan__card"><p class="plan__head">Tempat pilihan Anda</p><ul class="plan__places">${picked.map((p) => `
+      <li><b>${esc(p.name)}</b>${p.when ? ` <span class="plan__when">${esc(p.when)}</span>` : ''}<span class="tips__tip">${esc(p.tip)}</span></li>`).join('')}</ul></div>`);
+  if (out.length) out.push('<p class="plan__park"><b>Parkir:</b> minta karcis resmi; jukir tanpa rompi tidak resmi dan tanpa karcis jangan bayar.</p>');
+  box.innerHTML = `
+    <fieldset class="plan__q"><legend>1. Kapan ke Batu?</legend>
+      <div class="plan__dates" role="radiogroup" aria-label="Tanggal kunjungan">${pl.days.map((d) => {
+        const [wd, rest] = dayLabel(d.date).split(', ');
+        return btn('day', d.date, `<span class="plan__wd">${esc(wd)}</span><span class="plan__dn">${esc(rest || '')}</span><span class="plan__lv">${esc(TIPS_LVL[d.level])}</span>`, s.day === d.date, `plan__date plan__date--${esc(d.level)}`);
+      }).join('')}</div>
+      <p class="plan__hint">${esc(pl.note)}</p>
+    </fieldset>
+    <fieldset class="plan__q"><legend>2. Berangkat dari mana?</legend>
+      <div class="plan__opts" role="radiogroup" aria-label="Titik berangkat">${pl.origins.map((o) => btn('from', o.id, esc(o.label), s.from === o.id, 'plan__opt')).join('')}</div>
+    </fieldset>
+    <fieldset class="plan__q"><legend>3. Mau ke mana? <span class="plan__hint">boleh pilih beberapa</span></legend>
+      <div class="plan__opts">${t.places.map((p) => btn('place', p.id, esc(p.name), s.places.includes(p.id), 'plan__opt', 'button')).join('')}</div>
+    </fieldset>
+    <div class="plan__out" aria-live="polite">${out.length ? out.join('') + '<button type="button" class="btn btn--ghost btn--sm" data-plan="reset" data-val="">Ulangi pilihan</button>' : '<p class="plan__empty">Pilih tanggal, titik berangkat, atau tempat wisata. Saran muncul di sini.</p>'}</div>`;
+  // Tanggal terpilih digeser ke dalam pandangan, karena baris tanggal bisa digeser ke samping.
+  $('.plan__date[aria-checked="true"]', box)?.scrollIntoView({ block: 'nearest', inline: 'center' });
+  if (refocus) $(refocus, box)?.focus({ preventScroll: true });
 }
 
 /* ---------- Render: pantau ---------- */
@@ -822,6 +878,8 @@ function bind() {
       });
       return;
     }
+    const plan = e.target.closest('[data-plan]');
+    if (plan) return setPlan(plan.dataset.plan, plan.dataset.val);
     const row = e.target.closest('.row__btn') || (!e.target.closest('a, button, input, select, .row__code') && e.target.closest('[data-row]'));
     if (row) return openDetail(row.dataset.id || row.dataset.row);
     const act = e.target.closest('[data-act]')?.dataset.act;
