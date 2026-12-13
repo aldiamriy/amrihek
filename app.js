@@ -421,6 +421,12 @@ function planState() {
 function setPlan(kind, val) {
   if (kind === 'tixpick') return pickTix(val, false);
   if (kind === 'tix') return pickTix(val, true);
+  if (kind === 'tixseason') {
+    try { localStorage.setItem(TIX_SEASON, JSON.stringify(val)); } catch {}
+    renderTix();
+    renderPlan();
+    return $(`[data-plan="tixseason"][data-val="${val}"]`, $('#tixBox'))?.focus({ preventScroll: true });
+  }
   const s = planState();
   if (kind === 'day') s.day = s.day === val ? null : val;
   if (kind === 'from') s.from = s.from === val ? null : val;
@@ -471,37 +477,75 @@ function renderPlan(refocus) {
 }
 
 // Pemilih tiket: satu tempat wisata tampil penuh (isi paket, aturan, peringatan) supaya tidak perlu membuka aplikasi tiket.
+// Dua musim: hari biasa (harga Traveloka dan tiket.com) atau libur Nataru (harga tiket.com per tanggal libur; "x" berarti tidak dijual).
 const TIX_KEY = 'amrihek.tiketBatu';
-const rpNum = (v) => Number(String(v || '').replace(/\D/g, '')) || Infinity;
+const TIX_SEASON = 'amrihek.tiketMusim';
+const rpNum = (v) => (v && v !== 'x' ? Number(String(v).replace(/\D/g, '')) || Infinity : Infinity);
 function tixGroup(place) { return state.data?.tips?.tickets?.groups?.find((g) => g.place === place); }
+function tixSeason() { return read(TIX_SEASON, 'hari') === 'nataru' ? 'nataru' : 'hari'; }
+// Harga termurah satu varian pada musim terpilih (Infinity bila tidak dijual).
+function tixPrice(g, it, season) {
+  if (season === 'nataru' && g.nataru) return rpNum(it.hi);
+  return Math.min(rpNum(it.price), rpNum(it.tk));
+}
+const fmtRp = (n) => 'Rp' + n.toLocaleString('id-ID');
 function tixFrom(place) {
   const g = tixGroup(place);
   if (!g) return '';
-  const min = g.items.reduce((m, it) => (rpNum(it.price) < rpNum(m.price) ? it : m), g.items[0]);
-  return `<button type="button" class="plan__tixlink" data-plan="tix" data-val="${esc(place)}">Tiket mulai ${esc(min.price)}, lihat ${g.items.length} varian</button>`;
+  const season = tixSeason();
+  const min = Math.min(...g.items.map((it) => tixPrice(g, it, season)));
+  if (!Number.isFinite(min)) return '';
+  return `<button type="button" class="plan__tixlink" data-plan="tix" data-val="${esc(place)}">Tiket mulai ${esc(fmtRp(min))}${season === 'nataru' ? ' saat Nataru' : ''}, lihat ${g.items.length} varian</button>`;
+}
+function tixItemHTML(g, it, season) {
+  const line = (src, v) => `<span class="tix__src">${src}</span> ${v === 'x' ? '<span class="tix__na">tidak dijual</span>' : esc(v)}`;
+  let price = '';
+  let na = false;
+  let note = '';
+  if (season === 'nataru' && g.nataru) {
+    na = it.hi === 'x' || !it.hi;
+    const base = Math.min(rpNum(it.price), rpNum(it.tk));
+    price = na ? '<span class="tix__na">Tidak dijual</span>' : line('tiket.com', it.hi);
+    if (!na && rpNum(it.hi) > base && Number.isFinite(base)) note = `<span class="tix__up">Naik dari ${esc(fmtRp(base))} di hari biasa</span>`;
+    if (na) note = '<span class="tix__warn">Tidak dijual 31 Des, 1 sampai 3 Jan, dan 5 Jan. Senin 4 Jan masih bisa.</span>';
+  } else {
+    const rows = [];
+    if (it.price) rows.push(line('Traveloka', it.price));
+    if (it.tk) rows.push(line('tiket.com', it.tk));
+    na = !rows.length || (it.price == null && it.tk === 'x');
+    price = rows.join('<br>') + (it.normal ? ` <s>${esc(it.normal)}</s>` : '');
+    if (it.tk === 'x' && !it.price) note = '<span class="tix__warn">Hanya dijual di akhir pekan dan musim libur</span>';
+    if (season === 'nataru' && !g.nataru) note = '<span class="tix__up">Harga Nataru belum dicek, ini harga hari biasa</span>';
+  }
+  return `<li class="tix__item${na ? ' tix__item--na' : ''}">
+    <span class="tix__name">${esc(it.name)}</span>
+    <span class="tix__price">${price}</span>
+    ${it.inc ? `<span class="tix__inc">${esc(it.inc)}</span>` : ''}
+    ${it.warn ? `<span class="tix__warn">${esc(it.warn)}</span>` : ''}
+    ${note}
+  </li>`;
 }
 function renderTix(scroll) {
   const box = $('#tixBox');
   const tk = state.data?.tips?.tickets;
   if (!box || !tk) return;
-  let cur = read(TIX_KEY, null);
-  const g = tk.groups.find((x) => x.place === cur) || tk.groups[0];
+  const g = tk.groups.find((x) => x.place === read(TIX_KEY, null)) || tk.groups[0];
+  const season = tk.season ? tixSeason() : 'hari';
   box.innerHTML = `<h3 class="stay__city" id="tixTitle">${esc(tk.title)}</h3>
     <p class="plan__hint">${esc(tk.note)}</p>
+    ${tk.season ? `<div class="plan__opts" role="radiogroup" aria-label="Musim harga">${['hari', 'nataru'].map((k) =>
+      `<button type="button" class="plan__opt" role="radio" aria-checked="${season === k}" data-plan="tixseason" data-val="${k}">${esc(tk.season[k])}</button>`).join('')}</div>
+    ${season === 'nataru' ? `<p class="tix__season">${esc(tk.season.note)}</p>` : ''}` : ''}
     <div class="plan__opts tix__places" role="radiogroup" aria-label="Tempat wisata">${tk.groups.map((x) =>
       `<button type="button" class="plan__opt" role="radio" aria-checked="${x === g}" data-plan="tixpick" data-val="${esc(x.place)}">${esc(x.name)}</button>`).join('')}</div>
     <div class="tix__panel">
       <p class="plan__head">${esc(g.name)}${g.hours ? ` <span class="plan__hint">Jam buka ${esc(g.hours)}</span>` : ''}</p>
-      <ul class="tix__list">${g.items.map((it) => `
-        <li class="tix__item">
-          <span class="tix__name">${esc(it.name)}</span>
-          <span class="tix__price">${esc(it.price)}${it.normal && it.normal !== it.price ? ` <s>${esc(it.normal)}</s>` : ''}</span>
-          ${it.inc ? `<span class="tix__inc">${esc(it.inc)}</span>` : ''}
-          ${it.warn ? `<span class="tix__warn">${esc(it.warn)}</span>` : ''}
-        </li>`).join('')}
-      </ul>
+      <ul class="tix__list">${g.items.map((it) => tixItemHTML(g, it, season)).join('')}</ul>
       ${g.rules?.length ? `<ul class="tix__rules">${g.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
-      ${g.url ? `<a class="btn btn--ghost btn--sm tix__open" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">Buka ${esc(g.name)} di Traveloka</a>` : ''}
+      <div class="tix__links">
+        ${g.url ? `<a class="btn btn--ghost btn--sm" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">Buka di Traveloka</a>` : ''}
+        ${g.tkUrl ? `<a class="btn btn--ghost btn--sm" href="${esc(g.tkUrl)}" target="_blank" rel="noopener noreferrer">Buka di tiket.com</a>` : ''}
+      </div>
     </div>
     ${tk.picks?.length ? `<details class="tips__more"><summary>Bingung pilih? (${tk.picks.length})</summary><ul class="tix__rules">${tk.picks.map((x) => `<li><b>${esc(x.q)}:</b> ${esc(x.a)}</li>`).join('')}</ul></details>` : ''}
     ${tk.rules?.length ? `<details class="tips__more"><summary>Aturan tiket yang berlaku umum (${tk.rules.length})</summary><ul class="tix__rules">${tk.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></details>` : ''}`;
