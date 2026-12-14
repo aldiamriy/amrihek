@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -1861,21 +1861,6 @@
       "addedAt": "2026-12-12"
     },
     {
-      "id": "auto-13e2das",
-      "category": "barang",
-      "app": "Indomaret",
-      "title": "Promo Indomaret 12.12 Double Date Sale 11-13 Desember 2026, Buy 1 Get 1",
-      "detail": "Sumber: Wartakotalive.com, 12 Des. Buka sumber untuk syarat dan periode lengkap.",
-      "code": null,
-      "discount": "Beli 1 gratis 1",
-      "minSpend": null,
-      "validUntil": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS1NOMUx1REYyTXNuQTRvMGk3X1JrWHUwbmxubmNQY19xbE9aN0tjX0RUZXU5U1hkVkg5NE1yQkRfdWhUM0xFNUNYaFJDNDk4NE9oU1BSdURDd1FuaFdGYlJOeVM0emh0S2tJQVR5RXMxZnc2bDM1ZWNBOVRPSmw4U2pQT2VzZ3JHQjlJT01CUFowX1NWYUpSay13SVJFNnA1WmdSQ19iTi16c2NXZGdJMTh0TlE4cFE?oc=5",
-      "verified": false,
-      "auto": true,
-      "addedAt": "2026-12-12"
-    },
-    {
       "id": "auto-szwv4l",
       "category": "barang",
       "app": "Alfamart",
@@ -2267,6 +2252,21 @@
       "url": "https://katalogpromosi.com/promo-guess-end-of-season-sale-diskon-hingga-70/",
       "verified": false,
       "addedAt": "2026-12-13"
+    },
+    {
+      "id": "auto-7pmfkr",
+      "category": "barang",
+      "app": "Indomaret",
+      "title": "Promo Indomaret hingga 16 Desember 2026, Ada Diskon 40%",
+      "detail": "Sumber: MetroTVNews.com, 13 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Diskon 40%",
+      "minSpend": null,
+      "validUntil": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzlmelZsNXYzZkdyaVltU2hhYm1EWkoydU1hcG9qanh1ZHNaWFRVQXZQdzVSZGZsNC1Ra3F1d0xRc2JrUmRFZlowOE9kdVk1a0Y5M0lVTC1OajVINUc1b2VHYVRaS3dCWGlwQ1F3WUdYV2RRM0Fwdm92SEN4NHl0RjZpTnFuTTdOdkRJMmNUQkgwdVNWV2VvN1Fkcw?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-14"
     }
   ],
   "sources": [
@@ -3276,7 +3276,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-13T07:38:07.638Z",
+  "autoAt": "2026-12-14T01:07:25.574Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
