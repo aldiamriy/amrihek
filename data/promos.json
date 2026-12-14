@@ -5548,6 +5548,378 @@
           ]
         }
       ]
+    },
+    "itin": {
+      "title": "Jadwal 31 Des sampai 5 Jan",
+      "note": "Disusun dari data di tab ini: harga tiket per tanggal, keramaian tahun lalu, jam buka, dan hari tutup. Taman yang mahal dikumpulkan di Senin 4 Jan karena hanya hari itu memakai harga hari kerja. Jam perkiraan; geser sesuai penginapan.",
+      "days": [
+        {
+          "date": "2026-12-31",
+          "theme": "Selecta pagi, istirahat siang, malam tahun baru di Alun-alun Batu",
+          "stops": [
+            {
+              "t": "07.00",
+              "name": "Selecta",
+              "ref": "selecta",
+              "lat": -7.82408,
+              "lng": 112.52859,
+              "approx": false,
+              "city": "batu",
+              "tix": "selecta",
+              "note": "31 Des bukan libur nasional, jadi masih harga hari biasa. Datang saat buka sebelum ramai."
+            },
+            {
+              "t": "12.00",
+              "name": "Makan siang Sate Kelinci Rekor Muri",
+              "ref": "sate-kelinci-rekor-muri",
+              "lat": -7.8825776,
+              "lng": 112.5392705,
+              "approx": true,
+              "city": "batu",
+              "cost": {
+                "amt": 50000,
+                "per": "grup",
+                "label": "10 tusuk, cukup berdua"
+              },
+              "note": "Makan sebelum jam 12.00 kalau bisa, jalan mulai padat."
+            },
+            {
+              "t": "13.30",
+              "name": "Istirahat di penginapan",
+              "note": "Simpan tenaga untuk malam. Jalan menuju alun-alun ditutup sejak malam."
+            },
+            {
+              "t": "18.00",
+              "name": "Alun-alun Kota Batu",
+              "ref": "alun-alun-batu",
+              "lat": -7.871184,
+              "lng": 112.526898,
+              "approx": false,
+              "city": "batu",
+              "note": "Datang sebelum 19.00, parkir di luar ruas yang ditutup. Kembang api resmi tahun lalu ditiadakan.",
+              "cost": {
+                "amt": 5000,
+                "per": "orang",
+                "label": "bianglala, opsional, tidak dijumlah",
+                "opt": true
+              }
+            },
+            {
+              "t": "19.00",
+              "name": "Pos Ketan Legenda 1967",
+              "ref": "pos-ketan-legenda-1967",
+              "lat": -7.871009,
+              "lng": 112.523979,
+              "approx": true,
+              "city": "batu",
+              "cost": {
+                "amt": 6000,
+                "per": "orang",
+                "label": "mulai"
+              },
+              "note": "Antre panjang; kalau penuh, Ketan Lorong di Jl. Munif buka 24 jam."
+            },
+            {
+              "t": "22.00",
+              "name": "Bakso Pak Wajib",
+              "ref": "bakso-pak-wajib",
+              "lat": -7.8698241,
+              "lng": 112.5276464,
+              "approx": true,
+              "city": "batu",
+              "note": "Gerobak buka sekitar 22.00, Rp3.000 per butir. Lalu tunggu pergantian tahun di alun-alun."
+            }
+          ],
+          "alt": "Pengganti: Bukit Bintang untuk sunset dan lampu kota, tetapi tahun lalu ditutup jam 22.00 dan parkir mobil Rp50.000. Jangan pindah tempat setelah jam 20.00, jalan macet total."
+        },
+        {
+          "date": "2027-01-01",
+          "theme": "Kota Malang: kuliner legendaris dan Kayutangan",
+          "stops": [
+            {
+              "t": "09.00",
+              "name": "Sarapan Rawon Rampal",
+              "ref": "rawon-rampal",
+              "lat": -7.9691356,
+              "lng": 112.6383205,
+              "approx": true,
+              "city": "malang",
+              "cost": {
+                "amt": 40000,
+                "per": "orang",
+                "label": "sekitar"
+              },
+              "note": "Bangun santai setelah malam tahun baru. Buka sampai 14.00."
+            },
+            {
+              "t": "10.30",
+              "name": "Tugu dan Balai Kota Malang",
+              "ref": "tugu-balai-kota-malang",
+              "lat": -7.978134,
+              "lng": 112.633901,
+              "approx": false,
+              "city": "malang",
+              "note": "Foto di Tugu, gratis."
+            },
+            {
+              "t": "11.30",
+              "name": "Depot Hok Lay",
+              "ref": "depot-hok-lay",
+              "lat": -7.9845199,
+              "lng": 112.6341136,
+              "approx": false,
+              "city": "malang",
+              "note": "Lumpia dan Fosco, Rp7.000 sampai Rp28.000 per menu. Tutup 13.00, jangan telat."
+            },
+            {
+              "t": "13.00",
+              "name": "Kayutangan Heritage dan Toko Oen",
+              "ref": "toko-oen",
+              "lat": -7.980703,
+              "lng": 112.6302201,
+              "approx": false,
+              "city": "malang",
+              "cost": {
+                "amt": 22500,
+                "per": "orang",
+                "label": "es krim, mulai"
+              },
+              "note": "Jalan kaki di koridor heritage, es krim di Toko Oen."
+            },
+            {
+              "t": "18.30",
+              "name": "Ronde Titoni",
+              "ref": "ronde-titoni",
+              "lat": -7.983039,
+              "lng": 112.6338165,
+              "approx": true,
+              "city": "malang",
+              "cost": {
+                "amt": 12000,
+                "per": "orang",
+                "label": "mulai"
+              },
+              "note": "Wedang ronde hangat; Jumat buka. Sate Gebug tutup hari Jumat, jadi dilewati."
+            }
+          ],
+          "alt": "Batu pada 1 Jan biasanya paling ramai di alun-alun, jadi hari ini sengaja di Kota Malang."
+        },
+        {
+          "date": "2027-01-02",
+          "theme": "Sarapan buffet B21, Museum Angkut, sunset Bukit Bintang",
+          "stops": [
+            {
+              "t": "07.00",
+              "name": "Sarapan buffet Boutique B21 Malang",
+              "ref": "b21-malang",
+              "lat": -7.966198,
+              "lng": 112.626222,
+              "approx": false,
+              "city": "malang",
+              "cost": {
+                "amt": 45000,
+                "per": "orang",
+                "label": "tamu luar"
+              },
+              "note": "Hanya Sabtu dan Minggu 07.00 sampai 10.00. Telepon dulu untuk memastikan masih berjalan."
+            },
+            {
+              "t": "09.30",
+              "name": "Museum Angkut",
+              "ref": "angkut",
+              "lat": -7.87883,
+              "lng": 112.52014,
+              "approx": false,
+              "city": "batu",
+              "tix": "angkut",
+              "note": "Berangkat ke Batu lewat Oro-oro Ombo. Jam buka beda antar sumber (08.30 atau 12.00), cek dulu."
+            },
+            {
+              "t": "17.00",
+              "name": "Bukit Bintang",
+              "ref": "bukitbintang",
+              "lat": -7.87859,
+              "lng": 112.5228,
+              "approx": false,
+              "city": "batu",
+              "note": "Sunset sekitar 17.50 lalu lampu kota. Masuk gratis, parkir motor Rp5.000, mobil Rp10.000 hari biasa."
+            },
+            {
+              "t": "19.00",
+              "name": "Warung Pedesan Mak Lia",
+              "ref": "warung-pedesan-mak-lia",
+              "lat": -7.8940468,
+              "lng": 112.5291987,
+              "approx": true,
+              "city": "batu",
+              "cost": {
+                "amt": 17500,
+                "per": "orang",
+                "label": "mulai"
+              },
+              "note": "Nasi ceker pedas, buka 17.00 sampai 00.00."
+            }
+          ],
+          "alt": "Sabtu jam 09.00 sampai 13.00 exit tol Singosari paling padat; dari Kota Malang lewat Oro-oro Ombo, bukan Karanglo."
+        },
+        {
+          "date": "2027-01-03",
+          "theme": "Sunrise Paralayang, Jatim Park 1, sore santai",
+          "stops": [
+            {
+              "t": "04.45",
+              "name": "Sunrise di Paralayang",
+              "ref": "paralayang-gunung-banyak",
+              "lat": -7.854995,
+              "lng": 112.4967,
+              "approx": false,
+              "city": "batu",
+              "cost": {
+                "amt": 30000,
+                "per": "orang",
+                "label": "termasuk minuman"
+              },
+              "note": "Matahari terbit sekitar 05.15. Sering kabut di musim hujan; bawa jaket."
+            },
+            {
+              "t": "07.00",
+              "name": "Sarapan Warung Bu Ani",
+              "ref": "warung-bu-ani-batu",
+              "lat": -7.8699993,
+              "lng": 112.5132679,
+              "approx": true,
+              "city": "batu",
+              "cost": {
+                "amt": 12000,
+                "per": "orang",
+                "label": "prasmanan"
+              },
+              "note": "Dekat jalan turun dari Paralayang, ambil sendiri lalu bayar."
+            },
+            {
+              "t": "09.00",
+              "name": "Jatim Park 1",
+              "ref": "jp1",
+              "lat": -7.88424,
+              "lng": 112.52469,
+              "approx": false,
+              "city": "batu",
+              "tix": "jp1",
+              "note": "Harganya sama tiap hari, jadi aman di hari ramai. Naik Sky Ride paling awal."
+            },
+            {
+              "t": "15.00",
+              "name": "Istirahat",
+              "note": "Arus balik naik mulai sore; jangan keluar Batu ke arah Malang atau tol jam segini."
+            },
+            {
+              "t": "19.00",
+              "name": "Ketan Lorong atau Alun-alun Batu",
+              "ref": "ketan-lorong",
+              "lat": -7.8715766,
+              "lng": 112.5269509,
+              "approx": true,
+              "city": "batu",
+              "cost": {
+                "amt": 4000,
+                "per": "orang",
+                "label": "mulai"
+              },
+              "note": "Ronde Titoni tutup hari Minggu."
+            }
+          ]
+        },
+        {
+          "date": "2027-01-04",
+          "theme": "Hari tiket termurah: Jatim Park 2 dan BNS",
+          "stops": [
+            {
+              "t": "08.30",
+              "name": "Jatim Park 2 (Secret Zoo dan Museum Satwa)",
+              "ref": "jp2",
+              "lat": -7.88811,
+              "lng": 112.52972,
+              "approx": false,
+              "city": "batu",
+              "tix": "jp2",
+              "note": "Satu-satunya hari dengan harga hari kerja. Kebun binatang butuh 4 sampai 5 jam."
+            },
+            {
+              "t": "13.30",
+              "name": "Makan siang Rujak Cingur Bu Any",
+              "ref": "rujak-cingur-bu-any",
+              "lat": -7.8739492,
+              "lng": 112.5103237,
+              "approx": true,
+              "city": "batu",
+              "cost": {
+                "amt": 20000,
+                "per": "orang",
+                "label": "mulai"
+              },
+              "note": "Atau makan di dalam JP2. Rujak Bu Any tutup 16.30."
+            },
+            {
+              "t": "15.00",
+              "name": "Istirahat",
+              "note": "Pengganti: Batu Love Garden juga lebih murah hari ini (buka sampai 16.30)."
+            },
+            {
+              "t": "18.00",
+              "name": "Batu Night Spectacular",
+              "ref": "bns",
+              "lat": -7.89651,
+              "lng": 112.53456,
+              "approx": false,
+              "city": "batu",
+              "tix": "bns",
+              "note": "Buka 15.00 sampai 23.00, lampion paling bagus setelah gelap."
+            }
+          ],
+          "alt": "Mau Jatim Park 3? Hari ini juga harga hari kerja; ganti BNS dengan JP3 siang, atau JP2 dengan JP3."
+        },
+        {
+          "date": "2027-01-05",
+          "theme": "Sarapan pecel, kebun teh, pulang",
+          "stops": [
+            {
+              "t": "06.30",
+              "name": "Sarapan Pecel Kawi Hj. Musilah",
+              "ref": "pecel-kawi-hj-musilah",
+              "lat": -7.9757298,
+              "lng": 112.6199992,
+              "approx": false,
+              "city": "malang",
+              "cost": {
+                "amt": 10000,
+                "per": "orang",
+                "label": "mulai"
+              },
+              "note": "Buka 06.00. Depot Hok Lay tutup hari Selasa."
+            },
+            {
+              "t": "08.30",
+              "name": "Kebun Teh Wonosari, Lawang",
+              "ref": "kebun-teh-wonosari",
+              "lat": -7.812482,
+              "lng": 112.640279,
+              "approx": false,
+              "city": "malang",
+              "cost": {
+                "amt": 20000,
+                "per": "orang",
+                "label": "hari kerja"
+              },
+              "note": "Searah exit tol Singosari, cocok sebelum pulang ke arah Surabaya."
+            },
+            {
+              "t": "11.30",
+              "name": "Pulang",
+              "note": "Selasa diperkirakan sepi; hindari jam check out bersamaan dengan rombongan."
+            }
+          ]
+        }
+      ]
     }
   }
 }

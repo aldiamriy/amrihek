@@ -559,6 +559,13 @@ legend .plan__hint { display: inline; margin: 0 0 0 4px; }
 .place__fig { margin: 0 0 6px; display: grid; gap: 2px; }
 .place__img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); display: block; }
 .place__cap { font-size: .74rem; color: var(--muted); }
+/* Jadwal: kolom jam di kiri seperti papan keberangkatan, isi di kanan; jam memakai huruf mono yang sama dengan papan. */
+.itin__day { display: grid; gap: 8px; }
+.itin__theme { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+.itin__list { list-style: none; margin: 0; padding: 0; display: grid; }
+.itin__stop { display: grid; grid-template-columns: 3.4em minmax(0, 1fr); gap: 4px 10px; padding: 10px 0; border-top: 1px solid var(--line); }
+.itin__time { font: 700 .95rem/1.4 var(--f-mono); }
+.itin__stop .spot__acts { grid-column: auto; margin-top: 4px; }
 /* Harga di panduan bisa berupa kalimat (rentang, catatan sumber), jadi memakai huruf isi tebal, bukan mono seperti angka tiket. */
 .guide__price { font-weight: 700; font-size: .95rem; }
 .spot__acts { grid-column: 2; display: flex; flex-wrap: wrap; gap: 8px; }

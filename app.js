@@ -392,6 +392,7 @@ function renderTips() {
   // Perencana di atas (dipilih pengguna), data mentah dilipat di bawah supaya daftar promo tidak terdorong jauh.
   el.innerHTML = `<h2 class="route__name">${flapHTML('hiburan')} ${esc(t.title)}</h2>
     <p class="stay__note">${esc(t.note)}</p>
+    ${t.itin?.days?.length ? '<section id="itinBox" class="spot" aria-labelledby="itinTitle"></section>' : ''}
     ${t.spots?.list?.length ? '<section id="spotBox" class="spot" aria-labelledby="spotTitle"></section>' : ''}
     ${t.guide?.tabs?.length ? '<section id="guideBox" class="spot" aria-labelledby="guideTitle"></section>' : ''}
     ${t.plan ? '<div id="planBox" class="plan"></div>' : ''}
@@ -417,6 +418,7 @@ function renderTips() {
     <details class="tips__more"><summary>Sumber berita (${t.sources.length})</summary>
       <p class="stay__note tips__src">${t.sources.map(link).join(', ')}.</p>
     </details>`;
+  if (t.itin?.days?.length) renderItin();
   if (t.spots?.list?.length) renderSpots();
   if (t.guide?.tabs?.length) renderGuide();
   if (t.plan) renderPlan();
@@ -494,6 +496,67 @@ function renderSpots(refocus) {
         </li>`).join('')}</ol>`;
     }).join('')}
     ${sp.parkRules?.length ? `<p class="plan__head">Aturan parkir di Batu</p><ul class="buy__list">${sp.parkRules.map((x) => `<li>${esc(x.text)} (<a href="${esc(x.src)}" target="_blank" rel="noopener noreferrer">sumber</a>, ${esc(x.srcDate)})</li>`).join('')}</ul>` : ''}`;
+  if (refocus) $(refocus, box)?.focus({ preventScroll: true });
+}
+
+// Jadwal harian: urutan tempat per hari dengan biaya untuk jumlah orang yang dipilih.
+// Harga tiket dihitung dari data tiket tanggal itu, jadi ikut berubah bila data tiket diperbarui.
+let itinDay = null;
+function itinCost(st, day, pax) {
+  if (st.tix) {
+    const g = tixGroup(st.tix);
+    const it = g && tixCheapest(g, day);
+    if (!it) return { text: 'Tiket tanggal ini belum pasti, cek bagian Tiket' };
+    const each = rpNum(tixVal(g, it, day));
+    return { sum: each * pax, text: `${/^tiket/i.test(it.name) ? it.name : 'Tiket ' + it.name}: ${fmtRp(each)} per orang, ${pax} orang ${fmtRp(each * pax)}` };
+  }
+  if (st.cost) {
+    const sum = st.cost.per === 'orang' ? st.cost.amt * pax : st.cost.amt;
+    const unit = st.cost.per === 'orang' ? `${fmtRp(st.cost.amt)} per orang, ${pax} orang ${fmtRp(sum)}` : fmtRp(sum);
+    // Biaya opsional ditampilkan tetapi tidak dijumlah, supaya total tidak membengkak oleh pilihan tambahan.
+    return { sum: st.cost.opt ? 0 : sum, text: `${st.cost.label ? st.cost.label[0].toUpperCase() + st.cost.label.slice(1) + ' ' : ''}${unit}` };
+  }
+  return null;
+}
+function renderItin(refocus) {
+  const box = $('#itinBox');
+  const it = state.data?.tips?.itin;
+  if (!box || !it?.days?.length) return;
+  const dates = it.days.map((x) => x.date);
+  // Saat perjalanan berlangsung, jadwal langsung membuka hari ini; sebelum itu hari pertama.
+  const now = new Date();
+  const todayIso = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  if (!dates.includes(itinDay)) itinDay = dates.includes(todayIso) ? todayIso : dates[0];
+  const dayData = it.days.find((x) => x.date === itinDay);
+  const pax = tixPax();
+  const plan = state.data.tips.plan;
+  const lvl = plan?.days?.find((x) => x.date === itinDay)?.level;
+  const costs = dayData.stops.map((st) => itinCost(st, itinDay, pax));
+  const total = costs.reduce((t, c) => t + (c?.sum || 0), 0);
+  const [wd, rest] = dayShort(itinDay).split(', ');
+  box.innerHTML = `<h2 class="stay__city" id="itinTitle">${esc(it.title)}</h2>
+    <p class="plan__hint">${esc(it.note)}</p>
+    <div class="plan__dates tix__dates" role="radiogroup" aria-label="Hari jadwal">${dates.map((iso) => {
+      const [w, r] = dayShort(iso).split(', ');
+      return `<button type="button" class="plan__date" role="radio" aria-checked="${iso === itinDay}" data-plan="itinday" data-val="${iso}"><span class="plan__wd">${esc(w)}</span><span class="plan__dn">${esc(r || '')}</span></button>`;
+    }).join('')}</div>
+    <div class="plan__card itin__day">
+      <p class="plan__head">${esc(wd)}, ${esc(rest || '')}${lvl ? ` · ${esc(lvl[0].toUpperCase() + lvl.slice(1))}` : ''}</p>
+      <h3 class="itin__theme">${esc(dayData.theme)}</h3>
+      ${lvl && plan.advice?.[lvl] ? `<p class="plan__hint">${esc(plan.advice[lvl])}</p>` : ''}
+      <ol class="itin__list">${dayData.stops.map((st, i) => `
+        <li class="itin__stop">
+          <span class="itin__time">${esc(st.t)}</span>
+          <span class="spot__body"><b>${esc(st.name)}</b>
+            ${st.note ? `<span class="tips__tip">${esc(st.note)}</span>` : ''}
+            ${costs[i] ? `<span class="guide__price">${esc(costs[i].text)}</span>` : ''}
+            ${st.lat != null ? `<span class="spot__acts"><a class="btn btn--ghost btn--sm" href="${esc(guideMaps({ name: st.name, ...st }))}" target="_blank" rel="noopener noreferrer">Maps</a>${st.tix ? `<button type="button" class="btn btn--ghost btn--sm" data-plan="tix" data-val="${esc(st.tix)}">Tiket</button>` : ''}</span>` : ''}
+          </span>
+        </li>`).join('')}</ol>
+      <p class="plan__total"><span>Tercatat untuk ${pax} orang</span><b>${fmtRp(total)}</b></p>
+      <p class="plan__hint">Hanya tiket dan harga yang tercatat di sumber; belum termasuk bensin, parkir, makan yang harganya per menu, dan oleh-oleh. Jumlah orang ikut pengaturan di bagian Tiket.</p>
+      ${dayData.alt ? `<p class="plan__hint"><b>Catatan:</b> ${esc(dayData.alt)}</p>` : ''}
+    </div>`;
   if (refocus) $(refocus, box)?.focus({ preventScroll: true });
 }
 
@@ -610,6 +673,7 @@ function planState() {
 function setPlan(kind, val) {
   if (kind === 'tixpick') return pickTix(val, false);
   if (kind === 'tix') return pickTix(val, true);
+  if (kind === 'itinday') { itinDay = val; return renderItin(`[data-plan="itinday"][data-val="${val}"]`); }
   if (kind === 'guidetab') { guideUI.tab = val; guideUI.city = null; return renderGuide(`[data-plan="guidetab"][data-val="${val}"]`); }
   if (kind === 'guidecity') { guideUI.city = val; return renderGuide(`[data-plan="guidecity"][data-val="${val}"]`); }
   if (kind === 'spotview') { spotView = SPOT_VIEWS[val] ? val : 'semua'; return renderSpots(`[data-plan="spotview"][data-val="${val}"]`); }
@@ -621,6 +685,7 @@ function setPlan(kind, val) {
     renderPlan();
     renderTix();
     renderSpots();
+    renderItin();
     const again = $(`#tixBox [data-plan="${kind}"][data-val="${val}"]`);
     return (again && !again.disabled ? again : $('#tixBox .tix__count'))?.focus({ preventScroll: true });
   }
