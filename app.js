@@ -385,12 +385,14 @@ const fmtPlanDay = new Intl.DateTimeFormat('id-ID', { weekday: 'short', day: 'nu
 function renderTips() {
   const el = $('#tipsBoard');
   const t = state.data?.tips;
-  el.hidden = !(state.cat === 'hiburan' || state.route) || !t?.days?.length;
+  // Panel trip tinggal di tab Malang sendiri, jadi tampil selama datanya ada, tidak lagi menunggu kategori Hiburan.
+  el.hidden = !t?.days?.length;
   if (el.hidden) return;
   const link = (s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`;
   // Perencana di atas (dipilih pengguna), data mentah dilipat di bawah supaya daftar promo tidak terdorong jauh.
   el.innerHTML = `<h2 class="route__name">${flapHTML('hiburan')} ${esc(t.title)}</h2>
     <p class="stay__note">${esc(t.note)}</p>
+    ${t.spots?.list?.length ? '<section id="spotBox" class="spot" aria-labelledby="spotTitle"></section>' : ''}
     ${t.plan ? '<div id="planBox" class="plan"></div>' : ''}
     ${t.tickets?.groups?.length ? '<section id="tixBox" class="tix" aria-labelledby="tixTitle"></section>' : ''}
     <details class="tips__more"><summary>Data keramaian libur tahun lalu (${t.days.length})</summary>
@@ -408,8 +410,82 @@ function renderTips() {
     <details class="tips__more"><summary>Sumber berita (${t.sources.length})</summary>
       <p class="stay__note tips__src">${t.sources.map(link).join(', ')}.</p>
     </details>`;
+  if (t.spots?.list?.length) renderSpots();
   if (t.plan) renderPlan();
   if (t.tickets?.groups?.length) renderTix();
+}
+
+// Peta spot: titik dari koordinat OpenStreetMap digambar sebagai SVG sendiri (tanpa ubin peta dari luar),
+// supaya tetap jalan offline sebagai PWA dan tidak bergantung layanan peta pihak ketiga. Tiap titik membuka Google Maps.
+// Dua tampilan karena tujuh tempat di Oro-oro Ombo berjarak kurang dari 2 km dan akan bertumpuk di peta seluruh area.
+const SPOT_VIEWS = {
+  semua: { label: 'Seluruh area', top: -7.800, left: 112.475, k: 2560, w: 320, h: 330, box: { top: -7.866, left: 112.515, bottom: -7.900, right: 112.539 } },
+  pusat: { label: 'Pusat Batu', top: -7.866, left: 112.515, k: 13333, w: 320, h: 460 },
+};
+const SPOT_SLOT = { pagi: 'Pagi', siang: 'Siang sampai sore', malam: 'Malam' };
+let spotView = 'semua';
+const spotMaps = (s) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(s.approx ? `${s.name} Batu` : `${s.lat},${s.lng}`);
+function spotSVG(list, v) {
+  const V = SPOT_VIEWS[v];
+  const xy = (s) => [(s.lng - V.left) * V.k, (V.top - s.lat) * V.k];
+  const inside = (s) => { const [x, y] = xy(s); return x >= 0 && x <= V.w && y >= 0 && y <= V.h; };
+  const inBox = (s) => V.box && s.lat <= V.box.top && s.lat >= V.box.bottom && s.lng >= V.box.left && s.lng <= V.box.right;
+  const dots = list.map((s, i) => ({ s, n: i + 1 })).filter(({ s }) => inside(s));
+  const box = V.box && (() => {
+    const [x1, y1] = xy({ lat: V.box.top, lng: V.box.left });
+    const [x2, y2] = xy({ lat: V.box.bottom, lng: V.box.right });
+    return `<rect class="spot__box" x="${x1}" y="${y1}" width="${x2 - x1}" height="${y2 - y1}" rx="6"/>
+      <text class="spot__area" x="${x1 + 4}" y="${y2 + 14}">Pusat Batu</text>`;
+  })();
+  return `<svg class="spot__map" viewBox="0 0 ${V.w} ${V.h}" role="group" aria-label="Peta ${esc(V.label)}">
+    <rect class="spot__bg" x="0" y="0" width="${V.w}" height="${V.h}" rx="10"/>
+    ${box || ''}
+    ${v === 'semua' ? `<text class="spot__area" x="${V.w - 8}" y="${V.h - 8}" text-anchor="end">Kota Malang &#8600;</text>` : ''}
+    ${dots.map(({ s, n }) => {
+      const [x, y] = xy(s);
+      // Di peta seluruh area, titik di dalam kotak pusat cukup ditandai kecil; nomornya ada di peta pusat.
+      if (v === 'semua' && inBox(s)) return `<circle class="spot__mini" cx="${x}" cy="${y}" r="3"/>`;
+      // Sisi nama (kanan/kiri/atas/bawah) dipilih per titik di data supaya nama tidak menimpa titik tetangga.
+      const side = s.lab?.[v] || 'r';
+      const [lx, ly, anchor] = { r: [x + 15, y + 4, 'start'], l: [x - 15, y + 4, 'end'], t: [x, y - 16, 'middle'], b: [x, y + 24, 'middle'] }[side];
+      return `<a href="${esc(spotMaps(s))}" target="_blank" rel="noopener noreferrer" aria-label="${n}. ${esc(s.name)}, buka di Google Maps">
+        <circle class="spot__dot spot__dot--${esc(s.slot)}" cx="${x}" cy="${y}" r="11"/>
+        <text class="spot__num spot__num--${esc(s.slot)}" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central">${n}</text>
+        <text class="spot__lbl" x="${lx}" y="${ly}" text-anchor="${anchor}">${esc(s.short || s.name)}</text></a>`;
+    }).join('')}
+  </svg>`;
+}
+function renderSpots(refocus) {
+  const box = $('#spotBox');
+  const sp = state.data?.tips?.spots;
+  if (!box || !sp) return;
+  const list = sp.list;
+  const day = tixDay();
+  const pax = tixPax();
+  const price = (s) => {
+    const g = tixGroup(s.id);
+    const it = g && tixCheapest(g, day);
+    return it ? `${pax} orang mulai ${fmtRp(rpNum(tixVal(g, it, day)) * pax)}` : '';
+  };
+  box.innerHTML = `<h2 class="stay__city" id="spotTitle">Peta spot wisata</h2>
+    <p class="plan__hint">${esc(sp.note)}</p>
+    <div class="plan__opts" role="radiogroup" aria-label="Tampilan peta">${Object.entries(SPOT_VIEWS).map(([k, V]) =>
+      `<button type="button" class="plan__opt" role="radio" aria-checked="${spotView === k}" data-plan="spotview" data-val="${k}">${esc(V.label)}</button>`).join('')}</div>
+    ${spotSVG(list, spotView)}
+    <p class="spot__legend">${Object.entries(SPOT_SLOT).map(([k, l]) => `<span><i class="spot__key spot__dot--${k}"></i>${esc(l)}</span>`).join('')}</p>
+    ${Object.entries(SPOT_SLOT).map(([k, l]) => {
+      const rows = list.map((s, i) => ({ s, n: i + 1 })).filter(({ s }) => s.slot === k);
+      return `<p class="plan__head">${esc(l)}</p><ol class="spot__list">${rows.map(({ s, n }) => `
+        <li class="spot__item">
+          <span class="spot__badge spot__dot--${esc(s.slot)}" aria-hidden="true">${n}</span>
+          <span class="spot__body"><b>${esc(s.name)}</b>${s.hint ? `<span class="tips__tip">${esc(s.hint)}</span>` : ''}${price(s) ? `<span class="tix__pax">${esc(price(s))}, ${esc(dayShort(day))}</span>` : ''}</span>
+          <span class="spot__acts">
+            <a class="btn btn--ghost btn--sm" href="${esc(spotMaps(s))}" target="_blank" rel="noopener noreferrer">Maps</a>
+            ${tixGroup(s.id) ? `<button type="button" class="btn btn--ghost btn--sm" data-plan="tix" data-val="${esc(s.id)}">Tiket</button>` : ''}
+          </span>
+        </li>`).join('')}</ol>`;
+    }).join('')}`;
+  if (refocus) $(refocus, box)?.focus({ preventScroll: true });
 }
 
 // Pilihan perencana disimpan di perangkat ini saja, supaya tidak perlu memilih ulang saat membuka lagi.
@@ -421,6 +497,7 @@ function planState() {
 function setPlan(kind, val) {
   if (kind === 'tixpick') return pickTix(val, false);
   if (kind === 'tix') return pickTix(val, true);
+  if (kind === 'spotview') { spotView = SPOT_VIEWS[val] ? val : 'semua'; return renderSpots(`[data-plan="spotview"][data-val="${val}"]`); }
   const s = planState();
   // Tanggal tiket dan jumlah orang dipakai juga oleh perencana, jadi keduanya digambar ulang dan fokus dikembalikan ke tombolnya.
   if (kind === 'tixday' || kind === 'pax') {
@@ -428,6 +505,7 @@ function setPlan(kind, val) {
     else try { localStorage.setItem(PAX_KEY, JSON.stringify(Math.min(20, Math.max(1, tixPax() + Number(val))))); } catch {}
     renderPlan();
     renderTix();
+    renderSpots();
     const again = $(`#tixBox [data-plan="${kind}"][data-val="${val}"]`);
     return (again && !again.disabled ? again : $('#tixBox .tix__count'))?.focus({ preventScroll: true });
   }
@@ -437,7 +515,7 @@ function setPlan(kind, val) {
   if (kind === 'reset') { s.day = null; s.from = null; s.places = []; }
   try { localStorage.setItem(PLAN_KEY, JSON.stringify(s)); } catch {}
   renderPlan(kind === 'reset' ? null : `[data-plan="${kind}"][data-val="${val}"]`);
-  if (kind === 'day' || kind === 'reset') renderTix();
+  if (kind === 'day' || kind === 'reset') { renderTix(); renderSpots(); }
 }
 function renderPlan(refocus) {
   const box = $('#planBox');
@@ -870,7 +948,7 @@ function tickClock() {
 /* ---------- Routing ---------- */
 function route() {
   const v = (location.hash || '#papan').slice(1);
-  const view = ['papan', 'kabar', 'pantau', 'sumber'].includes(v) ? v : 'papan';
+  const view = ['papan', 'malang', 'kabar', 'pantau', 'sumber'].includes(v) ? v : 'papan';
   $$('.view').forEach((s) => { s.hidden = s.id !== 'view-' + view; });
   $$('.tabs__link').forEach((a) => { if (a.dataset.view === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   if (view === 'pantau') renderWatch();

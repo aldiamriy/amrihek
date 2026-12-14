@@ -3461,6 +3461,10 @@
       {
         "label": "Lestelita (Klub Bunga, Apr 2026)",
         "url": "https://www.lestelita.com/2026/04/tak-hanya-menginap-di-villa-klub-bunga.html"
+      },
+      {
+        "label": "OpenStreetMap (titik lokasi)",
+        "url": "https://www.openstreetmap.org/"
       }
     ],
     "plan": {
@@ -4379,6 +4383,220 @@
         "tk": "tiket.com (dicek 13 dan 14 Des): 25 Des sampai 3 Jan dan 5 Jan memakai harga libur; hanya Senin 4 Jan harga hari kerja.",
         "umum": "Harga hari kerja Senin sampai Jumat, harga libur Sabtu, Minggu, 25 Des, dan 1 Jan."
       }
+    },
+    "spots": {
+      "note": "Titik dari OpenStreetMap, dicek 14 Des 2026. Ketuk nomor atau nama untuk membuka Google Maps.",
+      "list": [
+        {
+          "id": "alunalun",
+          "name": "Alun-alun Kota Batu",
+          "lat": -7.87118,
+          "lng": 112.5269,
+          "slot": "malam",
+          "hint": "Gratis, buka 24 jam",
+          "short": "Alun-alun",
+          "lab": {
+            "pusat": "r"
+          }
+        },
+        {
+          "id": "angkut",
+          "name": "Museum Angkut",
+          "lat": -7.87883,
+          "lng": 112.52014,
+          "slot": "siang",
+          "hint": "Show gratis 15.15",
+          "short": "Museum Angkut",
+          "lab": {
+            "pusat": "b"
+          }
+        },
+        {
+          "id": "bukitbintang",
+          "name": "Bukit Bintang",
+          "lat": -7.87859,
+          "lng": 112.5228,
+          "slot": "malam",
+          "hint": "Malam tahun baru tutup 22.00",
+          "short": "Bukit Bintang",
+          "lab": {
+            "pusat": "r"
+          }
+        },
+        {
+          "id": "kusuma",
+          "name": "Kusuma Agrowisata",
+          "lat": -7.8837,
+          "lng": 112.52019,
+          "slot": "siang",
+          "approx": true,
+          "hint": "Titik Jl. Abdul Gani Atas",
+          "short": "Kusuma",
+          "lab": {
+            "pusat": "l"
+          }
+        },
+        {
+          "id": "jp1",
+          "name": "Jatim Park 1",
+          "lat": -7.88424,
+          "lng": 112.52469,
+          "slot": "pagi",
+          "hint": "Naik Sky Ride paling awal",
+          "short": "Jatim Park 1",
+          "lab": {
+            "pusat": "r"
+          }
+        },
+        {
+          "id": "klubbunga",
+          "name": "Klub Bunga",
+          "lat": -7.88566,
+          "lng": 112.52153,
+          "slot": "siang",
+          "short": "Klub Bunga",
+          "lab": {
+            "pusat": "l"
+          }
+        },
+        {
+          "id": "ecoactive",
+          "name": "Eco Active Park",
+          "lat": -7.88766,
+          "lng": 112.52677,
+          "slot": "pagi",
+          "short": "Eco Active",
+          "lab": {
+            "pusat": "l"
+          }
+        },
+        {
+          "id": "jp2",
+          "name": "Jatim Park 2 (Secret Zoo)",
+          "lat": -7.88811,
+          "lng": 112.52972,
+          "slot": "pagi",
+          "hint": "Lewat Tlekung kalau dari Malang",
+          "short": "Jatim Park 2",
+          "lab": {
+            "pusat": "r"
+          }
+        },
+        {
+          "id": "bns",
+          "name": "Batu Night Spectacular",
+          "lat": -7.89651,
+          "lng": 112.53456,
+          "slot": "malam",
+          "hint": "Buka 15.00 sampai 23.00",
+          "short": "Batu Night Spectacular",
+          "lab": {
+            "pusat": "l"
+          }
+        },
+        {
+          "id": "jp3",
+          "name": "Jatim Park 3",
+          "lat": -7.89653,
+          "lng": 112.55372,
+          "slot": "pagi",
+          "hint": "Titik parkirnya; hindari jam makan siang",
+          "short": "Jatim Park 3",
+          "lab": {
+            "semua": "r"
+          }
+        },
+        {
+          "id": "baloga",
+          "name": "Batu Love Garden",
+          "lat": -7.86387,
+          "lng": 112.54287,
+          "slot": "siang",
+          "short": "Batu Love Garden",
+          "lab": {
+            "semua": "r"
+          }
+        },
+        {
+          "id": "selecta",
+          "name": "Selecta",
+          "lat": -7.82408,
+          "lng": 112.52859,
+          "slot": "pagi",
+          "hint": "Keluar sebelum sore",
+          "short": "Selecta",
+          "lab": {
+            "semua": "r"
+          }
+        },
+        {
+          "id": "mikutopia",
+          "name": "Mikutopia",
+          "lat": -7.80974,
+          "lng": 112.531,
+          "slot": "siang",
+          "short": "Mikutopia",
+          "lab": {
+            "semua": "r"
+          }
+        },
+        {
+          "id": "songgoriti",
+          "name": "Songgoriti air panas",
+          "lat": -7.86918,
+          "lng": 112.49205,
+          "slot": "siang",
+          "short": "Songgoriti",
+          "lab": {
+            "semua": "b"
+          }
+        },
+        {
+          "id": "paralayang",
+          "name": "Paralayang",
+          "lat": -7.85499,
+          "lng": 112.4967,
+          "slot": "siang",
+          "short": "Paralayang",
+          "lab": {
+            "semua": "r"
+          }
+        },
+        {
+          "id": "santerra",
+          "name": "Santerra De Laponte",
+          "lat": -7.85414,
+          "lng": 112.48577,
+          "slot": "pagi",
+          "hint": "Tiket hanya paket tur",
+          "short": "Santerra",
+          "lab": {
+            "semua": "t"
+          }
+        },
+        {
+          "id": "bep",
+          "name": "Batu Ekonomis Park",
+          "lat": -7.91286,
+          "lng": 112.54836,
+          "slot": "siang",
+          "short": "BEP",
+          "lab": {
+            "semua": "r"
+          }
+        },
+        {
+          "id": "sengkaling",
+          "name": "Sengkaling (Malang)",
+          "lat": -7.9151,
+          "lng": 112.58798,
+          "slot": "siang",
+          "short": "Sengkaling",
+          "lab": {
+            "semua": "t"
+          }
+        }
+      ]
     }
   }
 }

@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=29">
+  <link rel="stylesheet" href="styles.css?v=30">
   <script>
     (function () {
       // Kunci baru sejak tema pastel: pilihan gelap lama dibuang supaya semua mulai dari terang.
@@ -53,6 +53,10 @@
     <a href="#papan" class="tabs__link" data-view="papan">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v4H3zM3 10.5h18v4H3zM3 16h18v4H3z" fill="currentColor"/></svg>
       <span>Papan</span>
+    </a>
+    <a href="#malang" class="tabs__link" data-view="malang">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.4" fill="currentColor"/></svg>
+      <span>Malang</span>
     </a>
     <a href="#kabar" class="tabs__link" data-view="kabar">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 12.5h7M7 16h4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
@@ -110,7 +114,6 @@
         <div class="route stay" id="stayBoard" hidden></div>
         <div class="route gs" id="goshowBoard" hidden></div>
         <div class="route gs" id="intlBoard" hidden></div>
-        <div class="route tips" id="tipsBoard" hidden></div>
         <ol class="rows" id="rows"></ol>
         <div class="state" id="boardState"></div>
       </div>
@@ -119,6 +122,12 @@
         <button class="btn btn--ghost" type="button" id="expiredBtn" aria-pressed="false" hidden>Lihat promo yang sudah berakhir</button>
         <button class="btn btn--ghost" type="button" id="addBtn">Catat promo baru</button>
       </div>
+    </section>
+
+    <!-- MALANG: rencana trip Batu dan Malang dipisah dari papan promo supaya daftar promo tetap ringkas. -->
+    <section class="view" id="view-malang" aria-labelledby="malangTitle" hidden>
+      <h1 id="malangTitle" class="board-title">Trip Batu dan Malang</h1>
+      <div class="route tips" id="tipsBoard"></div>
     </section>
 
     <!-- KABAR -->
@@ -261,6 +270,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=29" defer></script>
+  <script src="app.js?v=30" defer></script>
 </body>
 </html>
