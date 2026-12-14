@@ -4398,19 +4398,57 @@
           "lab": {
             "pusat": "r"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alun-Alun_Batu%2C_East_Java.jpg/960px-Alun-Alun_Batu%2C_East_Java.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Alun-Alun_Batu,_East_Java.jpg",
-            "author": "consigliere ivan",
-            "license": "CC BY 2.0"
-          },
           "park": {
             "motor": "Rp2.000, libur Rp3.000",
             "mobil": "Rp3.000, libur Rp5.000",
             "note": "Tarif resmi tepi jalan (Perda Kota Batu 4/2023); minta karcis, tanpa karcis parkir gratis. Januari 2026 ada jukir liar minta Rp10.000 per mobil",
             "src": "https://timesindonesia.co.id/peristiwa-daerah/582540/pemkot-batu-buka-posko-pengaduan-getok-parkir",
             "srcDate": "16 Mar 2026"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alun-Alun_Batu%2C_East_Java.jpg/960px-Alun-Alun_Batu%2C_East_Java.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Alun-Alun_Batu,_East_Java.jpg",
+              "author": "consigliere ivan from Bontang, Indonesia",
+              "license": "CC BY 2.0",
+              "alt": "Alun-alun (Pusat Kota) Batu"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Alun-alun_Batu.jpg/960px-Alun-alun_Batu.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Alun-alun_Batu.jpg",
+              "author": "Rochelimit",
+              "license": "CC BY-SA 4.0",
+              "alt": "Alun-alun (city square) of Batu - under renovation"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Alun-alun_kota_Batu.jpg/960px-Alun-alun_kota_Batu.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Alun-alun_kota_Batu.jpg",
+              "author": "Muufii",
+              "license": "CC BY-SA 4.0",
+              "alt": "Tulisan alun-alun kota wisata Batu pada malam hari"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Bianglala_di_Kota_Batu.jpg/960px-Bianglala_di_Kota_Batu.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Bianglala_di_Kota_Batu.jpg",
+              "author": "Salisyahsall",
+              "license": "CC BY-SA 4.0",
+              "alt": "Ferris wheel located in the Alun-Alun (town square) area of Batu City, East Java, Indonesi"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Kota_batu_malang.jpg/960px-Kota_batu_malang.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Kota_batu_malang.jpg",
+              "author": "Rifannydera",
+              "license": "CC BY-SA 4.0",
+              "alt": "Foto diambil di alun-alun kota batu, malang, jawa timur"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Jajanan_kaki_lima_di_alun-alun_Batu_%281%29.jpg/960px-Jajanan_kaki_lima_di_alun-alun_Batu_%281%29.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Jajanan_kaki_lima_di_alun-alun_Batu_(1).jpg",
+              "author": "Ulumarifah",
+              "license": "CC BY-SA 4.0",
+              "alt": "Various snacks arranged and displayed for sale at a market beside Batu Town Square in East"
+            }
+          ]
         },
         {
           "id": "angkut",
@@ -4423,15 +4461,53 @@
           "lab": {
             "pusat": "b"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Museum_angkut.jpg/960px-Museum_angkut.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Museum_angkut.jpg",
-            "author": "Fathiya Rahmani",
-            "license": "CC BY-SA 4.0"
-          },
           "park": {
             "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Museum_angkut.jpg/960px-Museum_angkut.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Museum_angkut.jpg",
+              "author": "Fathiya Rahmani",
+              "license": "CC BY-SA 4.0",
+              "alt": "Replica of the Buckingham Palace at Museum Angkut, Batu, Malang, Indonesia"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Jaguar_Mark_VIII_%281956%29%2C_Museum_Angkut%2C_2017-10-01.jpg/960px-Jaguar_Mark_VIII_%281956%29%2C_Museum_Angkut%2C_2017-10-01.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Jaguar_Mark_VIII_(1956),_Museum_Angkut,_2017-10-01.jpg",
+              "author": "Crisco 1492",
+              "license": "CC BY-SA 4.0",
+              "alt": "Jaguar Mark VIII (1956), Museum Angkut, 2017-10-01"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Ford_Thunderbird_%281957%29%2C_Museum_Angkut%2C_Batu%2C_Indonesia%2C_2017-10-01.jpg/960px-Ford_Thunderbird_%281957%29%2C_Museum_Angkut%2C_Batu%2C_Indonesia%2C_2017-10-01.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Ford_Thunderbird_(1957),_Museum_Angkut,_Batu,_Indonesia,_2017-10-01.jpg",
+              "author": "Crisco 1492",
+              "license": "CC BY-SA 4.0",
+              "alt": "Ford Thunderbird (1957), Museum Angkut, Batu, Indonesia, 2017-10-01"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Harley-Davidson_Sportster%2C_Museum_Angkut%2C_Batu%2C_Indonesia%2C_2017-10-01.jpg/960px-Harley-Davidson_Sportster%2C_Museum_Angkut%2C_Batu%2C_Indonesia%2C_2017-10-01.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Sportster,_Museum_Angkut,_Batu,_Indonesia,_2017-10-01.jpg",
+              "author": "Crisco 1492",
+              "license": "CC BY-SA 4.0",
+              "alt": "Harley-Davidson Sportster, Museum Angkut, Batu, Indonesia, 2017-10-01"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Jeep%2C_Museum_Angkut%2C_Batu%2C_Indonesia%2C_2017-10-01.jpg/960px-Jeep%2C_Museum_Angkut%2C_Batu%2C_Indonesia%2C_2017-10-01.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Jeep,_Museum_Angkut,_Batu,_Indonesia,_2017-10-01.jpg",
+              "author": "Crisco 1492",
+              "license": "CC BY-SA 4.0",
+              "alt": "Jeep, Museum Angkut, Batu, Indonesia, 2017-10-01"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Lincoln_Continental_%281968%29%2C_Museum_Angkut%2C_Batu%2C_Indonesia%2C_2017-10-01.jpg/960px-Lincoln_Continental_%281968%29%2C_Museum_Angkut%2C_Batu%2C_Indonesia%2C_2017-10-01.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Lincoln_Continental_(1968),_Museum_Angkut,_Batu,_Indonesia,_2017-10-01.jpg",
+              "author": "Crisco 1492",
+              "license": "CC BY-SA 4.0",
+              "alt": "Lincoln Continental (1968), Museum Angkut, Batu, Indonesia, 2017-10-01"
+            }
+          ]
         },
         {
           "id": "bukitbintang",
@@ -4479,15 +4555,53 @@
           "lab": {
             "pusat": "r"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Wahana_Roller_Coaster_Jatim_Park_1_Indonesia.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Wahana_Roller_Coaster_Jatim_Park_1_Indonesia.jpg",
-            "author": "Fadhilah A",
-            "license": "CC BY-SA 4.0"
-          },
           "park": {
             "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Wahana_Roller_Coaster_Jatim_Park_1_Indonesia.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Wahana_Roller_Coaster_Jatim_Park_1_Indonesia.jpg",
+              "author": "Fadhilah A",
+              "license": "CC BY-SA 4.0",
+              "alt": "This is a one of roller coaster in Jatim Park 1, Indonesia"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Dermaga_Jawa_Timur_Park_1.jpg/960px-Dermaga_Jawa_Timur_Park_1.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Dermaga_Jawa_Timur_Park_1.jpg",
+              "author": "Indonesiagood",
+              "license": "CC BY 4.0",
+              "alt": "Ini adalah Dermaga Jawa Timur Park 1"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Anjungan_Jawa_Timur_Jawa_Timur_Park_1_-_Replika_Gunung_Bromo.jpg/960px-Anjungan_Jawa_Timur_Jawa_Timur_Park_1_-_Replika_Gunung_Bromo.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Anjungan_Jawa_Timur_Jawa_Timur_Park_1_-_Replika_Gunung_Bromo.jpg",
+              "author": "Indonesiagood",
+              "license": "CC BY 4.0",
+              "alt": "Replika Gunung Bromo di Anjungan Jawa Timur Jawa Timur Park 1"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Anjungan_Jawa_Timur_Jawa_Timur_Park_1_-_Rumah_Adat_Madura.jpg/960px-Anjungan_Jawa_Timur_Jawa_Timur_Park_1_-_Rumah_Adat_Madura.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Anjungan_Jawa_Timur_Jawa_Timur_Park_1_-_Rumah_Adat_Madura.jpg",
+              "author": "Indonesiagood",
+              "license": "CC BY 4.0",
+              "alt": "Replika rumah adat Madura dan patung pedagang sate Madura keliling di Anjungan Jawa Timur "
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Loket_Jawa_Timur_Park_1.jpg/960px-Loket_Jawa_Timur_Park_1.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Loket_Jawa_Timur_Park_1.jpg",
+              "author": "Indonesiagood",
+              "license": "CC BY 4.0",
+              "alt": "Loket tiket di Jawa Timur Park 1 ada di depan"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Peta_Wahana_Jawa_Timur_Park_1-1.jpg/960px-Peta_Wahana_Jawa_Timur_Park_1-1.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Peta_Wahana_Jawa_Timur_Park_1-1.jpg",
+              "author": "Indonesiagood",
+              "license": "CC BY 4.0",
+              "alt": "Ini adalah peta wahana Jawa Timur Park 1"
+            }
+          ]
         },
         {
           "id": "klubbunga",
@@ -4515,7 +4629,30 @@
           },
           "park": {
             "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Kakatua.jpg/960px-Kakatua.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Kakatua.jpg",
+              "author": "Yuswimar makki",
+              "license": "CC BY-SA 4.0",
+              "alt": "kakaktua, eco green park, malang jawa timur, indonesia"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Cacatua_sulphurea_di_Eco_Green_Park_Malang.jpg/960px-Cacatua_sulphurea_di_Eco_Green_Park_Malang.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Cacatua_sulphurea_di_Eco_Green_Park_Malang.jpg",
+              "author": "Wahyu Alfin",
+              "license": "CC BY-SA 4.0",
+              "alt": "Cacatua sulphurea atau yang biasa kita kenal dengan kakatua jambul kuning merupakan burung"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Tatapan_Penuh_Keteduhan.jpg/960px-Tatapan_Penuh_Keteduhan.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Tatapan_Penuh_Keteduhan.jpg",
+              "author": "Mnuraga",
+              "license": "CC BY-SA 4.0",
+              "alt": "Dijepret di Eco Green Park, Batu - Malang"
+            }
+          ]
         },
         {
           "id": "jp2",
@@ -4528,15 +4665,53 @@
           "lab": {
             "pusat": "r"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Batu_Secret_Zoo_entrance_pavilion.jpg/960px-Batu_Secret_Zoo_entrance_pavilion.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Batu_Secret_Zoo_entrance_pavilion.jpg",
-            "author": "Rochelimit",
-            "license": "CC BY-SA 4.0"
-          },
           "park": {
             "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Batu_Secret_Zoo_entrance_pavilion.jpg/960px-Batu_Secret_Zoo_entrance_pavilion.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Batu_Secret_Zoo_entrance_pavilion.jpg",
+              "author": "Rochelimit",
+              "license": "CC BY-SA 4.0",
+              "alt": "The entrance pavilion of Batu Secret Zoo"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Batu-Secret-Zoo.JPG/960px-Batu-Secret-Zoo.JPG",
+              "page": "https://commons.wikimedia.org/wiki/File:Batu-Secret-Zoo.JPG",
+              "author": "Alvaro Filbert Liko",
+              "license": "CC BY-SA 4.0",
+              "alt": "Batu Secret Zoo in Batu, East Java, Indonesia"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Alpaca_di_Batu_Secret_Zoo.jpg/960px-Alpaca_di_Batu_Secret_Zoo.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Alpaca_di_Batu_Secret_Zoo.jpg",
+              "author": "Bramanditya Tiar",
+              "license": "CC BY-SA 4.0",
+              "alt": "Kumpulan Alpaca yang sedang berteduh dari hujan di Batu Secret Zoo, Kota Batu"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Aquarium_Zone_at_Batu_Secret_Zoo_Jatim_Park_2.jpg/960px-Aquarium_Zone_at_Batu_Secret_Zoo_Jatim_Park_2.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Aquarium_Zone_at_Batu_Secret_Zoo_Jatim_Park_2.jpg",
+              "author": "Rhani Lilianti Kata",
+              "license": "CC BY 4.0",
+              "alt": "Aquarium Zone di Batu Secret Zoo Jatim Park 2"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Museum_Satwa_Jatim_Park_2_2017-09-18.jpg/960px-Museum_Satwa_Jatim_Park_2_2017-09-18.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Museum_Satwa_Jatim_Park_2_2017-09-18.jpg",
+              "author": "consigliere ivan from Bontang, Indonesia",
+              "license": "CC BY 2.0",
+              "alt": "Museum Satwa Jatim Park 2"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Meerkat_at_Jatim_Park_2_%28JTP2%29.jpg/960px-Meerkat_at_Jatim_Park_2_%28JTP2%29.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Meerkat_at_Jatim_Park_2_(JTP2).jpg",
+              "author": "Vitaium",
+              "license": "CC BY-SA 4.0",
+              "alt": "A pair of meerkat eating their foods near their shelter enclosed in an area reserved for m"
+            }
+          ]
         },
         {
           "id": "bns",
@@ -4549,15 +4724,53 @@
           "lab": {
             "pusat": "l"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Batu_Night_Spectacular_191433.jpg/960px-Batu_Night_Spectacular_191433.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_191433.jpg",
-            "author": "Abdul Hanif Arromy",
-            "license": "CC BY 4.0"
-          },
           "park": {
             "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Batu_Night_Spectacular_191433.jpg/960px-Batu_Night_Spectacular_191433.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_191433.jpg",
+              "author": "Abdul Hanif Arromy",
+              "license": "CC BY 4.0",
+              "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Batu_Night_Spectacular_-_Lampion_193610.jpg/960px-Batu_Night_Spectacular_-_Lampion_193610.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Lampion_193610.jpg",
+              "author": "Abdul Hanif Arromy",
+              "license": "CC BY 4.0",
+              "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Batu_Night_Spectacular_-_Lampion_193643.jpg/960px-Batu_Night_Spectacular_-_Lampion_193643.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Lampion_193643.jpg",
+              "author": "Abdul Hanif Arromy",
+              "license": "CC BY 4.0",
+              "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Batu_Night_Spectacular_-_Air_Mancur_203027.jpg/960px-Batu_Night_Spectacular_-_Air_Mancur_203027.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Air_Mancur_203027.jpg",
+              "author": "Abdul Hanif Arromy",
+              "license": "CC BY 4.0",
+              "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Batu_Night_Spectacular_-_Cinema_4_192912.jpg/960px-Batu_Night_Spectacular_-_Cinema_4_192912.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Cinema_4_192912.jpg",
+              "author": "Abdul Hanif Arromy",
+              "license": "CC BY 4.0",
+              "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Batu_Night_Spectacular_-_Banteng_Rodeo_214128.jpg/960px-Batu_Night_Spectacular_-_Banteng_Rodeo_214128.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Banteng_Rodeo_214128.jpg",
+              "author": "Abdul Hanif Arromy",
+              "license": "CC BY 4.0",
+              "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+            }
+          ]
         },
         {
           "id": "jp3",
@@ -4570,15 +4783,53 @@
           "lab": {
             "semua": "r"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Jatim_Park_III_18122025_02.jpg/960px-Jatim_Park_III_18122025_02.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Jatim_Park_III_18122025_02.jpg",
-            "author": "Rafliyan18",
-            "license": "CC BY 4.0"
-          },
           "park": {
             "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Gerbang_Jatim_Park_3_Carnival.jpg/960px-Gerbang_Jatim_Park_3_Carnival.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Gerbang_Jatim_Park_3_Carnival.jpg",
+              "author": "Ulumarifah",
+              "license": "CC BY-SA 4.0",
+              "alt": "The Carnival entrance gate at Jatim Park 3 in Batu, East Java, Indonesia"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Dino_Mall_Jatim_Park_3_20180922_084928.jpg/960px-Dino_Mall_Jatim_Park_3_20180922_084928.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Dino_Mall_Jatim_Park_3_20180922_084928.jpg",
+              "author": "consigliere ivan from Bontang, Indonesia",
+              "license": "CC BY 2.0",
+              "alt": "Dino Mall Jatim Park 3"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Jatim_Park_III_18122025_01.jpg/960px-Jatim_Park_III_18122025_01.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Jatim_Park_III_18122025_01.jpg",
+              "author": "Rafliyan18",
+              "license": "CC BY 4.0",
+              "alt": "Replika White House U"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Jatim_Park_III_18122025_02.jpg/960px-Jatim_Park_III_18122025_02.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Jatim_Park_III_18122025_02.jpg",
+              "author": "Rafliyan18",
+              "license": "CC BY 4.0",
+              "alt": "Pemandangan di Kawasan Dino Park di Jatim Park III"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Keunikan_Zona_Wahana_Miracle_Jatim_Park_3.jpg/960px-Keunikan_Zona_Wahana_Miracle_Jatim_Park_3.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Keunikan_Zona_Wahana_Miracle_Jatim_Park_3.jpg",
+              "author": "Dtopeng Kingdom Group",
+              "license": "CC BY-SA 4.0",
+              "alt": "Pengunjung Dapat Berfoto Dengan Berbagai Properti Menarik yang Disediakan"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Dino_Park_di_Jatim_Park_3.jpg/960px-Dino_Park_di_Jatim_Park_3.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Dino_Park_di_Jatim_Park_3.jpg",
+              "author": "Seeharee",
+              "license": "CC BY-SA 4.0",
+              "alt": "Jawa Timur Park 3 (Jatim Park 3) di Kota Batu, Jawa Timur"
+            }
+          ]
         },
         {
           "id": "baloga",
@@ -4590,15 +4841,53 @@
           "lab": {
             "semua": "r"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Pemandangan_di_Batu_Love_Garden_2.jpg/960px-Pemandangan_di_Batu_Love_Garden_2.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_di_Batu_Love_Garden_2.jpg",
-            "author": "Astari28",
-            "license": "CC BY-SA 4.0"
-          },
           "park": {
             "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Pemandangan_di_Batu_Love_Garden_2.jpg/960px-Pemandangan_di_Batu_Love_Garden_2.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_di_Batu_Love_Garden_2.jpg",
+              "author": "Astari28",
+              "license": "CC BY-SA 4.0",
+              "alt": "Pemandangan di Batu Love Garden"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Pemandangan_di_Batu_Love_Garden_6.jpg/960px-Pemandangan_di_Batu_Love_Garden_6.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_di_Batu_Love_Garden_6.jpg",
+              "author": "Astari28",
+              "license": "CC BY-SA 4.0",
+              "alt": "Pemandangan di Batu Love Garden"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Pemandangan_di_Batu_Love_Garden_7.jpg/960px-Pemandangan_di_Batu_Love_Garden_7.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_di_Batu_Love_Garden_7.jpg",
+              "author": "Astari28",
+              "license": "CC BY-SA 4.0",
+              "alt": "Pemandangan di Batu Love Garden"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Pemandangan_di_Batu_Love_Garden_8.jpg/960px-Pemandangan_di_Batu_Love_Garden_8.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_di_Batu_Love_Garden_8.jpg",
+              "author": "Astari28",
+              "license": "CC BY-SA 4.0",
+              "alt": "Pemandangan di Batu Love Garden"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Pemandangan_di_Batu_Love_Garden_9.jpg/960px-Pemandangan_di_Batu_Love_Garden_9.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_di_Batu_Love_Garden_9.jpg",
+              "author": "Astari28",
+              "license": "CC BY-SA 4.0",
+              "alt": "Pemandangan di Batu Love Garden"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Pemandangan_di_Batu_Love_Garden_1.jpg/960px-Pemandangan_di_Batu_Love_Garden_1.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_di_Batu_Love_Garden_1.jpg",
+              "author": "Astari28",
+              "license": "CC BY-SA 4.0",
+              "alt": "Pemandangan di Batu Love Garden"
+            }
+          ]
         },
         {
           "id": "selecta",
@@ -4611,17 +4900,48 @@
           "lab": {
             "semua": "r"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Selecta_Recreational_Park.jpg/960px-Selecta_Recreational_Park.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Selecta_Recreational_Park.jpg",
-            "author": "consigliere ivan",
-            "license": "CC BY 2.0"
-          },
           "park": {
             "mobil": "Rp10.000",
             "note": "Dari situs agregator tanpa tanggal, konfirmasi di lokasi",
             "src": "https://wanderlog.com/place/details/134293/selecta-recreation-park"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Selecta_Recreational_Park.jpg/960px-Selecta_Recreational_Park.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Selecta_Recreational_Park.jpg",
+              "author": "consigliere ivan from Bontang, Indonesia",
+              "license": "CC BY 2.0",
+              "alt": "Taman Selecta Kota Batu"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Selecta_-_panoramio_%281%29.jpg/960px-Selecta_-_panoramio_%281%29.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Selecta_-_panoramio_(1).jpg",
+              "author": "Syafii muhammad muni…",
+              "license": "CC BY-SA 3.0",
+              "alt": "Selecta"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Selecta_malang_20131027_-_panoramio.jpg/960px-Selecta_malang_20131027_-_panoramio.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Selecta_malang_20131027_-_panoramio.jpg",
+              "author": "hadiawaneko",
+              "license": "CC BY-SA 3.0",
+              "alt": "selecta malang 20131027"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Beautifull_Flower_at_Selecta_-_panoramio_%281%29.jpg/960px-Beautifull_Flower_at_Selecta_-_panoramio_%281%29.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Beautifull_Flower_at_Selecta_-_panoramio_(1).jpg",
+              "author": "Rudi M",
+              "license": "CC BY-SA 3.0",
+              "alt": "Beautifull Flower at Selecta"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Euphorbia_pulcherrima_in_Taman_Rekreasi_Selecta.jpg/960px-Euphorbia_pulcherrima_in_Taman_Rekreasi_Selecta.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Euphorbia_pulcherrima_in_Taman_Rekreasi_Selecta.jpg",
+              "author": "Riszky777",
+              "license": "CC BY-SA 4.0",
+              "alt": "Euphorbia pulcherrima di Taman Rekreasi Selecta, Batu, Jawa Timur"
+            }
+          ]
         },
         {
           "id": "mikutopia",
@@ -4647,16 +4967,53 @@
           "lab": {
             "semua": "b"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Candi_Sanggariti%2C_Batu%2C_Malang%2C_2017-10-01_01.jpg/960px-Candi_Sanggariti%2C_Batu%2C_Malang%2C_2017-10-01_01.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Candi_Sanggariti,_Batu,_Malang,_2017-10-01_01.jpg",
-            "author": "Crisco 1492",
-            "license": "CC BY-SA 4.0",
-            "alt": "Candi Songgoriti, di kawasan Songgoriti"
-          },
           "park": {
             "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Songgoriti%2Cbatu_-_panoramio.jpg/960px-Songgoriti%2Cbatu_-_panoramio.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Songgoriti,batu_-_panoramio.jpg",
+              "author": "Syafii muhammad muni…",
+              "license": "CC BY-SA 3.0",
+              "alt": "songgoriti,batu"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Pasar_songgoriti_-_panoramio.jpg/960px-Pasar_songgoriti_-_panoramio.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Pasar_songgoriti_-_panoramio.jpg",
+              "author": "sulos",
+              "license": "CC BY 3.0",
+              "alt": "Pasar songgoriti"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Depan_pasar_songgoriti_-_panoramio.jpg/960px-Depan_pasar_songgoriti_-_panoramio.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Depan_pasar_songgoriti_-_panoramio.jpg",
+              "author": "sulos",
+              "license": "CC BY 3.0",
+              "alt": "depan pasar songgoriti"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Candi_Sanggariti%2C_Batu%2C_Malang%2C_2017-10-01_01.jpg/960px-Candi_Sanggariti%2C_Batu%2C_Malang%2C_2017-10-01_01.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Candi_Sanggariti,_Batu,_Malang,_2017-10-01_01.jpg",
+              "author": "Crisco 1492",
+              "license": "CC BY-SA 4.0",
+              "alt": "Candi Sanggariti, Batu, Malang, 2017-10-01"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/054_View_from_North%2C_Candi_Songgoriti_%2826546059548%29.jpg/960px-054_View_from_North%2C_Candi_Songgoriti_%2826546059548%29.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:054_View_from_North,_Candi_Songgoriti_(26546059548).jpg",
+              "author": "Anandajoti Bhikkhu from Sadao, Thailand",
+              "license": "CC BY 2.0",
+              "alt": "054 View from North, Candi Songgoriti, Malang Candis, East Java Malang, East Java"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Candi_Sanggariti_pond%2C_Batu%2C_Malang%2C_2017-10-01.jpg/960px-Candi_Sanggariti_pond%2C_Batu%2C_Malang%2C_2017-10-01.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Candi_Sanggariti_pond,_Batu,_Malang,_2017-10-01.jpg",
+              "author": "Crisco 1492",
+              "license": "CC BY-SA 4.0",
+              "alt": "Candi Sanggariti pond, Batu, Malang, 2017-10-01"
+            }
+          ]
         },
         {
           "id": "paralayang",
@@ -4668,20 +5025,57 @@
           "lab": {
             "semua": "r"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
-            "author": "Prayitno",
-            "license": "CC BY 2.0",
-            "alt": "Gunung Banyak, lokasi Paralayang"
-          },
           "park": {
             "motor": "Rp5.000",
             "mobil": "Rp10.000",
             "note": "Data 2024, bisa sudah berubah",
             "src": "https://www.orami.co.id/magazine/paralayang-malang",
             "srcDate": "31 Okt 2024"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+              "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+              "license": "CC BY 2.0",
+              "alt": "Tempat peluncuran olah-raga paralayang ( Wisata Paralayang) Launching spot for hang-glidin"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg/960px-Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+              "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+              "license": "CC BY 2.0",
+              "alt": "Paralayang"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg/960px-View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+              "author": "Resvyta Nastain",
+              "license": "CC0",
+              "alt": "Menikmati transisi city light ke sunrise dari Paralayang Batu"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg/960px-View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+              "author": "ZidaneHartono",
+              "license": "CC BY-SA 4.0",
+              "alt": "The view of Batu and Malang seen from Gunung Banyak"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_Light_of_Sorrow.jpg/960px-The_Light_of_Sorrow.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:The_Light_of_Sorrow.jpg",
+              "author": "Benni Indo",
+              "license": "CC BY-SA 4.0",
+              "alt": "Bayang-bayang cahaya yang terlihat dari Gunung Banyak, Kota Batu, Jawa Timur, Indonesia"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Songgokerto.jpg/960px-Songgokerto.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Songgokerto.jpg",
+              "author": "Moch Sean Adam Zulkarnain",
+              "license": "CC BY-SA 4.0",
+              "alt": "Jalan menuju kawasan wisata paralayang"
+            }
+          ]
         },
         {
           "id": "santerra",
@@ -4694,15 +5088,25 @@
           "lab": {
             "semua": "t"
           },
-          "photo": {
-            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Little_Amsterdam_di_Florawisata_Santerra_De_Laponte.jpg/960px-Little_Amsterdam_di_Florawisata_Santerra_De_Laponte.jpg",
-            "page": "https://commons.wikimedia.org/wiki/File:Little_Amsterdam_di_Florawisata_Santerra_De_Laponte.jpg",
-            "author": "Dani Safa Adi Nugraha",
-            "license": "CC BY-SA 3.0"
-          },
           "park": {
             "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
-          }
+          },
+          "photos": [
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Little_Amsterdam_di_Florawisata_Santerra_De_Laponte.jpg/960px-Little_Amsterdam_di_Florawisata_Santerra_De_Laponte.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Little_Amsterdam_di_Florawisata_Santerra_De_Laponte.jpg",
+              "author": "Dani Safa Adi Nugraha",
+              "license": "CC BY-SA 3.0",
+              "alt": "Little Amsterdam di Florawisata Santerra De Laponte"
+            },
+            {
+              "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/21/Keindahan_Santerra_de_Laponte.jpg",
+              "page": "https://commons.wikimedia.org/wiki/File:Keindahan_Santerra_de_Laponte.jpg",
+              "author": "Zea Candra Kusumastuti",
+              "license": "CC BY-SA 4.0",
+              "alt": "Santerra de Laponte is a tourist attraction in the Malang area, East Java Province"
+            }
+          ]
         },
         {
           "id": "bep",
@@ -5058,12 +5462,15 @@
               "src": "https://jawapos.com/kuliner/2606020054/18-spot-kuliner-legendaris-di-malang-sering-diburu-wisatawan-kalau-lagi-liburan",
               "srcLabel": "Jawa Pos",
               "srcDate": "2 Jun 2026",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Toko_Oen_Kayutangan%2C_Kota_Malang.jpg/960px-Toko_Oen_Kayutangan%2C_Kota_Malang.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Toko_Oen_Kayutangan,_Kota_Malang.jpg",
-                "author": "Annidafattiya",
-                "license": "CC BY 4.0"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Toko_Oen_Kayutangan%2C_Kota_Malang.jpg/960px-Toko_Oen_Kayutangan%2C_Kota_Malang.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Toko_Oen_Kayutangan,_Kota_Malang.jpg",
+                  "author": "Annidafattiya",
+                  "license": "CC BY 4.0",
+                  "alt": "Toko Oen Kayutangan, Kota Malang pada malam hari"
+                }
+              ]
             },
             {
               "id": "ronde-titoni",
@@ -5231,13 +5638,50 @@
               "src": "https://timesindonesia.co.id/wisata/599182/menikmati-keindahan-kota-batu-dari-atas-awan-wisata-paralayang-jadi-destinasi-favorit-liburan-keluarga",
               "srcLabel": "TIMES Indonesia",
               "srcDate": "Jul 2026",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
-                "author": "Prayitno",
-                "license": "CC BY 2.0",
-                "alt": "Gunung Banyak, lokasi Paralayang"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+                  "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+                  "license": "CC BY 2.0",
+                  "alt": "Tempat peluncuran olah-raga paralayang ( Wisata Paralayang) Launching spot for hang-glidin"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg/960px-Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+                  "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+                  "license": "CC BY 2.0",
+                  "alt": "Paralayang Gunung Banyak"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg/960px-View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+                  "author": "Resvyta Nastain",
+                  "license": "CC0",
+                  "alt": "Menikmati transisi city light ke sunrise dari Paralayang Batu"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg/960px-View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+                  "author": "ZidaneHartono",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "The view of Batu and Malang seen from Gunung Banyak"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_Light_of_Sorrow.jpg/960px-The_Light_of_Sorrow.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:The_Light_of_Sorrow.jpg",
+                  "author": "Benni Indo",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Bayang-bayang cahaya yang terlihat dari Gunung Banyak, Kota Batu, Jawa Timur, Indonesia"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Songgokerto.jpg/960px-Songgokerto.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Songgokerto.jpg",
+                  "author": "Moch Sean Adam Zulkarnain",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Jalan menuju kawasan wisata paralayang"
+                }
+              ]
             },
             {
               "id": "taman-langit",
@@ -5254,13 +5698,50 @@
               "src": "https://www.liputan6.com/hot/read/5862481/10-tempat-wisata-di-malang-yang-lagi-hits-2025-bikin-kontenmu-makin-aesthetic",
               "srcLabel": "Liputan6",
               "srcDate": "3 Jan 2025",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
-                "author": "Prayitno",
-                "license": "CC BY 2.0",
-                "alt": "Gunung Banyak, lokasi Taman Langit"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+                  "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+                  "license": "CC BY 2.0",
+                  "alt": "Gunung Banyak, lokasi Taman Langit: Tempat peluncuran olah-raga paralayang ( Wisata Paralayang) Launching spot for hang-glidin"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg/960px-Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+                  "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+                  "license": "CC BY 2.0",
+                  "alt": "Gunung Banyak, lokasi Taman Langit: INDONESIA"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg/960px-View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+                  "author": "Resvyta Nastain",
+                  "license": "CC0",
+                  "alt": "Gunung Banyak, lokasi Taman Langit: Menikmati transisi city light ke sunrise dari Paralayang Batu"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg/960px-View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+                  "author": "ZidaneHartono",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Gunung Banyak, lokasi Taman Langit: The view of Batu and Malang seen from Gunung Banyak"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_Light_of_Sorrow.jpg/960px-The_Light_of_Sorrow.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:The_Light_of_Sorrow.jpg",
+                  "author": "Benni Indo",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Gunung Banyak, lokasi Taman Langit: Bayang-bayang cahaya yang terlihat dari Gunung Banyak, Kota Batu, Jawa Timur, Indonesia"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Songgokerto.jpg/960px-Songgokerto.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Songgokerto.jpg",
+                  "author": "Moch Sean Adam Zulkarnain",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Gunung Banyak, lokasi Taman Langit: Jalan menuju kawasan wisata paralayang"
+                }
+              ]
             },
             {
               "id": "omah-kayu",
@@ -5275,13 +5756,50 @@
               "src": "https://www.liputan6.com/hot/read/5862481/10-tempat-wisata-di-malang-yang-lagi-hits-2025-bikin-kontenmu-makin-aesthetic",
               "srcLabel": "Liputan6",
               "srcDate": "3 Jan 2025",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
-                "author": "Prayitno",
-                "license": "CC BY 2.0",
-                "alt": "Gunung Banyak, lokasi Omah Kayu"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+                  "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+                  "license": "CC BY 2.0",
+                  "alt": "Gunung Banyak, lokasi undefined: Tempat peluncuran olah-raga paralayang ( Wisata Paralayang) Launching spot for hang-glidin"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg/960px-Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+                  "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+                  "license": "CC BY 2.0",
+                  "alt": "Gunung Banyak, lokasi undefined: INDONESIA"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg/960px-View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+                  "author": "Resvyta Nastain",
+                  "license": "CC0",
+                  "alt": "Gunung Banyak, lokasi undefined: Menikmati transisi city light ke sunrise dari Paralayang Batu"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg/960px-View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+                  "author": "ZidaneHartono",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Gunung Banyak, lokasi undefined: The view of Batu and Malang seen from Gunung Banyak"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_Light_of_Sorrow.jpg/960px-The_Light_of_Sorrow.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:The_Light_of_Sorrow.jpg",
+                  "author": "Benni Indo",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Gunung Banyak, lokasi undefined: Bayang-bayang cahaya yang terlihat dari Gunung Banyak, Kota Batu, Jawa Timur, Indonesia"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Songgokerto.jpg/960px-Songgokerto.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Songgokerto.jpg",
+                  "author": "Moch Sean Adam Zulkarnain",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Gunung Banyak, lokasi undefined: Jalan menuju kawasan wisata paralayang"
+                }
+              ]
             },
             {
               "id": "bukit-bintang-batu",
@@ -5320,12 +5838,50 @@
               "src": "https://jatimtimes.com/baca/3331345899/20260623/183400/menepi-sejenak-ke-kebun-teh-wonosari-sejuknya-bikin-enggan-pulang",
               "srcLabel": "JatimTIMES",
               "srcDate": "23 Jun 2026",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Kebun_Teh_Wonosari%2C_Lawang_%2824112025%29.jpg/960px-Kebun_Teh_Wonosari%2C_Lawang_%2824112025%29.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Kebun_Teh_Wonosari,_Lawang_(24112025).jpg",
-                "author": "Fishynila",
-                "license": "CC BY-SA 4.0"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Kebun_Teh_Wonosari%2C_Lawang_%2824112025%29.jpg/960px-Kebun_Teh_Wonosari%2C_Lawang_%2824112025%29.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Kebun_Teh_Wonosari,_Lawang_(24112025).jpg",
+                  "author": "Fishynila",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Kebun Teh Wonosari di musim hujan"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Kebun_Teh_Wonosari_00_20251124.jpg/960px-Kebun_Teh_Wonosari_00_20251124.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Kebun_Teh_Wonosari_00_20251124.jpg",
+                  "author": "Fishynila",
+                  "license": "CC BY 4.0",
+                  "alt": "Wisata Kebun Teh Wonosari"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Landskap_kebun_teh_Wonosari.jpg/960px-Landskap_kebun_teh_Wonosari.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Landskap_kebun_teh_Wonosari.jpg",
+                  "author": "Muufii",
+                  "license": "CC BY 4.0",
+                  "alt": "Wonosari tea plantation landscape"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Kebun_Teh_Wonosari_03_20251124.jpg/960px-Kebun_Teh_Wonosari_03_20251124.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Kebun_Teh_Wonosari_03_20251124.jpg",
+                  "author": "Neeyara",
+                  "license": "CC BY 4.0",
+                  "alt": "Pabrik Teh Wonosari setelah hujan"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Kebun_Teh_Wonosari_07_20251124.jpg/960px-Kebun_Teh_Wonosari_07_20251124.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Kebun_Teh_Wonosari_07_20251124.jpg",
+                  "author": "Greenwood jac",
+                  "license": "CC0",
+                  "alt": "Potret kebun teh di Wonosari"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Kebun_Teh_Wonosari_10_20251124.jpg/960px-Kebun_Teh_Wonosari_10_20251124.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Kebun_Teh_Wonosari_10_20251124.jpg",
+                  "author": "Laron suka rawon",
+                  "license": "CC BY 4.0",
+                  "alt": "Kebun teh wonosari_suasana hujan"
+                }
+              ]
             },
             {
               "id": "gunung-panderman",
@@ -5341,12 +5897,50 @@
               "src": "https://koran-jakarta.com/2025-03-21/panderman-gunung-putri-tidur-yang-ramah-didaki",
               "srcLabel": "Koran Jakarta",
               "srcDate": "21 Mar 2025",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Gunung_Panderman_02.jpg/960px-Gunung_Panderman_02.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Panderman_02.jpg",
-                "author": "Seeharee",
-                "license": "CC BY-SA 4.0"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Gunung_Panderman_02.jpg/960px-Gunung_Panderman_02.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Gunung_Panderman_02.jpg",
+                  "author": "Seeharee",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Gunung Panderman terletak di Kota Batu, Jawa Timur, Indonesia, dengan puncak Basundara yan"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Pemandangan_Kota_Batu_dari_Puncak_Gunung_Panderman.jpg/960px-Pemandangan_Kota_Batu_dari_Puncak_Gunung_Panderman.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_Kota_Batu_dari_Puncak_Gunung_Panderman.jpg",
+                  "author": "Muhammad Irvan Hermawan",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "A beautiful view from the top of Mt"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Gardu_pandang_gunung_panderman.jpg/960px-Gardu_pandang_gunung_panderman.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Gardu_pandang_gunung_panderman.jpg",
+                  "author": "Adhi hendrana jayawardhana",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "If the climbers are relatively obliged to make special preparations to reach the top of Pa"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Mount_Panderman.jpg/960px-Mount_Panderman.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Mount_Panderman.jpg",
+                  "author": "Christophorus Ardi Nugraha",
+                  "license": "CC0",
+                  "alt": "Mount Panderman view taken from Paralayang at sunrise on 3 March 2022"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Gunung_Panderman.jpg/960px-Gunung_Panderman.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Gunung_Panderman.jpg",
+                  "author": "Moel81",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Pemandangan Gunung Panderman di pagi hari"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Panderman.jpg/960px-Panderman.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Panderman.jpg",
+                  "author": "Triy Purnama",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Dari gunung Panderman dapat melihat gunung - gunung di sekitarnya, Malang, Jawa Timur"
+                }
+              ]
             }
           ]
         },
@@ -5369,12 +5963,50 @@
               "src": "https://www.detik.com/jatim/wisata/d-8286104/6-spot-di-kota-batu-yang-bisa-dikunjungi-24-jam-saat-tahun-baru",
               "srcLabel": "detikJatim",
               "srcDate": "31 Des 2025",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alun-Alun_Batu%2C_East_Java.jpg/960px-Alun-Alun_Batu%2C_East_Java.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Alun-Alun_Batu,_East_Java.jpg",
-                "author": "consigliere ivan",
-                "license": "CC BY 2.0"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alun-Alun_Batu%2C_East_Java.jpg/960px-Alun-Alun_Batu%2C_East_Java.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Alun-Alun_Batu,_East_Java.jpg",
+                  "author": "consigliere ivan from Bontang, Indonesia",
+                  "license": "CC BY 2.0",
+                  "alt": "Alun-alun (Pusat Kota) Batu"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Alun-alun_Batu.jpg/960px-Alun-alun_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Alun-alun_Batu.jpg",
+                  "author": "Rochelimit",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Alun-alun (city square) of Batu - under renovation"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Alun-alun_kota_Batu.jpg/960px-Alun-alun_kota_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Alun-alun_kota_Batu.jpg",
+                  "author": "Muufii",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Tulisan alun-alun kota wisata Batu pada malam hari"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Bianglala_di_Kota_Batu.jpg/960px-Bianglala_di_Kota_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Bianglala_di_Kota_Batu.jpg",
+                  "author": "Salisyahsall",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Ferris wheel located in the Alun-Alun (town square) area of Batu City, East Java, Indonesi"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Kota_batu_malang.jpg/960px-Kota_batu_malang.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Kota_batu_malang.jpg",
+                  "author": "Rifannydera",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Foto diambil di alun-alun kota batu, malang, jawa timur"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Jajanan_kaki_lima_di_alun-alun_Batu_%281%29.jpg/960px-Jajanan_kaki_lima_di_alun-alun_Batu_%281%29.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Jajanan_kaki_lima_di_alun-alun_Batu_(1).jpg",
+                  "author": "Ulumarifah",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Various snacks arranged and displayed for sale at a market beside Batu Town Square in East"
+                }
+              ]
             },
             {
               "id": "bukit-bintang-nye",
@@ -5417,13 +6049,50 @@
               "src": "https://jatimtimes.com/baca/351757/20251222/111400/5-tempat-terbaik-untuk-melihat-kembang-api-tahun-baru-2026-di-kota-batu",
               "srcLabel": "JatimTIMES",
               "srcDate": "22 Des 2025",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
-                "author": "Prayitno",
-                "license": "CC BY 2.0",
-                "alt": "Gunung Banyak, lokasi Paralayang"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+                  "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+                  "license": "CC BY 2.0",
+                  "alt": "Tempat peluncuran olah-raga paralayang ( Wisata Paralayang) Launching spot for hang-glidin"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg/960px-Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_pemandangan_dari_Paralayang_Gunung_Banyak.jpg",
+                  "author": "Prayitno / Thank you for (12 millions +) view from Los Angel",
+                  "license": "CC BY 2.0",
+                  "alt": "Paralayang Gunung Banyak"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg/960px-View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:View_City_Light_and_Sunrise_at_Paralayang_Batu.jpg",
+                  "author": "Resvyta Nastain",
+                  "license": "CC0",
+                  "alt": "Menikmati transisi city light ke sunrise dari Paralayang Batu"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg/960px-View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:View_Of_Batu_%26_Malang_From_Gunung_Banyak.jpg",
+                  "author": "ZidaneHartono",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "The view of Batu and Malang seen from Gunung Banyak"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/The_Light_of_Sorrow.jpg/960px-The_Light_of_Sorrow.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:The_Light_of_Sorrow.jpg",
+                  "author": "Benni Indo",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Bayang-bayang cahaya yang terlihat dari Gunung Banyak, Kota Batu, Jawa Timur, Indonesia"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Songgokerto.jpg/960px-Songgokerto.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Songgokerto.jpg",
+                  "author": "Moch Sean Adam Zulkarnain",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Jalan menuju kawasan wisata paralayang"
+                }
+              ]
             },
             {
               "id": "bns-nye",
@@ -5439,12 +6108,50 @@
               "src": "https://jatimtimes.com/baca/351757/20251222/111400/5-tempat-terbaik-untuk-melihat-kembang-api-tahun-baru-2026-di-kota-batu",
               "srcLabel": "JatimTIMES",
               "srcDate": "22 Des 2025",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Batu_Night_Spectacular_191433.jpg/960px-Batu_Night_Spectacular_191433.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_191433.jpg",
-                "author": "Abdul Hanif Arromy",
-                "license": "CC BY 4.0"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Batu_Night_Spectacular_191433.jpg/960px-Batu_Night_Spectacular_191433.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_191433.jpg",
+                  "author": "Abdul Hanif Arromy",
+                  "license": "CC BY 4.0",
+                  "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Batu_Night_Spectacular_-_Lampion_193610.jpg/960px-Batu_Night_Spectacular_-_Lampion_193610.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Lampion_193610.jpg",
+                  "author": "Abdul Hanif Arromy",
+                  "license": "CC BY 4.0",
+                  "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Batu_Night_Spectacular_-_Lampion_193643.jpg/960px-Batu_Night_Spectacular_-_Lampion_193643.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Lampion_193643.jpg",
+                  "author": "Abdul Hanif Arromy",
+                  "license": "CC BY 4.0",
+                  "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Batu_Night_Spectacular_-_Air_Mancur_203027.jpg/960px-Batu_Night_Spectacular_-_Air_Mancur_203027.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Air_Mancur_203027.jpg",
+                  "author": "Abdul Hanif Arromy",
+                  "license": "CC BY 4.0",
+                  "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Batu_Night_Spectacular_-_Cinema_4_192912.jpg/960px-Batu_Night_Spectacular_-_Cinema_4_192912.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Cinema_4_192912.jpg",
+                  "author": "Abdul Hanif Arromy",
+                  "license": "CC BY 4.0",
+                  "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Batu_Night_Spectacular_-_Banteng_Rodeo_214128.jpg/960px-Batu_Night_Spectacular_-_Banteng_Rodeo_214128.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_-_Banteng_Rodeo_214128.jpg",
+                  "author": "Abdul Hanif Arromy",
+                  "license": "CC BY 4.0",
+                  "alt": "Batu Night Spectacular merupakan salah satu tempat wisata favorit di Kota Batu, Jawa Timur"
+                }
+              ]
             },
             {
               "id": "kayutangan-heritage",
@@ -5460,12 +6167,50 @@
               "src": "https://koran-jakarta.com/2026-01-01/kayutangan-malang-ramai-dikunjungi-wisatawan-di-malam-pergantian-tahun",
               "srcLabel": "Koran Jakarta",
               "srcDate": "1 Jan 2026",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kayutangan_Street_with_Kayutangan_Cathedral_in_the_background%2C_2020_%28cropped%29.jpg/960px-Kayutangan_Street_with_Kayutangan_Cathedral_in_the_background%2C_2020_%28cropped%29.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Kayutangan_Street_with_Kayutangan_Cathedral_in_the_background,_2020_(cropped).jpg",
-                "author": "Mr. Francozzz",
-                "license": "CC BY-SA 4.0"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kayutangan_Street_with_Kayutangan_Cathedral_in_the_background%2C_2020_%28cropped%29.jpg/960px-Kayutangan_Street_with_Kayutangan_Cathedral_in_the_background%2C_2020_%28cropped%29.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Kayutangan_Street_with_Kayutangan_Cathedral_in_the_background,_2020_(cropped).jpg",
+                  "author": "Mr. Francozzz",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Kayutangan Cathedral is one of the oldest church in Malang City, East Java, Indonesia"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Kayutangan_Heritage.jpg/960px-Kayutangan_Heritage.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Kayutangan_Heritage.jpg",
+                  "author": "Cahaya24",
+                  "license": "CC BY 4.0",
+                  "alt": "Kayutangan Heritage"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/02_270925_Kampoeng_Heritage_Kayutangan.jpg/960px-02_270925_Kampoeng_Heritage_Kayutangan.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:02_270925_Kampoeng_Heritage_Kayutangan.jpg",
+                  "author": "Terangbulan",
+                  "license": "CC BY 4.0",
+                  "alt": "Salah satu cafe yang berada di Kampoeng Heritage Kayutangan"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/05_270925_Kampoeng_Heritage_Kayutangan.jpg/960px-05_270925_Kampoeng_Heritage_Kayutangan.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:05_270925_Kampoeng_Heritage_Kayutangan.jpg",
+                  "author": "Sosis solo",
+                  "license": "CC BY 4.0",
+                  "alt": "Kafe yang bergaya kuno di kampung Heritage Kayutangan"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/10_270925_kampoeng_heritage_kayutangan.jpg/960px-10_270925_kampoeng_heritage_kayutangan.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:10_270925_kampoeng_heritage_kayutangan.jpg",
+                  "author": "Rafliyan18",
+                  "license": "CC BY 4.0",
+                  "alt": "jembatan kampoeng heritage kayutangan"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Gubuk_Ningrat_Kayutangan_Malang.jpg/960px-Gubuk_Ningrat_Kayutangan_Malang.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Gubuk_Ningrat_Kayutangan_Malang.jpg",
+                  "author": "AyaAzizah77",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "This is one of the legendary building in Kampung Kayutangan Malang"
+                }
+              ]
             },
             {
               "id": "tugu-balai-kota-malang",
@@ -5480,12 +6225,50 @@
               "src": "https://jatimtimes.com/baca/328506/20241231/090000/malam-pergantian-tahun-jalan-tugu-kota-malang-ditutup-ini-pengalihan-arus-dan-titik-parkirnya",
               "srcLabel": "JatimTIMES",
               "srcDate": "31 Des 2024",
-              "photo": {
-                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Tugu_Malang.jpg/960px-Tugu_Malang.jpg",
-                "page": "https://commons.wikimedia.org/wiki/File:Tugu_Malang.jpg",
-                "author": "Annisa Alwita",
-                "license": "CC BY-SA 2.0"
-              }
+              "photos": [
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Tugu_Malang.jpg/960px-Tugu_Malang.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Tugu_Malang.jpg",
+                  "author": "Annisa Alwita from Malang, Indonesia",
+                  "license": "CC BY-SA 2.0",
+                  "alt": "Tugu Monument and Malang City Hall"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Tugu_Kota_Malang_%281%29.jpg/960px-Tugu_Kota_Malang_%281%29.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Tugu_Kota_Malang_(1).jpg",
+                  "author": "Ulumarifah",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "The Malang City Monument (Tugu Malang), located in the Tugu Square area in front of Malang"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Kolam_teratai_dan_tugu_Malang.jpg/960px-Kolam_teratai_dan_tugu_Malang.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Kolam_teratai_dan_tugu_Malang.jpg",
+                  "author": "Alindunisy",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Lotus Pond and Malang Monument in Malang City, East Java, Indonesia"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Tugu_Kota_Malang_%283%29.jpg/960px-Tugu_Kota_Malang_%283%29.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Tugu_Kota_Malang_(3).jpg",
+                  "author": "Ulumarifah",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "The Malang City Monument (Tugu Malang), located in the Tugu Square area in front of Malang"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Balai_Kota_Malang_2018.jpg/960px-Balai_Kota_Malang_2018.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Balai_Kota_Malang_2018.jpg",
+                  "author": "Christophe95",
+                  "license": "CC BY-SA 4.0",
+                  "alt": "Malang Town Hall in 2018"
+                },
+                {
+                  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Balai_Kota_Malang_-_panoramio.jpg/960px-Balai_Kota_Malang_-_panoramio.jpg",
+                  "page": "https://commons.wikimedia.org/wiki/File:Balai_Kota_Malang_-_panoramio.jpg",
+                  "author": "Nur Cholis",
+                  "license": "CC BY-SA 3.0",
+                  "alt": "Balai Kota Malang"
+                }
+              ]
             },
             {
               "id": "santika-premiere-malang",
@@ -5551,7 +6334,14 @@
     },
     "itin": {
       "title": "Jadwal 31 Des sampai 5 Jan",
-      "note": "Disusun dari data di tab ini: harga tiket per tanggal, keramaian tahun lalu, jam buka, dan hari tutup. Taman yang mahal dikumpulkan di Senin 4 Jan karena hanya hari itu memakai harga hari kerja. Jam perkiraan; geser sesuai penginapan.",
+      "base": "Menginap di Batu, naik motor",
+      "note": "Untuk 2 orang menginap di Batu dengan satu motor. Disusun dari harga tiket per tanggal, keramaian tahun lalu, jam buka, dan hari tutup. Taman yang mahal dikumpulkan di Senin 4 Jan karena hanya hari itu harga hari kerja. Ke Kota Malang cukup sekali, Sabtu 2 Jan, supaya buffet B21 (hanya akhir pekan) searah dengan keliling kota.",
+      "moto": [
+        "Bawa dua jas hujan dan sarung tangan; Desember sampai Januari sering hujan sore dan kabut di dataran tinggi.",
+        "Turunan Jl. Ir Soekarno curam dan minim lampu; pakai rem bergantian dan jangan buru-buru saat malam.",
+        "Motor bisa menyelip saat macet, tetapi tetap hindari Jl. Diponegoro saat jam makan dan Simpang Tiga Bendo sore hari.",
+        "Siapkan uang pas: parkir motor resmi tepi jalan Rp2.000, saat libur Rp3.000. Tanpa karcis, parkir gratis."
+      ],
       "days": [
         {
           "date": "2026-12-31",
@@ -5566,7 +6356,10 @@
               "approx": false,
               "city": "batu",
               "tix": "selecta",
-              "note": "31 Des bukan libur nasional, jadi masih harga hari biasa. Datang saat buka sebelum ramai."
+              "park": {
+                "note": "tarif belum ada sumbernya; minta karcis"
+              },
+              "note": "31 Des bukan libur nasional, jadi masih harga hari biasa. Dari pusat Batu sekitar 20 menit naik motor ke utara."
             },
             {
               "t": "12.00",
@@ -5581,12 +6374,12 @@
                 "per": "grup",
                 "label": "10 tusuk, cukup berdua"
               },
-              "note": "Makan sebelum jam 12.00 kalau bisa, jalan mulai padat."
+              "note": "Searah pulang dari Selecta lewat Temas. Makan sebelum 12.00 kalau bisa."
             },
             {
               "t": "13.30",
               "name": "Istirahat di penginapan",
-              "note": "Simpan tenaga untuk malam. Jalan menuju alun-alun ditutup sejak malam."
+              "note": "Simpan tenaga untuk malam. Jalan sekitar alun-alun ditutup sejak malam."
             },
             {
               "t": "18.00",
@@ -5596,13 +6389,17 @@
               "lng": 112.526898,
               "approx": false,
               "city": "batu",
-              "note": "Datang sebelum 19.00, parkir di luar ruas yang ditutup. Kembang api resmi tahun lalu ditiadakan.",
+              "park": {
+                "amt": 3000,
+                "note": "tarif resmi tepi jalan saat libur; minta karcis"
+              },
               "cost": {
                 "amt": 5000,
                 "per": "orang",
                 "label": "bianglala, opsional, tidak dijumlah",
                 "opt": true
-              }
+              },
+              "note": "Parkir motor di luar ruas yang ditutup (Agus Salim, Sudiro, Kartini, Panderman, Kawi), atau jalan kaki bila penginapan dekat. Kembang api resmi tahun lalu ditiadakan."
             },
             {
               "t": "19.00",
@@ -5627,87 +6424,84 @@
               "lng": 112.5276464,
               "approx": true,
               "city": "batu",
-              "note": "Gerobak buka sekitar 22.00, Rp3.000 per butir. Lalu tunggu pergantian tahun di alun-alun."
+              "note": "Gerobak buka sekitar 22.00, Rp3.000 per butir. Tunggu pergantian tahun di alun-alun, pulang setelah jalan sedikit lengang."
             }
           ],
-          "alt": "Pengganti: Bukit Bintang untuk sunset dan lampu kota, tetapi tahun lalu ditutup jam 22.00 dan parkir mobil Rp50.000. Jangan pindah tempat setelah jam 20.00, jalan macet total."
+          "alt": "Pengganti: Bukit Bintang untuk sunset dan lampu kota, tetapi tahun lalu ditutup jam 22.00 dan jalannya berlumpur, licin untuk motor."
         },
         {
           "date": "2027-01-01",
-          "theme": "Kota Malang: kuliner legendaris dan Kayutangan",
+          "theme": "Batu santai: Museum Angkut dan sunset Bukit Bintang",
           "stops": [
             {
               "t": "09.00",
-              "name": "Sarapan Rawon Rampal",
-              "ref": "rawon-rampal",
-              "lat": -7.9691356,
-              "lng": 112.6383205,
+              "name": "Sarapan Sego Empok Prasmanan",
+              "ref": "sego-empok-prasmanan-mewah",
+              "lat": -7.8484143,
+              "lng": 112.5223668,
               "approx": true,
-              "city": "malang",
+              "city": "batu",
               "cost": {
-                "amt": 40000,
+                "amt": 10000,
                 "per": "orang",
-                "label": "sekitar"
+                "label": "nasi dan dua lauk"
               },
-              "note": "Bangun santai setelah malam tahun baru. Buka sampai 14.00."
+              "note": "Bangun santai. Gang sempit sekitar 150 m, motor lebih mudah masuk."
             },
             {
-              "t": "10.30",
-              "name": "Tugu dan Balai Kota Malang",
-              "ref": "tugu-balai-kota-malang",
-              "lat": -7.978134,
-              "lng": 112.633901,
+              "t": "11.00",
+              "name": "Museum Angkut",
+              "ref": "angkut",
+              "lat": -7.87883,
+              "lng": 112.52014,
               "approx": false,
-              "city": "malang",
-              "note": "Foto di Tugu, gratis."
-            },
-            {
-              "t": "11.30",
-              "name": "Depot Hok Lay",
-              "ref": "depot-hok-lay",
-              "lat": -7.9845199,
-              "lng": 112.6341136,
-              "approx": false,
-              "city": "malang",
-              "note": "Lumpia dan Fosco, Rp7.000 sampai Rp28.000 per menu. Tutup 13.00, jangan telat."
-            },
-            {
-              "t": "13.00",
-              "name": "Kayutangan Heritage dan Toko Oen",
-              "ref": "toko-oen",
-              "lat": -7.980703,
-              "lng": 112.6302201,
-              "approx": false,
-              "city": "malang",
-              "cost": {
-                "amt": 22500,
-                "per": "orang",
-                "label": "es krim, mulai"
+              "city": "batu",
+              "tix": "angkut",
+              "park": {
+                "note": "tarif belum ada sumbernya; minta karcis"
               },
-              "note": "Jalan kaki di koridor heritage, es krim di Toko Oen."
+              "note": "Jam buka beda antar sumber (08.30 atau 12.00), cek dulu. Alun-alun Batu paling ramai hari ini, lewati dari jalan lain."
             },
             {
-              "t": "18.30",
-              "name": "Ronde Titoni",
-              "ref": "ronde-titoni",
-              "lat": -7.983039,
-              "lng": 112.6338165,
+              "t": "16.30",
+              "name": "Bukit Bintang",
+              "ref": "bukitbintang",
+              "lat": -7.87859,
+              "lng": 112.5228,
+              "approx": false,
+              "city": "batu",
+              "park": {
+                "amt": 5000,
+                "note": "hari biasa; malam tahun baru lalu Rp10.000"
+              },
+              "note": "Sunset sekitar 17.50 lalu lampu kota. Masuk gratis. Dekat Museum Angkut, cukup 5 menit."
+            },
+            {
+              "t": "19.00",
+              "name": "Warung Pedesan Mak Lia",
+              "ref": "warung-pedesan-mak-lia",
+              "lat": -7.8940468,
+              "lng": 112.5291987,
               "approx": true,
-              "city": "malang",
+              "city": "batu",
               "cost": {
-                "amt": 12000,
+                "amt": 17500,
                 "per": "orang",
                 "label": "mulai"
               },
-              "note": "Wedang ronde hangat; Jumat buka. Sate Gebug tutup hari Jumat, jadi dilewati."
+              "note": "Nasi ceker pedas di Oro-oro Ombo, buka 17.00 sampai 00.00."
             }
-          ],
-          "alt": "Batu pada 1 Jan biasanya paling ramai di alun-alun, jadi hari ini sengaja di Kota Malang."
+          ]
         },
         {
           "date": "2027-01-02",
-          "theme": "Sarapan buffet B21, Museum Angkut, sunset Bukit Bintang",
+          "theme": "Sehari di Kota Malang: buffet B21, Tugu, Kayutangan, kuliner legendaris",
           "stops": [
+            {
+              "t": "06.15",
+              "name": "Berangkat ke Kota Malang",
+              "note": "Sekitar 45 menit naik motor, jalan masih lengang. Sabtu jam 09.00 sampai 13.00 arus masuk Batu paling padat, jadi kita justru keluar Batu pagi."
+            },
             {
               "t": "07.00",
               "name": "Sarapan buffet Boutique B21 Malang",
@@ -5725,47 +6519,71 @@
             },
             {
               "t": "09.30",
-              "name": "Museum Angkut",
-              "ref": "angkut",
-              "lat": -7.87883,
-              "lng": 112.52014,
+              "name": "Tugu dan Balai Kota Malang",
+              "ref": "tugu-balai-kota-malang",
+              "lat": -7.978134,
+              "lng": 112.633901,
               "approx": false,
-              "city": "batu",
-              "tix": "angkut",
-              "note": "Berangkat ke Batu lewat Oro-oro Ombo. Jam buka beda antar sumber (08.30 atau 12.00), cek dulu."
+              "city": "malang",
+              "note": "Foto di Tugu, gratis."
             },
             {
-              "t": "17.00",
-              "name": "Bukit Bintang",
-              "ref": "bukitbintang",
-              "lat": -7.87859,
-              "lng": 112.5228,
+              "t": "10.15",
+              "name": "Kayutangan Heritage dan Toko Oen",
+              "ref": "toko-oen",
+              "lat": -7.980703,
+              "lng": 112.6302201,
               "approx": false,
-              "city": "batu",
-              "note": "Sunset sekitar 17.50 lalu lampu kota. Masuk gratis, parkir motor Rp5.000, mobil Rp10.000 hari biasa."
+              "city": "malang",
+              "cost": {
+                "amt": 22500,
+                "per": "orang",
+                "label": "es krim, mulai"
+              },
+              "note": "Parkir motor di gedung parkir vertikal Pemkot, lalu jalan kaki. Toko Oen buka 10.00."
+            },
+            {
+              "t": "12.00",
+              "name": "Makan siang Depot Hok Lay atau Sate Gebug 1920",
+              "ref": "depot-hok-lay",
+              "lat": -7.9845199,
+              "lng": 112.6341136,
+              "approx": false,
+              "city": "malang",
+              "note": "Hok Lay: lumpia dan Fosco Rp7.000 sampai Rp28.000, tutup 13.00. Sate Gebug (Rp25.000 sampai Rp35.000 per tusuk) buka Sabtu, tutup 16.30."
+            },
+            {
+              "t": "14.00",
+              "name": "Pulang ke Batu",
+              "note": "Kalau Jl. Raya Batu macet, lewat Oro-oro Ombo (Jalibar). Hujan sore sering turun, pakai jas hujan sebelum berangkat."
             },
             {
               "t": "19.00",
-              "name": "Warung Pedesan Mak Lia",
-              "ref": "warung-pedesan-mak-lia",
-              "lat": -7.8940468,
-              "lng": 112.5291987,
+              "name": "Ketan Lorong",
+              "ref": "ketan-lorong",
+              "lat": -7.8715766,
+              "lng": 112.5269509,
               "approx": true,
               "city": "batu",
               "cost": {
-                "amt": 17500,
+                "amt": 4000,
                 "per": "orang",
                 "label": "mulai"
               },
-              "note": "Nasi ceker pedas, buka 17.00 sampai 00.00."
+              "note": "Malam ringan dekat alun-alun, buka 24 jam."
             }
           ],
-          "alt": "Sabtu jam 09.00 sampai 13.00 exit tol Singosari paling padat; dari Kota Malang lewat Oro-oro Ombo, bukan Karanglo."
+          "alt": "Mau makan malam di Malang (Ronde Titoni buka Sabtu 18.00, Bakso President)? Pulang ke Batu malam lewat jalan utama, hindari turunan Ir Soekarno saat gelap."
         },
         {
           "date": "2027-01-03",
           "theme": "Sunrise Paralayang, Jatim Park 1, sore santai",
           "stops": [
+            {
+              "t": "04.15",
+              "name": "Berangkat ke Paralayang",
+              "note": "Sekitar 20 sampai 30 menit dari pusat Batu, menanjak dan berkelok. Gelap dan dingin: jaket tebal, lampu motor dan rem dicek dulu."
+            },
             {
               "t": "04.45",
               "name": "Sunrise di Paralayang",
@@ -5779,7 +6597,11 @@
                 "per": "orang",
                 "label": "termasuk minuman"
               },
-              "note": "Matahari terbit sekitar 05.15. Sering kabut di musim hujan; bawa jaket."
+              "park": {
+                "amt": 5000,
+                "note": "data 2024"
+              },
+              "note": "Matahari terbit sekitar 05.15. Sering kabut di musim hujan."
             },
             {
               "t": "07.00",
@@ -5794,7 +6616,7 @@
                 "per": "orang",
                 "label": "prasmanan"
               },
-              "note": "Dekat jalan turun dari Paralayang, ambil sendiri lalu bayar."
+              "note": "Di Pesanggrahan, searah turun dari Paralayang."
             },
             {
               "t": "09.00",
@@ -5805,27 +6627,34 @@
               "approx": false,
               "city": "batu",
               "tix": "jp1",
+              "park": {
+                "note": "tarif belum ada sumbernya; minta karcis"
+              },
               "note": "Harganya sama tiap hari, jadi aman di hari ramai. Naik Sky Ride paling awal."
             },
             {
               "t": "15.00",
               "name": "Istirahat",
-              "note": "Arus balik naik mulai sore; jangan keluar Batu ke arah Malang atau tol jam segini."
+              "note": "Arus balik naik mulai sore; jalan keluar Batu padat, tetap di sekitar penginapan."
             },
             {
               "t": "19.00",
-              "name": "Ketan Lorong atau Alun-alun Batu",
-              "ref": "ketan-lorong",
-              "lat": -7.8715766,
-              "lng": 112.5269509,
+              "name": "Alun-alun Batu dan Pos Ketan",
+              "ref": "pos-ketan-legenda-1967",
+              "lat": -7.871009,
+              "lng": 112.523979,
               "approx": true,
               "city": "batu",
               "cost": {
-                "amt": 4000,
+                "amt": 6000,
                 "per": "orang",
                 "label": "mulai"
               },
-              "note": "Ronde Titoni tutup hari Minggu."
+              "park": {
+                "amt": 3000,
+                "note": "tarif resmi tepi jalan saat libur; minta karcis"
+              },
+              "note": "Ronde Titoni di Malang tutup hari Minggu, jadi malam di Batu saja."
             }
           ]
         },
@@ -5842,6 +6671,9 @@
               "approx": false,
               "city": "batu",
               "tix": "jp2",
+              "park": {
+                "note": "tarif belum ada sumbernya; minta karcis"
+              },
               "note": "Satu-satunya hari dengan harga hari kerja. Kebun binatang butuh 4 sampai 5 jam."
             },
             {
@@ -5873,29 +6705,32 @@
               "approx": false,
               "city": "batu",
               "tix": "bns",
-              "note": "Buka 15.00 sampai 23.00, lampion paling bagus setelah gelap."
+              "park": {
+                "note": "tarif belum ada sumbernya; minta karcis"
+              },
+              "note": "Buka 15.00 sampai 23.00, lampion paling bagus setelah gelap. Dekat Oro-oro Ombo."
             }
           ],
           "alt": "Mau Jatim Park 3? Hari ini juga harga hari kerja; ganti BNS dengan JP3 siang, atau JP2 dengan JP3."
         },
         {
           "date": "2027-01-05",
-          "theme": "Sarapan pecel, kebun teh, pulang",
+          "theme": "Sarapan, kebun teh, check out",
           "stops": [
             {
-              "t": "06.30",
-              "name": "Sarapan Pecel Kawi Hj. Musilah",
-              "ref": "pecel-kawi-hj-musilah",
-              "lat": -7.9757298,
-              "lng": 112.6199992,
-              "approx": false,
-              "city": "malang",
+              "t": "07.00",
+              "name": "Sarapan Warung Bu Ani",
+              "ref": "warung-bu-ani-batu",
+              "lat": -7.8699993,
+              "lng": 112.5132679,
+              "approx": true,
+              "city": "batu",
               "cost": {
-                "amt": 10000,
+                "amt": 12000,
                 "per": "orang",
-                "label": "mulai"
+                "label": "prasmanan"
               },
-              "note": "Buka 06.00. Depot Hok Lay tutup hari Selasa."
+              "note": "Buka 07.00. Atau sarapan di penginapan."
             },
             {
               "t": "08.30",
@@ -5910,12 +6745,15 @@
                 "per": "orang",
                 "label": "hari kerja"
               },
-              "note": "Searah exit tol Singosari, cocok sebelum pulang ke arah Surabaya."
+              "park": {
+                "note": "tarif belum ada sumbernya; minta karcis"
+              },
+              "note": "Sekitar 1 jam naik motor dari Batu lewat Karangploso. Lewati kalau harus check out pagi."
             },
             {
               "t": "11.30",
-              "name": "Pulang",
-              "note": "Selasa diperkirakan sepi; hindari jam check out bersamaan dengan rombongan."
+              "name": "Check out dan pulang",
+              "note": "Selasa diperkirakan sepi. Jalan basah setelah hujan, santai saja."
             }
           ]
         }

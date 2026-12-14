@@ -566,6 +566,14 @@ legend .plan__hint { display: inline; margin: 0 0 0 4px; }
 .itin__stop { display: grid; grid-template-columns: 3.4em minmax(0, 1fr); gap: 4px 10px; padding: 10px 0; border-top: 1px solid var(--line); }
 .itin__time { font: 700 .95rem/1.4 var(--f-mono); }
 .itin__stop .spot__acts { grid-column: auto; margin-top: 4px; }
+/* Galeri geser: satu foto selebar kolom per langkah, ujung foto berikutnya terlihat sebagai petunjuk ada foto lain. */
+.place__gal { display: grid; grid-auto-flow: column; grid-auto-columns: 88%; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding-bottom: 4px; }
+.place__gal .place__fig { scroll-snap-align: start; margin: 0; }
+.place__gal:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.place__hint { font-size: .74rem; color: var(--muted); margin: 0 0 6px; }
+/* Tautan foto dan video pengunjung: deret tombol kecil di bawah aksi utama, label kecil supaya jelas ini keluar ke platform lain. */
+.place__social { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 2px; }
+.place__social-lbl { flex-basis: 100%; font-size: .8rem; color: var(--muted); }
 /* Harga di panduan bisa berupa kalimat (rentang, catatan sumber), jadi memakai huruf isi tebal, bukan mono seperti angka tiket. */
 .guide__price { font-weight: 700; font-size: .95rem; }
 .spot__acts { grid-column: 2; display: flex; flex-wrap: wrap; gap: 8px; }

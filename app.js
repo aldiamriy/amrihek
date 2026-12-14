@@ -488,11 +488,11 @@ function renderSpots(refocus) {
       return `<p class="plan__head">${esc(l)}</p><ol class="spot__list">${rows.map(({ s, n }) => `
         <li class="spot__item">
           <span class="spot__badge spot__dot--${esc(s.slot)}" aria-hidden="true">${n}</span>
-          <span class="spot__body">${placePhoto(s.photo, s.name)}<b>${esc(s.name)}</b>${s.hint ? `<span class="tips__tip">${esc(s.hint)}</span>` : ''}${price(s) ? `<span class="tix__pax">${esc(price(s))}, ${esc(dayShort(day))}</span>` : ''}${parkLine(s.park)}</span>
+          <span class="spot__body">${placePhoto(s)}<b>${esc(s.name)}</b>${s.hint ? `<span class="tips__tip">${esc(s.hint)}</span>` : ''}${price(s) ? `<span class="tix__pax">${esc(price(s))}, ${esc(dayShort(day))}</span>` : ''}${parkLine(s.park)}</span>
           <span class="spot__acts">
             <a class="btn btn--ghost btn--sm" href="${esc(spotMaps(s))}" target="_blank" rel="noopener noreferrer">Maps</a>
             ${tixGroup(s.id) ? `<button type="button" class="btn btn--ghost btn--sm" data-plan="tix" data-val="${esc(s.id)}">Tiket</button>` : ''}
-          </span>
+          </span>${socialLinks(s)}
         </li>`).join('')}</ol>`;
     }).join('')}
     ${sp.parkRules?.length ? `<p class="plan__head">Aturan parkir di Batu</p><ul class="buy__list">${sp.parkRules.map((x) => `<li>${esc(x.text)} (<a href="${esc(x.src)}" target="_blank" rel="noopener noreferrer">sumber</a>, ${esc(x.srcDate)})</li>`).join('')}</ul>` : ''}`;
@@ -532,9 +532,13 @@ function renderItin(refocus) {
   const plan = state.data.tips.plan;
   const lvl = plan?.days?.find((x) => x.date === itinDay)?.level;
   const costs = dayData.stops.map((st) => itinCost(st, itinDay, pax));
-  const total = costs.reduce((t, c) => t + (c?.sum || 0), 0);
+  // Parkir dihitung per motor (bukan per orang) dan hanya bila tarifnya ada sumbernya.
+  const parkTxt = (p) => p && (p.amt ? `Parkir motor ${fmtRp(p.amt)}${p.note ? ', ' + p.note : ''}` : `Parkir motor: ${p.note}`);
+  const parkSum = dayData.stops.reduce((t, st) => t + (st.park?.amt || 0), 0);
+  const total = costs.reduce((t, c) => t + (c?.sum || 0), 0) + parkSum;
   const [wd, rest] = dayShort(itinDay).split(', ');
   box.innerHTML = `<h2 class="stay__city" id="itinTitle">${esc(it.title)}</h2>
+    ${it.base ? `<p class="plan__head">${esc(it.base)}</p>` : ''}
     <p class="plan__hint">${esc(it.note)}</p>
     <div class="plan__dates tix__dates" role="radiogroup" aria-label="Hari jadwal">${dates.map((iso) => {
       const [w, r] = dayShort(iso).split(', ');
@@ -550,22 +554,44 @@ function renderItin(refocus) {
           <span class="spot__body"><b>${esc(st.name)}</b>
             ${st.note ? `<span class="tips__tip">${esc(st.note)}</span>` : ''}
             ${costs[i] ? `<span class="guide__price">${esc(costs[i].text)}</span>` : ''}
+            ${st.park ? `<span class="tips__tip">${esc(parkTxt(st.park))}</span>` : ''}
             ${st.lat != null ? `<span class="spot__acts"><a class="btn btn--ghost btn--sm" href="${esc(guideMaps({ name: st.name, ...st }))}" target="_blank" rel="noopener noreferrer">Maps</a>${st.tix ? `<button type="button" class="btn btn--ghost btn--sm" data-plan="tix" data-val="${esc(st.tix)}">Tiket</button>` : ''}</span>` : ''}
           </span>
         </li>`).join('')}</ol>
       <p class="plan__total"><span>Tercatat untuk ${pax} orang</span><b>${fmtRp(total)}</b></p>
-      <p class="plan__hint">Hanya tiket dan harga yang tercatat di sumber; belum termasuk bensin, parkir, makan yang harganya per menu, dan oleh-oleh. Jumlah orang ikut pengaturan di bagian Tiket.</p>
+      <p class="plan__hint">Tiket, makan, dan parkir motor yang tarifnya tercatat di sumber; belum termasuk bensin, parkir yang tarifnya belum ada, makan yang harganya per menu, dan oleh-oleh. Jumlah orang ikut pengaturan di bagian Tiket.</p>
       ${dayData.alt ? `<p class="plan__hint"><b>Catatan:</b> ${esc(dayData.alt)}</p>` : ''}
-    </div>`;
+    </div>
+    ${it.moto?.length ? `<p class="plan__head">Tips naik motor</p><ul class="buy__list">${it.moto.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}`;
   if (refocus) $(refocus, box)?.focus({ preventScroll: true });
 }
 
 // Foto tempat dari Wikimedia Commons (lisensi bebas), dengan nama fotografer dan lisensinya sesuai syarat lisensi.
 // Tempat tanpa foto berlisensi bebas tidak diberi gambar pengganti supaya tidak menyesatkan.
-function placePhoto(ph, name) {
-  if (!ph?.thumb) return '';
-  return `<figure class="place__fig"><img class="place__img" src="${esc(ph.thumb)}" alt="Foto ${esc(ph.alt || name)}" loading="lazy" decoding="async"${ph.tw ? ` width="${+ph.tw}" height="${+ph.th}"` : ''}>
-    <figcaption class="place__cap">Foto${ph.alt ? ` ${esc(ph.alt)}` : ''}: <a href="${esc(ph.page)}" target="_blank" rel="noopener noreferrer">${esc(ph.author || 'Wikimedia Commons')}</a>, ${esc(ph.license || 'Wikimedia Commons')}</figcaption></figure>`;
+// Beberapa foto per tempat dalam galeri geser (scroll-snap), tanpa pustaka tambahan dan tetap bisa digulir dengan keyboard.
+function placeFig(ph, name, i, n) {
+  return `<figure class="place__fig"><img class="place__img" src="${esc(ph.thumb)}" alt="Foto ${i + 1} dari ${n}: ${esc(ph.alt || name)}" loading="lazy" decoding="async">
+    <figcaption class="place__cap">${n > 1 ? `${i + 1}/${n} ` : ''}Foto${ph.alt ? ` ${esc(ph.alt)}` : ''}: <a href="${esc(ph.page)}" target="_blank" rel="noopener noreferrer">${esc(ph.author || 'Wikimedia Commons')}</a>, ${esc(ph.license || 'Wikimedia Commons')}</figcaption></figure>`;
+}
+function placePhoto(p) {
+  const list = (p.photos?.length ? p.photos : p.photo ? [p.photo] : []).filter((x) => x?.thumb);
+  if (!list.length) return '';
+  if (list.length === 1) return placeFig(list[0], p.name, 0, 1);
+  return `<div class="place__gal" role="group" aria-roledescription="galeri" aria-label="${list.length} foto ${esc(p.name)}, geser ke samping" tabindex="0">${list.map((ph, i) => placeFig(ph, p.name, i, list.length)).join('')}</div>
+    <span class="place__hint" aria-hidden="true">Geser untuk ${list.length} foto</span>`;
+}
+// Foto lebih banyak di Google Images: hanya tautan keluar, karena foto hasil pencarian milik orang lain tidak boleh disalin ke aplikasi.
+// Foto dan video pengunjung di platform lain hanya ditautkan, tidak disalin, karena milik pengunggahnya.
+// Satu deret tautan pencarian per tempat; Instagram dan Threads bisa meminta masuk akun.
+const SOCIAL = [
+  ['Google', (q) => 'https://www.google.com/search?tbm=isch&q=' + q],
+  ['TikTok', (q) => 'https://www.tiktok.com/search?q=' + q],
+  ['Instagram', (q) => 'https://www.instagram.com/explore/search/keyword/?q=' + q],
+  ['Threads', (q) => 'https://www.threads.com/search?q=' + q],
+];
+function socialLinks(p) {
+  const q = encodeURIComponent(`${p.name.replace(/\s*\(.*?\)/g, '')} ${p.city === 'malang' ? 'Malang' : 'Batu'}`);
+  return `<span class="place__social"><span class="place__social-lbl">Lihat foto dan video orang:</span>${SOCIAL.map(([l, u]) => `<a class="btn btn--ghost btn--sm" href="${esc(u(q))}" target="_blank" rel="noopener noreferrer" aria-label="${l}: foto dan video ${esc(p.name)}">${l}</a>`).join('')}</span>`;
 }
 function parkLine(pk) {
   if (!pk || (!pk.motor && !pk.mobil && !pk.note)) return '';
@@ -653,12 +679,12 @@ function renderGuide(refocus) {
     <ol class="spot__list">${rows.map(({ p, n }) => `
       <li class="spot__item">
         <span class="spot__badge spot__dot--${SPOT_SLOT[p.slot] ? p.slot : 'siang'}" aria-hidden="true">${n}</span>
-        <span class="spot__body">${placePhoto(p.photo, p.name)}<b>${esc(p.name)}${p.approx ? ' (titik perkiraan)' : ''}</b>
+        <span class="spot__body">${placePhoto(p)}<b>${esc(p.name)}${p.approx ? ' (titik perkiraan)' : ''}</b>
           ${p.sub ? `<span class="tips__tip">${esc(p.sub)}</span>` : ''}
           ${p.price ? `<span class="guide__price">${esc(p.price)}</span>` : ''}
           ${line('Jam', p.hours)}${parkLine(p.park)}${line('Tips', p.tip)}
           ${p.src ? `<span class="tips__tip">Sumber: <a href="${esc(p.src)}" target="_blank" rel="noopener noreferrer">${esc(p.srcLabel || new URL(p.src).hostname.replace(/^www\./, ''))}</a>${p.srcDate ? `, ${esc(p.srcDate)}` : ''}</span>` : ''}</span>
-        <span class="spot__acts"><a class="btn btn--ghost btn--sm" href="${esc(guideMaps(p))}" target="_blank" rel="noopener noreferrer">Maps</a></span>
+        <span class="spot__acts"><a class="btn btn--ghost btn--sm" href="${esc(guideMaps(p))}" target="_blank" rel="noopener noreferrer">Maps</a></span>${socialLinks(p)}
       </li>`).join('')}</ol>
     ${tab.tips?.length ? `<p class="plan__head">Tips</p><ul class="buy__list">${tab.tips.map((x) => `<li>${esc(x.text)}${x.src ? ` (<a href="${esc(x.src)}" target="_blank" rel="noopener noreferrer">sumber</a>${x.srcDate ? `, ${esc(x.srcDate)}` : ''})` : ''}</li>`).join('')}</ul>` : ''}`;
   if (refocus) $(refocus, box)?.focus({ preventScroll: true });
