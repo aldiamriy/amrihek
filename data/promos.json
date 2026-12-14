@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2267,6 +2267,66 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-14"
+    },
+    {
+      "id": "auto-1gz0he",
+      "category": "kereta",
+      "app": "KAI",
+      "title": "Sambut Nataru, KAI Daop 5 Purwokerto Siapkan 210 Ribu Kursi Penumpang, Tiket Diskon Sudah Terjual 65 Persen",
+      "detail": "Sumber: puskapik, 14 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Diskon 65%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGhfb3o0dktOek8wNkdUclNLbTBQTUNUOHp6dmRUaGI1NnV6UXZLb0Z0M3JNZmpmT19yVkVfU3FWdmw4VEVoUU40Z2hrV2hFRDN5QkY4TkgxM0w2UEl2NzVWQ2F5b3pSY0JBZlY3bi0yVXlveHR1RW9zVUlqb2cwcEdaSUQxMVRJY3czYlZCZlIzUHhNRlZxQVlsdVV0X0RuN0d6VGV0YkpoQ2s3UVZDM0R3OHRsMlhONXBPLTg1LTgwdlpuMmRzMTF3?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "auto-16dxjbk",
+      "category": "makanan",
+      "app": "HokBen",
+      "title": "Promo HokBen x MPL: Makan Dry Ramen Terbaru Rp 49 Ribuan, Gratis Item Mobile Legends",
+      "detail": "Sumber: kontan.co.id, 14 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Gratis (cek syarat)",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2tTQmtlZjZHaFFnTEJTM25RanJuNXFaOUU2NzBQS185bHdTbEFHVXRQUFV5aWlub2p4VXc0ZlQzSVYzRlZ6UVVQR2Vmb2dQaEtHWTNJZVhMVW5ySXozRlB2bHpsd3VDUFZBUWJWaUQ4MkdLbnlzdzIwMGRTU3FheVBPc0ZKeWdqcE1RNmdSdlhfSWlLMWZDZGtVZGZlNWVwbExUaTRqN0tEdU5hMGlpeFlZT19ZYVlKU1E?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "auto-fbi66t",
+      "category": "barang",
+      "app": "Shopee",
+      "title": "Promo Shopee Mall Monday Diskon 50%",
+      "detail": "Sumber: katalogpromosi.com, 14 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Diskon 50%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://katalogpromosi.com/promo-shopee-mall-monday-diskon-50/",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-15"
+    },
+    {
+      "id": "auto-1bkjnsu",
+      "category": "makanan",
+      "app": "GoFood",
+      "title": "Promo Cinépolis GoFood Diskon Hingga 50%",
+      "detail": "Sumber: katalogpromosi.com, 14 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Hingga 50%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://katalogpromosi.com/promo-cinepolis-gofood-diskon-hingga-50/",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-15"
     }
   ],
   "sources": [
@@ -3276,7 +3336,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-14T01:07:25.574Z",
+  "autoAt": "2026-12-14T19:41:04.683Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
