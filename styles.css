@@ -529,6 +529,20 @@ legend .plan__hint { display: inline; margin: 0 0 0 4px; }
 .tix__na { font: 600 .82rem/1.3 var(--f-body); color: var(--muted); }
 .tix__item--na .tix__name { color: var(--muted); text-decoration: line-through; }
 .tix__up { grid-column: 1 / -1; font-size: .82rem; font-weight: 600; color: var(--ink); }
+/* Tanggal tiket memakai chip tanggal perencana tanpa label kepadatan, jadi lebih ramping. */
+.tix__dates .plan__date { min-width: 72px; min-height: 52px; }
+.tix__dates .plan__date[aria-checked="true"] { background: var(--ink); color: var(--paper); }
+/* Jumlah orang: tombol 44px, angka di tengah dengan huruf mono seperti angka harga. */
+.tix__pax-row { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.tix__step { width: 44px; height: 44px; border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--surface); color: var(--ink); font: 700 1.2rem/1 var(--f-body); cursor: pointer; }
+.tix__step:disabled { color: var(--muted); cursor: not-allowed; }
+.tix__count { min-width: 2ch; text-align: center; font: 700 1.1rem/1 var(--f-mono); }
+.tix__pax { grid-column: 1 / -1; font: 600 .86rem/1.3 var(--f-mono); }
+/* Ringkasan biaya perencana: nama kiri, angka kanan, total dipisah garis supaya jumlahnya mudah ditemukan. */
+.plan__sum { list-style: none; margin: 0 0 6px; padding: 0; display: grid; gap: 4px; font-size: .9rem; }
+.plan__sum li, .plan__total { display: flex; justify-content: space-between; gap: 12px; }
+.plan__sum b, .plan__total b { font-family: var(--f-mono); white-space: nowrap; }
+.plan__total { padding-top: 6px; border-top: 1px solid var(--line); font-weight: 700; }
 /* Penanda varian termurah saat Nataru: warna ayce yang sama dengan .row__deal, jadi "harga bagus" punya satu bahasa visual di seluruh aplikasi. */
 .tix__best { grid-column: 1 / -1; justify-self: start; font-size: .82rem; font-weight: 600; padding: 1px 7px; border-radius: var(--r-sm); background: var(--c-ayce); color: var(--flap-ink); }
 .tix__season { margin: 0; padding: 8px 12px; border-radius: var(--r-md); background: var(--c-hiburan); color: var(--flap-ink); font-size: .88rem; }

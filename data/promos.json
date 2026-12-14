@@ -3467,26 +3467,6 @@
       "note": "Perkiraan dicocokkan dengan hari serupa di libur tahun lalu, bukan data tahun ini.",
       "days": [
         {
-          "date": "2026-12-21",
-          "level": "ramai",
-          "like": "Sen 22 Des 2025, awal libur sekolah: ramai tapi lancar."
-        },
-        {
-          "date": "2026-12-22",
-          "level": "ramai",
-          "like": "Sel 23 Des 2025: ramai tapi lancar, kendaraan mulai naik."
-        },
-        {
-          "date": "2026-12-23",
-          "level": "ramai",
-          "like": "Sel 23 Des 2025: ramai tapi lancar, kendaraan mulai naik."
-        },
-        {
-          "date": "2026-12-24",
-          "level": "ramai",
-          "like": "Rab 24 Des 2025: 24.625 pengunjung di 12 tempat wisata, naik menjelang Natal."
-        },
-        {
           "date": "2026-12-25",
           "level": "padat",
           "like": "Kam 25 Des 2025: hari paling ramai, 38.986 pengunjung dan kendaraan 150% di atas normal."
@@ -3535,6 +3515,16 @@
           "date": "2027-01-03",
           "level": "ramai",
           "like": "Min 4 Jan 2026: arus balik naik mulai sore."
+        },
+        {
+          "date": "2027-01-04",
+          "level": "longgar",
+          "like": "Tidak ada data tahun lalu. Senin setelah arus balik Minggu, jadi diperkirakan lebih sepi."
+        },
+        {
+          "date": "2027-01-05",
+          "level": "longgar",
+          "like": "Tidak ada data tahun lalu. Hari kerja kedua setelah tahun baru, diperkirakan lebih sepi."
         }
       ],
       "advice": {
@@ -3562,7 +3552,7 @@
     },
     "tickets": {
       "title": "Pilih tiket wisata Batu dan Malang",
-      "note": "Harga Traveloka dan tiket.com dicek 13 Des 2026, angka dicoret harga normal. Pilih \"Libur Nataru\" untuk harga 31 Des sampai 5 Jan. Selecta, Songgoriti, Kusuma, Klub Bunga, dan Sengkaling tidak dijual di tiket.com dan harga Nataru-nya belum dicek. Hawai Waterpark sedang habis di kedua aplikasi; Santerra, Coban Rondo, dan Paralayang hanya dijual dalam paket tur.",
+      "note": "Harga per orang untuk tanggal yang dipilih, dari tiket.com (dicek 13 dan 14 Des 2026) atau berita bertanggal untuk tempat yang tidak dijual di tiket.com. Angka dicoret harga normal. Hawai Waterpark sedang habis; Santerra, Coban Rondo, dan Paralayang hanya dijual dalam paket tur.",
       "groups": [
         {
           "place": "jp1",
@@ -3574,96 +3564,112 @@
               "price": "Rp108.900",
               "normal": "Rp110.000",
               "tk": "Rp108.900",
-              "hi": "Rp108.900"
+              "k": "Rp108.900",
+              "l": "Rp108.900"
             },
             {
               "name": "JP1 + Museum Tubuh",
               "price": "Rp118.800",
               "normal": "Rp120.000",
               "tk": "Rp118.800",
-              "hi": "Rp118.800",
-              "inc": "Harus di hari yang sama"
+              "inc": "Harus di hari yang sama",
+              "k": "Rp118.800",
+              "l": "Rp118.800"
             },
             {
               "name": "JP1 + Eco Active Park",
               "price": "Rp118.800",
               "normal": "Rp120.000",
               "tk": "Rp118.800",
-              "hi": "Rp118.800",
-              "inc": "Harus di hari yang sama"
+              "inc": "Harus di hari yang sama",
+              "k": "Rp118.800",
+              "l": "Rp118.800"
             },
             {
               "name": "JP1 + Museum Angkut",
               "price": "Rp158.400",
               "normal": "Rp160.000",
               "tk": "Rp158.400",
-              "hi": "Rp158.400",
-              "inc": "Hari yang sama, mulai dari JP1 dulu"
+              "inc": "Hari yang sama, mulai dari JP1 dulu",
+              "k": "Rp158.400",
+              "l": "Rp158.400"
             },
             {
               "name": "JP1 + Museum Tubuh + Museum Angkut",
               "price": "Rp178.200",
               "normal": "Rp180.000",
               "tk": "Rp178.200",
-              "hi": "Rp178.200",
-              "inc": "Harus di hari yang sama"
+              "inc": "Harus di hari yang sama",
+              "k": "Rp178.200",
+              "l": "Rp178.200"
             },
             {
               "name": "JP1 + Mega Science Center dan Budaya",
               "price": null,
               "normal": "Rp180.000",
               "tk": "Rp148.500",
-              "hi": "Rp148.500",
-              "inc": "Hanya di tiket.com"
+              "inc": "Hanya di tiket.com",
+              "k": "Rp148.500",
+              "l": "Rp148.500"
             },
             {
               "name": "JP1 + Mega Science Center, 2 hari",
               "price": null,
               "normal": "Rp180.000",
               "tk": "Rp178.200",
-              "hi": "Rp178.200",
-              "inc": "Hanya di tiket.com, dibagi ke 2 hari"
+              "inc": "Hanya di tiket.com, dibagi ke 2 hari",
+              "k": "Rp178.200",
+              "l": "Rp178.200"
             },
             {
               "name": "Museum Tubuh saja",
               "price": "Rp39.600",
               "normal": "Rp40.000",
               "tk": "Rp39.600",
-              "hi": "Rp39.600"
+              "k": "Rp39.600",
+              "l": "Rp39.600",
+              "main": false
             },
             {
               "name": "Mega Science Center dan Budaya saja",
               "price": "Rp69.300",
               "normal": "Rp100.000",
               "tk": "Rp69.300",
-              "hi": "Rp69.300",
-              "inc": "Di tiket.com tidak dijual 2 Jan"
+              "inc": "Di tiket.com tidak dijual 2 Jan",
+              "k": "Rp69.300",
+              "l": "Rp69.300",
+              "main": false
             },
             {
               "name": "Mega Science Center + Museum Tubuh",
               "price": "Rp79.200",
               "normal": "Rp110.000",
               "tk": "Rp79.200",
-              "hi": "Rp79.200"
+              "k": "Rp79.200",
+              "l": "Rp79.200",
+              "main": false
             },
             {
               "name": "Mega Science Center + Eco Active Park",
               "price": "Rp79.200",
               "normal": "Rp110.000",
               "tk": "Rp79.200",
-              "hi": "Rp79.200"
+              "k": "Rp79.200",
+              "l": "Rp79.200",
+              "main": false
             },
             {
               "name": "Mega Science Center + Museum Tubuh, 2 hari",
               "price": "Rp89.100",
               "normal": "Rp180.000",
               "tk": "Rp89.100",
-              "hi": "Rp89.100",
-              "inc": "Berlaku 2 hari berturut-turut"
+              "inc": "Berlaku 2 hari berturut-turut",
+              "k": "Rp89.100",
+              "l": "Rp89.100",
+              "main": false
             }
           ],
-          "tkUrl": "https://www.tiket.com/id-id/to-do/jatim-park-1",
-          "nataru": true
+          "tkUrl": "https://www.tiket.com/id-id/to-do/jatim-park-1"
         },
         {
           "place": "jp2",
@@ -3675,60 +3681,68 @@
               "price": "Rp148.500",
               "normal": "Rp150.000",
               "tk": "Rp148.500",
-              "hi": "x",
-              "inc": "Secret Zoo, Museum Satwa, Sweet Memories, Rumah Hantu, Convoy Car, Bumper Car"
+              "inc": "Secret Zoo, Museum Satwa, Sweet Memories, Rumah Hantu, Convoy Car, Bumper Car",
+              "k": "Rp148.500",
+              "l": "x"
             },
             {
               "name": "JP2 + Eco Active Park",
               "price": "Rp173.250",
               "normal": "Rp175.000",
               "tk": "Rp173.250",
-              "hi": "Rp173.250",
-              "inc": "Hari yang sama. Saat Nataru ini cara termurah masuk JP2 di tiket.com; halaman Eco Active Park menjual versi akhir pekan Rp198.000, pilih yang dari halaman JP2"
+              "inc": "Hari yang sama. Saat Nataru ini cara termurah masuk JP2 di tiket.com; halaman Eco Active Park menjual versi akhir pekan Rp198.000, pilih yang dari halaman JP2",
+              "k": "Rp173.250",
+              "l": "Rp173.250"
             },
             {
               "name": "JP2 + Drive-Thru Park, hari kerja",
               "price": "Rp173.250",
               "normal": "Rp175.000",
               "tk": "Rp173.250",
-              "hi": "x",
-              "inc": "Plus safari naik mobil, hari yang sama"
+              "inc": "Plus safari naik mobil, hari yang sama",
+              "k": "Rp173.250",
+              "l": "x"
             },
             {
               "name": "JP2 + Drive-Thru Park, akhir pekan",
               "price": null,
               "normal": "Rp200.000",
               "tk": "x",
-              "hi": "Rp198.000",
-              "inc": "Berlaku Jumat sampai Minggu, libur nasional, dan musim liburan"
+              "inc": "Berlaku Jumat sampai Minggu, libur nasional, dan musim liburan",
+              "k": "x",
+              "l": "Rp198.000"
             },
             {
               "name": "JP2 + Drive Thru atau Eco Active, 2 hari",
               "price": "Rp227.700",
               "normal": "Rp230.000",
               "tk": "Rp227.700",
-              "hi": "Rp227.700",
-              "inc": "Dibagi ke 2 hari"
+              "inc": "Dibagi ke 2 hari",
+              "k": "Rp227.700",
+              "l": "Rp227.700"
             },
             {
               "name": "Drive Thru + Museum Satwa + Eco Active, hari kerja",
               "price": "Rp108.900",
               "normal": "Rp110.000",
               "tk": "Rp108.900",
-              "hi": "x",
-              "warn": "Tidak termasuk Batu Secret Zoo"
+              "warn": "Tidak termasuk Batu Secret Zoo",
+              "k": "Rp108.900",
+              "l": "x",
+              "main": false
             },
             {
               "name": "Drive Thru + Museum Satwa + Mega Science, hari kerja",
               "price": null,
               "normal": "Rp110.000",
               "tk": "Rp108.900",
-              "hi": "x",
-              "warn": "Tidak termasuk Batu Secret Zoo"
+              "warn": "Tidak termasuk Batu Secret Zoo",
+              "k": "Rp108.900",
+              "l": "x",
+              "main": false
             }
           ],
-          "tkUrl": "https://www.tiket.com/id-id/to-do/jatim-park-2",
-          "nataru": true
+          "tkUrl": "https://www.tiket.com/id-id/to-do/jatim-park-2"
         },
         {
           "place": "jp3",
@@ -3740,59 +3754,70 @@
               "price": "Rp138.600",
               "normal": "Rp140.000",
               "tk": "Rp138.600",
-              "hi": "Rp168.300",
-              "inc": "Hari yang sama"
+              "inc": "Hari yang sama",
+              "k": "Rp138.600",
+              "l": "Rp168.300"
             },
             {
               "name": "Dino Park + 5 wahana dalam ruang",
               "price": "Rp158.400",
               "normal": "Rp160.000",
               "tk": "Rp158.400",
-              "hi": "Rp188.100",
               "inc": "Infinite World, Museum Musik Dunia, Fun Tech Plaza, Magic Mirror, 7D Cinema",
-              "warn": "Tidak termasuk The Legend Star"
+              "warn": "Tidak termasuk The Legend Star",
+              "k": "Rp158.400",
+              "l": "Rp188.100"
             },
             {
               "name": "The Legend Star saja",
               "price": "Rp69.300",
               "normal": "Rp70.000",
               "tk": "Rp69.300",
-              "hi": "Rp69.300"
+              "k": "Rp69.300",
+              "l": "Rp69.300",
+              "main": false
             },
             {
               "name": "Milenial Glow Garden saja",
               "price": "Rp89.100",
               "normal": "Rp90.000",
-              "tk": "Rp89.100",
-              "hi": "Rp108.900",
+              "tk": "x",
               "inc": "Buka 11.30 sampai 20.30",
-              "warn": "Pengunjung di atas 70 tahun tidak boleh masuk"
+              "warn": "Per 14 Des tidak lagi dijual di tiket.com; cek Traveloka atau loket",
+              "k": null,
+              "l": null,
+              "main": false
             },
             {
               "name": "Dino Park + Milenial Glow Garden",
               "price": "Rp158.400",
               "normal": "Rp160.000",
-              "tk": "Rp158.400",
-              "hi": "Rp178.200"
+              "tk": "x",
+              "k": null,
+              "l": null,
+              "warn": "Per 14 Des tidak lagi dijual di tiket.com; cek Traveloka atau loket"
             },
             {
               "name": "Fun Tech Plaza saja",
               "price": null,
               "normal": "Rp40.000",
               "tk": "Rp39.600",
-              "hi": "Rp39.600"
+              "k": "Rp39.600",
+              "l": "Rp39.600",
+              "main": false
             },
             {
               "name": "Museum Musik Dunia saja",
               "price": null,
               "normal": "Rp50.000",
               "tk": "Rp49.500",
-              "hi": "Rp49.500"
+              "k": "Rp49.500",
+              "l": "Rp49.500",
+              "main": false
             }
           ],
           "rules": [],
-          "tkUrl": "https://www.tiket.com/id-id/to-do/jatim-park-3",
-          "nataru": true
+          "tkUrl": "https://www.tiket.com/id-id/to-do/jatim-park-3"
         },
         {
           "place": "angkut",
@@ -3804,26 +3829,28 @@
               "price": "Rp108.900",
               "normal": "Rp110.000",
               "tk": "Rp108.900",
-              "hi": "Rp108.900"
+              "k": "Rp108.900",
+              "l": "Rp108.900"
             },
             {
               "name": "JP1 + Museum Angkut",
               "price": "Rp158.400",
               "normal": "Rp160.000",
               "tk": "Rp158.400",
-              "hi": "Rp158.400",
-              "inc": "Hari yang sama, mulai dari JP1 dulu"
+              "inc": "Hari yang sama, mulai dari JP1 dulu",
+              "k": "Rp158.400",
+              "l": "Rp158.400"
             },
             {
               "name": "JP1 + Museum Tubuh + Museum Angkut",
               "price": "Rp178.200",
               "normal": "Rp180.000",
               "tk": "Rp178.200",
-              "hi": "Rp178.200"
+              "k": "Rp178.200",
+              "l": "Rp178.200"
             }
           ],
-          "tkUrl": "https://www.tiket.com/id-id/to-do/museum-angkut",
-          "nataru": true
+          "tkUrl": "https://www.tiket.com/id-id/to-do/museum-angkut"
         },
         {
           "place": "bns",
@@ -3838,7 +3865,8 @@
               "inc": "Senin sampai Kamis kecuali libur nasional, gratis Maze of Horror dan Trick Art Gallery",
               "warn": "Wahana lain bayar terpisah",
               "tk": "Rp44.550",
-              "hi": "x"
+              "k": "Rp44.550",
+              "l": "x"
             },
             {
               "name": "Tiket masuk akhir pekan",
@@ -3847,7 +3875,8 @@
               "inc": "Jumat sampai Minggu dan libur nasional, gratis Maze of Horror dan Trick Art Gallery",
               "warn": "Wahana lain bayar terpisah",
               "tk": "x",
-              "hi": "Rp64.350"
+              "k": "x",
+              "l": "Rp64.350"
             },
             {
               "name": "Tiket masuk + wahana",
@@ -3856,7 +3885,8 @@
               "inc": "Sebagian besar wahana, misalnya Crazy Bike, Gravitron, Flying Swinger, Haunted House. Saat akhir pekan dan musim libur harganya naik",
               "warn": "Tidak termasuk Go Kart, Go Kart Tandem, Arena Ketangkasan",
               "tk": "Rp113.850",
-              "hi": "Rp123.750"
+              "k": "Rp113.850",
+              "l": "Rp123.750"
             }
           ],
           "rules": [
@@ -3864,8 +3894,7 @@
             "Halaman versi Indonesia menyebut tiket masuk berisi Lampion Garden, Maze of Horror, dan Stunt Show; versi Inggris menyebut Maze of Horror dan Trick Art Gallery.",
             "Aturan refund tidak tercantum."
           ],
-          "tkUrl": "https://www.tiket.com/id-id/to-do/batu-night-spectacular",
-          "nataru": true
+          "tkUrl": "https://www.tiket.com/id-id/to-do/batu-night-spectacular"
         },
         {
           "place": "baloga",
@@ -3879,7 +3908,8 @@
               "normal": "Rp50.000",
               "warn": "Bisa tidak termasuk wahana",
               "tk": "Rp49.500",
-              "hi": "x"
+              "k": "Rp49.500",
+              "l": "x"
             },
             {
               "name": "Batu Love Garden Pass",
@@ -3887,7 +3917,8 @@
               "normal": "Rp90.000",
               "inc": "Di tiket.com disebut Tiket Terusan",
               "tk": "Rp89.100",
-              "hi": "Rp89.100"
+              "k": "Rp89.100",
+              "l": "Rp89.100"
             },
             {
               "name": "Reguler + BNS",
@@ -3895,7 +3926,8 @@
               "normal": "Rp80.000",
               "inc": "Wajib ke Baloga dulu, tukar e-voucher jadi gelang di loket Baloga",
               "tk": "Rp79.200",
-              "hi": "x"
+              "k": "Rp79.200",
+              "l": "x"
             },
             {
               "name": "Pass + BNS",
@@ -3903,7 +3935,8 @@
               "normal": "Rp120.000",
               "inc": "Wajib ke Baloga dulu",
               "tk": "Rp118.800",
-              "hi": "Rp118.800"
+              "k": "Rp118.800",
+              "l": "Rp118.800"
             },
             {
               "name": "Reguler + Museum Angkut",
@@ -3911,7 +3944,8 @@
               "normal": "Rp140.000",
               "inc": "Wajib ke Baloga dulu",
               "tk": "Rp138.600",
-              "hi": "x"
+              "k": "Rp138.600",
+              "l": "x"
             },
             {
               "name": "Pass + Museum Angkut",
@@ -3919,14 +3953,14 @@
               "normal": "Rp165.000",
               "inc": "Wajib ke Baloga dulu",
               "tk": "Rp163.350",
-              "hi": "Rp163.350"
+              "k": "Rp163.350",
+              "l": "Rp163.350"
             }
           ],
           "rules": [
             "Traveloka punya 4 varian lain yang belum tercatat di sini."
           ],
-          "tkUrl": "https://www.tiket.com/id-id/to-do/batu-love-garden",
-          "nataru": true
+          "tkUrl": "https://www.tiket.com/id-id/to-do/batu-love-garden"
         },
         {
           "place": "ecoactive",
@@ -3939,15 +3973,26 @@
               "price": "Rp49.500",
               "normal": "Rp50.000",
               "tk": "Rp49.500",
-              "hi": "Rp79.200",
-              "inc": "Saat akhir pekan dan musim libur harganya Rp79.200"
+              "inc": "Saat akhir pekan dan musim libur harganya Rp79.200",
+              "k": "Rp49.500",
+              "l": "Rp79.200"
+            },
+            {
+              "name": "Tiket masuk promo",
+              "price": null,
+              "normal": null,
+              "tk": "Rp72.000",
+              "k": "Rp72.000",
+              "l": "Rp72.000",
+              "warn": "Label promo di tiket.com, dicek 14 Des; kuota bisa habis"
             },
             {
               "name": "Mega Science Center + Eco Active Park",
               "price": "Rp79.200",
               "normal": "Rp110.000",
               "tk": "Rp79.200",
-              "hi": "Rp79.200"
+              "k": "Rp79.200",
+              "l": "Rp79.200"
             },
             {
               "name": "Drive Thru + Museum Satwa + Eco Active",
@@ -3956,7 +4001,8 @@
               "inc": "Hari biasa",
               "warn": "Tidak termasuk Batu Secret Zoo",
               "tk": "Rp108.900",
-              "hi": "x"
+              "k": "Rp108.900",
+              "l": "x"
             },
             {
               "name": "Drive Thru + Eco Active + Mega Science Center",
@@ -3964,7 +4010,8 @@
               "normal": "Rp110.000",
               "inc": "Hari biasa",
               "tk": "Rp108.900",
-              "hi": "x"
+              "k": "Rp108.900",
+              "l": "x"
             },
             {
               "name": "Jatim Park 1 + Eco Active Park",
@@ -3972,7 +4019,8 @@
               "normal": "Rp120.000",
               "inc": "Harus di hari yang sama",
               "tk": "Rp118.800",
-              "hi": "Rp118.800"
+              "k": "Rp118.800",
+              "l": "Rp118.800"
             },
             {
               "name": "Jatim Park 2 + Eco Active Park",
@@ -3980,22 +4028,23 @@
               "normal": "Rp175.000",
               "inc": "Beli dari halaman JP2; halaman Eco Active Park menjual versi akhir pekan Rp198.000",
               "tk": "Rp173.250",
-              "hi": "Rp173.250"
+              "k": "Rp173.250",
+              "l": "Rp173.250"
             },
             {
               "name": "Jatim Park 2 + Eco Active Park, 2 hari",
               "price": "Rp227.700",
               "normal": "Rp230.000",
               "tk": "Rp227.700",
-              "hi": "Rp227.700"
+              "k": "Rp227.700",
+              "l": "Rp227.700"
             }
           ],
           "rules": [
             "Bawa baju renang dan baju ganti untuk outbound air.",
             "Traveloka punya 5 varian lain yang belum tercatat di sini."
           ],
-          "tkUrl": "https://www.tiket.com/id-id/to-do/eco-green-park-jawa-timur",
-          "nataru": true
+          "tkUrl": "https://www.tiket.com/id-id/to-do/eco-green-park-jawa-timur"
         },
         {
           "place": "bep",
@@ -4010,7 +4059,8 @@
               "inc": "Ditukar kupon di loket, kekurangan dibayar di lokasi",
               "warn": "Sisa nilai yang tidak terpakai hangus",
               "tk": "Rp24.750",
-              "hi": "Rp24.750"
+              "k": "Rp24.750",
+              "l": "Rp24.750"
             },
             {
               "name": "Batu Ekonomis Park Pass",
@@ -4018,7 +4068,8 @@
               "normal": "Rp50.000",
               "inc": "Wahana antara lain Rumah Hantu, Croco Train, Bumper Car, Flying Fox, kolam renang, outbound, Rainbow Slide, Fun Jeep",
               "tk": "Rp49.500",
-              "hi": "Rp49.500"
+              "k": "Rp49.500",
+              "l": "Rp49.500"
             }
           ],
           "rules": [
@@ -4026,38 +4077,39 @@
             "Tidak bisa refund atau ganti jadwal.",
             "Dilarang bawa makanan, minuman, dan hewan peliharaan."
           ],
-          "tkUrl": "https://www.tiket.com/id-id/to-do/batu-ekonomis-park",
-          "nataru": true
+          "tkUrl": "https://www.tiket.com/id-id/to-do/batu-ekonomis-park"
         },
         {
           "place": "drivethru",
           "name": "Drive Thru Park (Jatim Park 2)",
           "url": null,
           "tkUrl": "https://www.tiket.com/id-id/to-do/drive-thru-park",
-          "nataru": true,
           "items": [
             {
               "name": "Drive Thru Park saja",
               "price": null,
               "normal": "Rp100.000",
               "tk": "Rp99.000",
-              "hi": "Rp99.000",
-              "inc": "Safari naik kendaraan; hanya di tiket.com"
+              "inc": "Safari naik kendaraan; hanya di tiket.com",
+              "k": "Rp99.000",
+              "l": "Rp99.000"
             },
             {
               "name": "JP2 + Drive Thru Park, 2 hari",
               "price": "Rp227.700",
               "normal": "Rp230.000",
               "tk": "Rp227.700",
-              "hi": "Rp227.700"
+              "k": "Rp227.700",
+              "l": "Rp227.700"
             },
             {
               "name": "Drive Thru + Museum Satwa + Eco Active, hari kerja",
               "price": "Rp108.900",
               "normal": "Rp110.000",
               "tk": "Rp108.900",
-              "hi": "x",
-              "warn": "Tidak termasuk Batu Secret Zoo"
+              "warn": "Tidak termasuk Batu Secret Zoo",
+              "k": "Rp108.900",
+              "l": "x"
             }
           ],
           "rules": [
@@ -4069,15 +4121,15 @@
           "name": "Mikutopia (Batu)",
           "url": null,
           "tkUrl": "https://www.tiket.com/id-id/to-do/mikutopia",
-          "nataru": true,
           "items": [
             {
               "name": "Tiket terusan akhir pekan",
               "price": null,
               "normal": null,
               "tk": "x",
-              "hi": "Rp94.031",
-              "inc": "Muncul untuk 31 Des; untuk 4 Jan tidak ada tiket yang dijual"
+              "inc": "Muncul untuk 31 Des; untuk 4 Jan tidak ada tiket yang dijual",
+              "k": "x",
+              "l": "Rp94.031"
             }
           ],
           "rules": [
@@ -4094,20 +4146,26 @@
               "name": "Tiket masuk",
               "price": "Rp50.000",
               "inc": "Taman bunga dan kolam renang",
-              "warn": "Tidak termasuk wahana dan parkir"
+              "warn": "Tidak termasuk wahana dan parkir",
+              "k": "Rp50.000",
+              "l": null
             },
             {
               "name": "Tiket terusan",
               "price": "Rp80.000",
               "inc": "Masing-masing sekali main: Dino Ranch, Bioskop 4D, Bianglala, Garden Tram, Sky Bike, Paddle Boat, Mini Bumper Car, Dino Ride, Tagada Disco, waterpark, kolam renang",
               "warn": "Tidak termasuk parkir; wahana tutup saat cuaca buruk",
-              "hi": "Rp80.000"
+              "k": "Rp80.000",
+              "l": "Rp80.000"
             },
             {
               "name": "Paket berempat, tiket masuk",
               "price": "Rp188.000",
               "normal": "Rp200.000",
-              "inc": "Tiket masuk untuk 4 orang"
+              "inc": "Tiket masuk untuk 4 orang",
+              "k": "Rp188.000",
+              "l": null,
+              "main": false
             }
           ],
           "rules": [
@@ -4116,9 +4174,9 @@
             "Tidak bisa refund atau ganti jadwal.",
             "Dilarang bawa makanan, minuman, dan hewan."
           ],
-          "nataru": true,
-          "hiSrc": "detikJatim",
-          "nataruNote": "detikJatim (9 Jul 2026): paket wahana Rp80.000 berlaku sama di hari biasa, akhir pekan, dan musim ramai. Untuk tiket masuk dan paket berempat, sumber tidak menyebut harga libur."
+          "cal": "umum",
+          "src": "detikJatim",
+          "dateNote": "detikJatim (9 Jul 2026): paket wahana Rp80.000 berlaku sama di hari biasa, akhir pekan, dan musim ramai. Untuk tiket masuk dan paket berempat, sumber tidak menyebut harga libur."
         },
         {
           "place": "songgoriti",
@@ -4129,23 +4187,23 @@
             {
               "name": "Tiket masuk hari kerja",
               "price": "Rp40.000",
-              "hi": "Rp40.000",
-              "hiWhen": "Kamis 31 Des, Senin 4 Jan, Selasa 5 Jan"
+              "k": "Rp40.000",
+              "l": "x"
             },
             {
               "name": "Tiket masuk akhir pekan",
               "price": "Rp50.000",
-              "hi": "Rp50.000",
-              "hiWhen": "Jumat 1 Jan sampai Minggu 3 Jan"
+              "k": "x",
+              "l": "Rp50.000"
             }
           ],
           "rules": [
             "Traveloka menandainya bisa refund dan ganti jadwal.",
             "Isi tiket dan aturan anak tidak tercantum."
           ],
-          "nataru": true,
-          "hiSrc": "Disway",
-          "nataruNote": "Disway (18 Sep 2026): Senin sampai Kamis Rp40.000, Jumat sampai Minggu Rp50.000, anak 0 sampai 3 tahun gratis. Tarif khusus libur nasional tidak disebut, jadi 31 Des bisa saja ikut harga akhir pekan."
+          "cal": "umum",
+          "src": "Disway",
+          "dateNote": "Disway (18 Sep 2026): Senin sampai Kamis Rp40.000, Jumat sampai Minggu Rp50.000, anak 0 sampai 3 tahun gratis. Jumat 25 Des dan 1 Jan ikut harga Rp50.000; tarif khusus 31 Des tidak disebut."
         },
         {
           "place": "kusuma",
@@ -4156,20 +4214,25 @@
             {
               "name": "Tiket masuk waterpark",
               "price": "Rp25.000",
-              "inc": "Waterpark dan Kleine Holland"
+              "inc": "Waterpark dan Kleine Holland",
+              "k": "Rp25.000",
+              "l": null
             },
             {
               "name": "Entry Pass",
               "price": "Rp50.000",
               "inc": "Waterpark, Kleine Holland, petik buah sesuai musim (jambu, jeruk, atau buah naga), memberi makan hewan, shuttle dalam area",
-              "warn": "Tidak termasuk makan dan minum"
+              "warn": "Tidak termasuk makan dan minum",
+              "k": "Rp50.000",
+              "l": null
             }
           ],
           "rules": [
             "Anak di bawah 3 tahun gratis, di bawah 5 tahun wajib didampingi.",
             "Tidak bisa refund, ganti jadwal, atau masuk ulang."
           ],
-          "nataruNote": "Harga khusus Nataru belum ditemukan di berita atau akun resmi. Cek ulang di loket atau Traveloka sebelum berangkat."
+          "cal": "umum",
+          "dateNote": "Harga khusus Nataru belum ditemukan di berita atau akun resmi. Cek ulang di loket atau Traveloka sebelum berangkat."
         },
         {
           "place": "klubbunga",
@@ -4179,17 +4242,22 @@
           "items": [
             {
               "name": "Tiket reguler",
-              "price": "Rp40.000"
+              "price": "Rp40.000",
+              "k": "Rp40.000",
+              "l": null
             },
             {
               "name": "Tiket all-access",
-              "price": "Rp120.000"
+              "price": "Rp120.000",
+              "k": "Rp120.000",
+              "l": null
             }
           ],
           "rules": [
             "Isi paket dan aturan tidak tercantum di halaman."
           ],
-          "nataruNote": "Ulasan April 2026 menyebut reguler Rp40.000 dan terusan Rp120.000 tanpa beda harga akhir pekan. Harga khusus Nataru belum ditemukan."
+          "cal": "umum",
+          "dateNote": "Ulasan April 2026 menyebut reguler Rp40.000 dan terusan Rp120.000 tanpa beda harga akhir pekan. Harga khusus Nataru belum ditemukan."
         },
         {
           "place": "sengkaling",
@@ -4201,24 +4269,24 @@
               "name": "Tiket masuk hari kerja",
               "price": "Rp30.000",
               "inc": "Senin sampai Jumat kecuali libur nasional",
-              "hi": "Rp30.000",
-              "hiWhen": "Kamis 31 Des (bukan libur nasional), Senin 4 Jan, Selasa 5 Jan"
+              "k": "Rp30.000",
+              "l": "x"
             },
             {
               "name": "Tiket masuk akhir pekan dan libur",
               "price": "Rp35.000",
               "inc": "Sabtu, Minggu, dan libur nasional",
-              "hi": "Rp35.000",
-              "hiWhen": "1 Jan (tanggal merah), 2 dan 3 Jan (akhir pekan)"
+              "k": "x",
+              "l": "Rp35.000"
             }
           ],
           "rules": [
             "Jam buka hari Minggu tidak tercantum.",
             "Traveloka menandainya bisa refund."
           ],
-          "nataru": true,
-          "hiSrc": "harga 2025",
-          "nataruNote": "Daftar harga Maret 2025: hari biasa Rp30.000, akhir pekan Rp35.000, terusan Rp65.000. Belum ada pengumuman harga Nataru 2026, dan Sengkaling kini dikelola UMM, jadi harga bisa berubah."
+          "cal": "umum",
+          "src": "harga 2025",
+          "dateNote": "Daftar harga Maret 2025: hari biasa Rp30.000, akhir pekan Rp35.000, terusan Rp65.000. Belum ada pengumuman harga Nataru 2026, dan Sengkaling kini dikelola UMM, jadi harga bisa berubah."
         }
       ],
       "rules": [
@@ -4262,10 +4330,54 @@
           "a": "Varian 2 hari JP2 Rp227.700, harganya sama di hari biasa dan Nataru"
         }
       ],
-      "season": {
-        "hari": "Hari biasa",
-        "nataru": "Libur Nataru",
-        "note": "Dicek di tiket.com tanggal 13 Des (tempat yang tidak dijual di tiket.com memakai berita dan ulasan terbaru, sumbernya tertulis di tiap tempat) untuk 31 Des sampai 5 Jan. Hanya Senin 4 Jan yang dihitung hari biasa; 31 Des, 1 sampai 3 Jan, dan Selasa 5 Jan memakai harga akhir pekan atau musim libur, dan tiket hari kerja tidak dijual."
+      "dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30",
+        "2026-12-31",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05"
+      ],
+      "cal": {
+        "tk": {
+          "2026-12-25": "l",
+          "2026-12-26": "l",
+          "2026-12-27": "l",
+          "2026-12-28": "l",
+          "2026-12-29": "l",
+          "2026-12-30": "l",
+          "2026-12-31": "l",
+          "2027-01-01": "l",
+          "2027-01-02": "l",
+          "2027-01-03": "l",
+          "2027-01-04": "k",
+          "2027-01-05": "l"
+        },
+        "umum": {
+          "2026-12-25": "l",
+          "2026-12-26": "l",
+          "2026-12-27": "l",
+          "2026-12-28": "k",
+          "2026-12-29": "k",
+          "2026-12-30": "k",
+          "2026-12-31": "k",
+          "2027-01-01": "l",
+          "2027-01-02": "l",
+          "2027-01-03": "l",
+          "2027-01-04": "k",
+          "2027-01-05": "k"
+        }
+      },
+      "pax": 2,
+      "calNote": {
+        "tk": "tiket.com (dicek 13 dan 14 Des): 25 Des sampai 3 Jan dan 5 Jan memakai harga libur; hanya Senin 4 Jan harga hari kerja.",
+        "umum": "Harga hari kerja Senin sampai Jumat, harga libur Sabtu, Minggu, 25 Des, dan 1 Jan."
       }
     }
   }

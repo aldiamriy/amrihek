@@ -421,19 +421,23 @@ function planState() {
 function setPlan(kind, val) {
   if (kind === 'tixpick') return pickTix(val, false);
   if (kind === 'tix') return pickTix(val, true);
-  if (kind === 'tixseason') {
-    try { localStorage.setItem(TIX_SEASON, JSON.stringify(val)); } catch {}
-    renderTix();
-    renderPlan();
-    return $(`[data-plan="tixseason"][data-val="${val}"]`, $('#tixBox'))?.focus({ preventScroll: true });
-  }
   const s = planState();
+  // Tanggal tiket dan jumlah orang dipakai juga oleh perencana, jadi keduanya digambar ulang dan fokus dikembalikan ke tombolnya.
+  if (kind === 'tixday' || kind === 'pax') {
+    if (kind === 'tixday') { s.day = val; try { localStorage.setItem(PLAN_KEY, JSON.stringify(s)); } catch {} }
+    else try { localStorage.setItem(PAX_KEY, JSON.stringify(Math.min(20, Math.max(1, tixPax() + Number(val))))); } catch {}
+    renderPlan();
+    renderTix();
+    const again = $(`#tixBox [data-plan="${kind}"][data-val="${val}"]`);
+    return (again && !again.disabled ? again : $('#tixBox .tix__count'))?.focus({ preventScroll: true });
+  }
   if (kind === 'day') s.day = s.day === val ? null : val;
   if (kind === 'from') s.from = s.from === val ? null : val;
   if (kind === 'place') s.places = s.places.includes(val) ? s.places.filter((x) => x !== val) : [...s.places, val];
   if (kind === 'reset') { s.day = null; s.from = null; s.places = []; }
   try { localStorage.setItem(PLAN_KEY, JSON.stringify(s)); } catch {}
   renderPlan(kind === 'reset' ? null : `[data-plan="${kind}"][data-val="${val}"]`);
+  if (kind === 'day' || kind === 'reset') renderTix();
 }
 function renderPlan(refocus) {
   const box = $('#planBox');
@@ -451,10 +455,35 @@ function renderPlan(refocus) {
   if (day) out.push(`<div class="plan__card plan__card--${esc(day.level)}">
       <p class="plan__head"><span class="tips__lvl">${esc(TIPS_LVL[day.level])}</span> ${esc(dayLabel(day.date))} (perkiraan)</p>
       <p>${esc(pl.advice[day.level])}</p>
-      <p class="plan__like">Mirip ${esc(day.like)}</p></div>`);
+      <p class="plan__like">${/^Tidak ada data/.test(day.like) ? '' : 'Mirip '}${esc(day.like)}</p></div>`);
   if (from) out.push(`<div class="plan__card"><p class="plan__head">Rute dari ${esc(from.label)}</p><p>${esc(from.text)}</p></div>`);
   if (picked.length) out.push(`<div class="plan__card"><p class="plan__head">Tempat pilihan Anda</p><ul class="plan__places">${picked.map((p) => `
       <li><b>${esc(p.name)}</b>${p.when ? ` <span class="plan__when">${esc(p.when)}</span>` : ''}<span class="tips__tip">${esc(p.tip)}</span>${tixFrom(p.id)}</li>`).join('')}</ul></div>`);
+  // Total tiket masuk termurah untuk tempat pilihan di tanggal pilihan. Hanya angka yang pasti dijumlah;
+  // tempat tanpa harga pasti disebut terpisah supaya total tidak terlihat lengkap padahal belum.
+  if (day && picked.length && t.tickets?.dates?.includes(day.date)) {
+    const pax = tixPax();
+    const rows = picked.map((p) => {
+      const g = tixGroup(p.id);
+      const it = g && tixCheapest(g, day.date);
+      return { p, it, n: it ? rpNum(tixVal(g, it, day.date)) : null };
+    });
+    const known = rows.filter((r) => r.n);
+    const sum = known.reduce((a, r) => a + r.n * pax, 0);
+    const rest = rows.filter((r) => !r.n).map((r) => r.p.name);
+    // Varian yang harganya belum pasti tapi biasanya lebih murah (contoh tiket masuk Selecta) disebut, supaya total tidak dikira mentok.
+    const maybe = rows.flatMap((r) => {
+      const g = tixGroup(r.p.id);
+      if (!g || !r.n) return [];
+      const alt = g.items.filter((it) => it.main !== false && tixVal(g, it, day.date) == null && tixBase(it) < r.n);
+      return alt.length ? [`${r.p.name} ${alt[0].name.toLowerCase()} biasanya ${fmtRp(tixBase(alt[0]))}`] : [];
+    });
+    if (known.length) out.push(`<div class="plan__card"><p class="plan__head">Tiket masuk termurah, ${pax} orang, ${esc(dayLabel(day.date))}</p>
+      <ul class="plan__sum">${known.map((r) => `<li><span>${esc(r.p.name)}: ${esc(r.it.name)}</span><b>${esc(fmtRp(r.n * pax))}</b></li>`).join('')}</ul>
+      <p class="plan__total"><span>Total</span><b>${esc(fmtRp(sum))}</b></p>
+      ${maybe.length ? `<p class="plan__hint">Bisa lebih murah, harga tanggal ini belum pasti: ${esc(maybe.join('; '))}.</p>` : ''}
+      ${rest.length ? `<p class="plan__hint">Belum dihitung (harga belum pasti atau tiket di loket/tur): ${esc(rest.join(', '))}.</p>` : ''}</div>`);
+  }
   if (out.length) out.push('<p class="plan__park"><b>Parkir:</b> minta karcis resmi; jukir tanpa rompi tidak resmi dan tanpa karcis jangan bayar.</p>');
   box.innerHTML = `
     <fieldset class="plan__q"><legend>1. Kapan ke Batu?</legend>
@@ -477,59 +506,65 @@ function renderPlan(refocus) {
 }
 
 // Pemilih tiket: satu tempat wisata tampil penuh (isi paket, aturan, peringatan) supaya tidak perlu membuka aplikasi tiket.
-// Dua musim: hari biasa (harga Traveloka dan tiket.com) atau libur Nataru (harga tiket.com per tanggal libur; "x" berarti tidak dijual).
+// Harga mengikuti tanggal yang dipilih (25 Des sampai 5 Jan): tiap tanggal punya jenis hari "k" (hari kerja) atau "l" (libur),
+// dan tiap varian punya harga k dan l. "x" = tidak dijual, kosong = belum pasti. Tanggal dipakai bersama dengan perencana.
 const TIX_KEY = 'amrihek.tiketBatu';
-const TIX_SEASON = 'amrihek.tiketMusim';
+const PAX_KEY = 'amrihek.jumlahOrang';
 const rpNum = (v) => (v && v !== 'x' ? Number(String(v).replace(/\D/g, '')) || Infinity : Infinity);
-function tixGroup(place) { return state.data?.tips?.tickets?.groups?.find((g) => g.place === place); }
-function tixSeason() { return read(TIX_SEASON, 'hari') === 'nataru' ? 'nataru' : 'hari'; }
-// Harga termurah satu varian pada musim terpilih (Infinity bila tidak dijual).
-// Mode Nataru: "x" = tidak dijual, harga = sudah dicek, kosong = belum pasti (pakai harga hari biasa, ditandai di baris).
-const tixBase = (it) => Math.min(rpNum(it.price), rpNum(it.tk));
-function tixPrice(g, it, season) {
-  if (season === 'nataru' && g.nataru) return it.hi ? rpNum(it.hi) : tixBase(it);
-  return tixBase(it);
-}
 const fmtRp = (n) => 'Rp' + n.toLocaleString('id-ID');
+function tixGroup(place) { return state.data?.tips?.tickets?.groups?.find((g) => g.place === place); }
+// Tanggal tiket = tanggal perencana bila ada di jendela tanggal, selain itu tanggal pertama, supaya harga selalu untuk satu hari nyata.
+function tixDay() {
+  const tk = state.data?.tips?.tickets;
+  const day = planState().day;
+  return tk?.dates?.includes(day) ? day : tk?.dates?.[0];
+}
+function tixPax() { const n = Number(read(PAX_KEY, 0)); return n >= 1 && n <= 20 ? n : state.data?.tips?.tickets?.pax || 2; }
+function tixKind(g, day) { return state.data?.tips?.tickets?.cal?.[g.cal || 'tk']?.[day] || 'k'; }
+// Harga satu varian di tanggal itu: angka, 'x' (tidak dijual), atau null (belum pasti).
+function tixVal(g, it, day) { const v = tixKind(g, day) === 'l' ? it.l : it.k; return v ?? null; }
+const tixBase = (it) => Math.min(rpNum(it.price), rpNum(it.tk), rpNum(it.k));
+// Tiket masuk termurah yang pasti dijual di tanggal itu; varian samping (main:false) tidak dihitung.
+function tixCheapest(g, day) {
+  const sold = g.items.filter((it) => it.main !== false && rpNum(tixVal(g, it, day)) < Infinity);
+  return sold.length ? sold.reduce((m, it) => (rpNum(tixVal(g, it, day)) < rpNum(tixVal(g, m, day)) ? it : m)) : null;
+}
+const dayShort = (iso) => fmtPlanDay.format(new Date(iso + 'T00:00:00'));
 function tixFrom(place) {
   const g = tixGroup(place);
   if (!g) return '';
-  const season = tixSeason();
-  // "saat Nataru" hanya ditulis bila angkanya memang harga libur yang sudah dicek, bukan tebakan dari harga hari biasa.
-  const cheapest = g.items.reduce((m, it) => (tixPrice(g, it, season) < tixPrice(g, m, season) ? it : m));
-  const min = tixPrice(g, cheapest, season);
-  if (!Number.isFinite(min)) return '';
-  const sure = season === 'nataru' && g.nataru && cheapest.hi && cheapest.hi !== 'x';
-  return `<button type="button" class="plan__tixlink" data-plan="tix" data-val="${esc(place)}">Tiket mulai ${esc(fmtRp(min))}${sure ? ' saat Nataru' : ''}, lihat ${g.items.length} varian</button>`;
+  const day = tixDay();
+  const it = tixCheapest(g, day);
+  const pax = tixPax();
+  const label = it
+    ? `Masuk mulai ${fmtRp(rpNum(tixVal(g, it, day)))}/orang, ${pax} orang ${fmtRp(rpNum(tixVal(g, it, day)) * pax)}`
+    : 'Harga tanggal ini belum pasti';
+  return `<button type="button" class="plan__tixlink" data-plan="tix" data-val="${esc(place)}">${esc(label)}, lihat ${g.items.length} varian</button>`;
 }
-function tixItemHTML(g, it, season, best) {
-  const line = (src, v) => `<span class="tix__src">${esc(src)}</span> ${v === 'x' ? '<span class="tix__na">tidak dijual</span>' : esc(v)}`;
-  let price = '';
-  let na = false;
+function tixItemHTML(g, it, day, pax, best) {
+  const v = tixVal(g, it, day);
+  const src = `<span class="tix__src">${esc(g.src || 'tiket.com')}</span>`;
+  const na = v === 'x';
+  let price;
   let note = '';
-  if (season === 'nataru' && g.nataru) {
+  if (na) {
+    price = '<span class="tix__na">Tidak dijual</span>';
+    const other = tixKind(g, day) === 'l' ? it.k : it.l;
+    if (rpNum(other) < Infinity) note = `<span class="tix__up">Hanya dijual di ${tixKind(g, day) === 'l' ? 'hari kerja' : 'hari libur'}</span>`;
+  } else if (v == null) {
+    // Sumber tidak menyebut harga tanggal ini: tampilkan harga biasa sebagai patokan, jangan pura-pura sudah dicek.
     const base = tixBase(it);
-    if (!it.hi) {
-      // Sumber libur tidak menyebut varian ini: tampilkan harga hari biasa, jangan pura-pura sudah dicek.
-      price = line('hari biasa', fmtRp(base));
-      note = '<span class="tix__up">Harga libur belum pasti, siapkan lebih</span>';
-    } else {
-      na = it.hi === 'x';
-      price = na ? '<span class="tix__na">Tidak dijual</span>' : line(g.hiSrc || 'tiket.com', it.hi);
-      if (!na && rpNum(it.hi) > base && Number.isFinite(base)) note = `<span class="tix__up">Naik dari ${esc(fmtRp(base))} di hari biasa</span>`;
-      if (na) note = '<span class="tix__warn">Tidak dijual 31 Des, 1 sampai 3 Jan, dan 5 Jan. Senin 4 Jan masih bisa.</span>';
-      if (!na && it.hiWhen) note += `<span class="tix__up">Berlaku ${esc(it.hiWhen)}</span>`;
-    }
-    if (best) note = '<span class="tix__best">Paling murah yang masih dijual</span>' + note;
+    price = Number.isFinite(base) ? `<span class="tix__src">harga biasa</span> ${esc(fmtRp(base))}` : '<span class="tix__na">Belum ada harga</span>';
+    note = '<span class="tix__up">Harga tanggal ini belum pasti, siapkan lebih</span>';
   } else {
-    const rows = [];
-    if (it.price) rows.push(line('Traveloka', it.price));
-    if (it.tk) rows.push(line('tiket.com', it.tk));
-    na = !rows.length || (it.price == null && it.tk === 'x');
-    price = rows.join('<br>') + (it.normal ? ` <s>${esc(it.normal)}</s>` : '');
-    if (it.tk === 'x' && !it.price) note = '<span class="tix__warn">Hanya dijual di akhir pekan dan musim libur</span>';
-    if (season === 'nataru' && !g.nataru) note = '<span class="tix__up">Harga Nataru belum ditemukan, ini harga hari biasa</span>';
+    const n = rpNum(v);
+    // Harga normal dicoret hanya bila memang lebih mahal; harga normal hari kerja di samping harga libur yang lebih tinggi akan menyesatkan.
+    price = `${src} ${esc(v)}${rpNum(it.normal) > n && rpNum(it.normal) < Infinity ? ` <s>${esc(it.normal)}</s>` : ''}`;
+    if (pax > 1) note = `<span class="tix__pax">${pax} orang ${esc(fmtRp(n * pax))}</span>`;
+    const kv = rpNum(it.k);
+    if (tixKind(g, day) === 'l' && kv < n) note += `<span class="tix__up">Naik dari ${esc(fmtRp(kv))} di hari kerja</span>`;
   }
+  if (best) note = '<span class="tix__best">Paling murah tanggal ini</span>' + note;
   return `<li class="tix__item${na ? ' tix__item--na' : ''}">
     <span class="tix__name">${esc(it.name)}</span>
     <span class="tix__price">${price}</span>
@@ -543,37 +578,44 @@ function renderTix(scroll) {
   const tk = state.data?.tips?.tickets;
   if (!box || !tk) return;
   const g = tk.groups.find((x) => x.place === read(TIX_KEY, null)) || tk.groups[0];
-  const season = tk.season ? tixSeason() : 'hari';
-  // Saat Nataru varian yang tidak dijual turun ke bawah (urutan lain tetap), dan varian termurah yang sudah pasti harganya ditandai,
-  // supaya pembaca langsung tahu apa yang masih bisa dibeli tanpa membaca semua baris.
-  const nat = season === 'nataru' && g.nataru;
-  const items = nat ? [...g.items].sort((a, b) => (a.hi === 'x') - (b.hi === 'x')) : g.items;
-  const sold = nat ? items.filter((it) => it.hi && it.hi !== 'x') : [];
-  // Tidak ditandai bila harga dibagi per tanggal (hiWhen): hari kerja dan akhir pekan bukan pilihan yang bisa ditukar.
-  const cheap = sold.length > 1 && !sold.some((it) => it.hiWhen) ? sold.reduce((m, it) => (rpNum(it.hi) < rpNum(m.hi) ? it : m)) : null;
-  const gone = nat ? g.items.filter((it) => it.hi === 'x').length : 0;
+  const day = tixDay();
+  const pax = tixPax();
+  // Yang tidak dijual turun ke bawah (urutan lain tetap) dan termurah ditandai, supaya yang bisa dibeli terbaca lebih dulu.
+  const items = [...g.items].sort((a, b) => (tixVal(g, a, day) === 'x') - (tixVal(g, b, day) === 'x'));
+  const sold = items.filter((it) => rpNum(tixVal(g, it, day)) < Infinity);
+  const cheap = sold.length > 1 ? sold.reduce((m, it) => (rpNum(tixVal(g, it, day)) < rpNum(tixVal(g, m, day)) ? it : m)) : null;
+  const gone = items.length - items.filter((it) => tixVal(g, it, day) !== 'x').length;
+  const kind = tixKind(g, day);
   box.innerHTML = `<h3 class="stay__city" id="tixTitle">${esc(tk.title)}</h3>
     <p class="plan__hint">${esc(tk.note)}</p>
-    ${tk.season ? `<div class="plan__opts" role="radiogroup" aria-label="Musim harga">${['hari', 'nataru'].map((k) =>
-      `<button type="button" class="plan__opt" role="radio" aria-checked="${season === k}" data-plan="tixseason" data-val="${k}">${esc(tk.season[k])}</button>`).join('')}</div>
-    ${season === 'nataru' ? `<p class="tix__season">${esc(tk.season.note)}</p>` : ''}` : ''}
+    ${tk.dates?.length ? `<div class="plan__dates tix__dates" role="radiogroup" aria-label="Tanggal tiket">${tk.dates.map((iso) => {
+      const [wd, rest] = dayShort(iso).split(', ');
+      return `<button type="button" class="plan__date" role="radio" aria-checked="${iso === day}" data-plan="tixday" data-val="${iso}"><span class="plan__wd">${esc(wd)}</span><span class="plan__dn">${esc(rest || '')}</span></button>`;
+    }).join('')}</div>` : ''}
+    <div class="tix__pax-row">
+      <span id="paxLbl">Jumlah orang</span>
+      <button type="button" class="tix__step" data-plan="pax" data-val="-1" aria-label="Kurangi orang" ${pax <= 1 ? 'disabled' : ''}>&minus;</button>
+      <output class="tix__count" aria-labelledby="paxLbl" aria-live="polite">${pax}</output>
+      <button type="button" class="tix__step" data-plan="pax" data-val="1" aria-label="Tambah orang" ${pax >= 20 ? 'disabled' : ''}>+</button>
+    </div>
     <div class="plan__opts tix__places" role="radiogroup" aria-label="Tempat wisata">${tk.groups.map((x) =>
       `<button type="button" class="plan__opt" role="radio" aria-checked="${x === g}" data-plan="tixpick" data-val="${esc(x.place)}">${esc(x.name)}</button>`).join('')}</div>
     <div class="tix__panel">
       <p class="plan__head">${esc(g.name)}${g.hours ? ` <span class="plan__hint">Jam buka ${esc(g.hours)}</span>` : ''}</p>
-      ${season === 'nataru' && g.nataruNote ? `<p class="tix__season">${esc(g.nataruNote)}</p>` : ''}
-      ${gone ? `<p class="plan__hint">${g.items.length - gone} dari ${g.items.length} varian masih dijual saat Nataru.</p>` : ''}
-      <ul class="tix__list">${items.map((it) => tixItemHTML(g, it, season, it === cheap)).join('')}</ul>
+      <p class="tix__season"><b>${esc(dayShort(day))}: harga ${kind === 'l' ? 'libur' : 'hari kerja'}.</b> ${esc(g.dateNote || tk.calNote?.[g.cal || 'tk'] || '')}</p>
+      ${gone ? `<p class="plan__hint">${items.length - gone} dari ${items.length} varian dijual tanggal ini.</p>` : ''}
+      <ul class="tix__list">${items.map((it) => tixItemHTML(g, it, day, pax, it === cheap)).join('')}</ul>
       ${g.rules?.length ? `<ul class="tix__rules">${g.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
       <div class="tix__links">
         ${g.url ? `<a class="btn btn--ghost btn--sm" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">Buka di Traveloka</a>` : ''}
-        ${g.tkUrl ? `<a class="btn btn--ghost btn--sm" href="${esc(g.tkUrl)}" target="_blank" rel="noopener noreferrer">Buka di tiket.com</a>` : ''}
+        ${g.tkUrl ? `<a class="btn btn--ghost btn--sm" href="${esc(g.tkUrl)}?date=${esc(day)}" target="_blank" rel="noopener noreferrer">Buka di tiket.com (${esc(dayShort(day))})</a>` : ''}
       </div>
     </div>
     ${tk.picks?.length ? `<details class="tips__more"><summary>Bingung pilih? (${tk.picks.length})</summary><ul class="tix__rules">${tk.picks.map((x) => `<li><b>${esc(x.q)}:</b> ${esc(x.a)}</li>`).join('')}</ul></details>` : ''}
     ${tk.rules?.length ? `<details class="tips__more"><summary>Aturan tiket yang berlaku umum (${tk.rules.length})</summary><ul class="tix__rules">${tk.rules.map((r) => `<li>${esc(r)}</li>`).join('')}</ul></details>` : ''}`;
-  // Baris tempat wisata digeser ke samping; pilihan aktif selalu dibawa ke tengah.
+  // Baris tanggal dan tempat bisa digeser ke samping; pilihan aktif selalu dibawa ke dalam pandangan.
   $('.tix__places [aria-checked="true"]', box)?.scrollIntoView({ block: 'nearest', inline: 'center' });
+  $('.tix__dates [aria-checked="true"]', box)?.scrollIntoView({ block: 'nearest', inline: 'center' });
   if (scroll) box.scrollIntoView({ block: 'start', behavior: 'smooth' });
 }
 function pickTix(place, scroll) {
