@@ -4597,6 +4597,50 @@
           }
         }
       ]
+    },
+    "buy": {
+      "title": "Kapan beli tiket supaya murah",
+      "note": "Ringkasan riset 14 Des 2026. Harga tiket tidak berubah menurut jam; yang berjam hanya flash sale dengan kuota.",
+      "items": [
+        {
+          "head": "Beli sekarang, kunci tanggalnya",
+          "text": "Jatim Park Group memasang harga akhir pekan untuk semua tempatnya 21 Des sampai 3 Jan (Radar Batu, 13 Des 2026), dan tiket.com juga memasang harga libur di 5 Jan. Harga tidak akan turun mendekati hari H, sedangkan stok per tanggal bisa habis."
+        },
+        {
+          "head": "Paling hemat: Senin 4 Jan",
+          "text": "Satu-satunya tanggal di 25 Des sampai 5 Jan dengan harga hari kerja di tiket.com. Contoh JP2 saja Rp148.500, padahal di tanggal libur hanya ada paket JP2 + Eco Active Rp173.250."
+        },
+        {
+          "head": "tiket.com sedikit lebih murah dari situs resmi",
+          "text": "Dicek 14 Des: JP2 + Eco Active Rp173.250 di tiket.com, sedangkan ticket.jtp.id menjual Rp175.000 (hari kerja) dan Rp200.000 (akhir pekan). Saat libur, beli paket itu dari halaman JP2 di tiket.com, bukan dari halaman Eco Active (Rp198.000)."
+        },
+        {
+          "head": "Kalau mau coba flash sale",
+          "text": "Belum ada jadwal flash sale untuk 15 Des sampai 5 Jan. Pola sebelumnya: Traveloka Xperience jam 10.00 sampai 11.00 WIB saat EPIC Sale, tiket.com To Do jam 12.00 sampai 14.00 dan 18.00 sampai 20.00 WIB saat 11.11 (hanya di aplikasi). Kuotanya kecil, jadi jangan menunda pembelian demi menunggunya."
+        },
+        {
+          "head": "Promo kartu bank belum ada",
+          "text": "Promo BCA di tiket.com hanya untuk To Do internasional, promo BRI hanya pesawat dan hotel. Belum ada promo bank untuk tiket wisata dalam negeri."
+        },
+        {
+          "head": "Pantau promo loket satu hari",
+          "text": "Contoh: diskon 25% Jatim Park 1 di loket hanya 12 Des. Promo seperti ini diumumkan mendadak lewat akun resmi Jatim Park Group."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Radar Batu (harga weekend Nataru, 13 Des 2026)",
+          "url": "https://radarbatu.jawapos.com/berita-terbaru/2612120016/harga-tiket-weekend-jatim-park-kota-batu-berlaku-selama-momen-nataru"
+        },
+        {
+          "label": "ticket.jtp.id (situs tiket resmi)",
+          "url": "https://ticket.jtp.id/"
+        },
+        {
+          "label": "VOI (Traveloka Year-End Sale 2025)",
+          "url": "https://voi.id/en/economy/546866"
+        }
+      ]
     }
   }
 }

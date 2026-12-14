@@ -555,6 +555,10 @@ legend .plan__hint { display: inline; margin: 0 0 0 4px; }
 .spot__badge { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--ink); display: grid; place-items: center; font: 700 .8rem/1 var(--f-mono); }
 .spot__body { display: grid; gap: 2px; }
 .spot__acts { grid-column: 2; display: flex; flex-wrap: wrap; gap: 8px; }
+/* Saran waktu beli: kartu biasa dengan daftar bernomor, urutan = prioritas saran. */
+.buy { display: grid; gap: 8px; margin: 0 0 12px; }
+.buy .stay__city { margin: 0; }
+.buy__list { margin: 0; padding-left: 1.3em; display: grid; gap: 8px; font-size: .92rem; }
 /* Tanggal tiket memakai chip tanggal perencana tanpa label kepadatan, jadi lebih ramping. */
 .tix__dates .plan__date { min-width: 72px; min-height: 52px; }
 .tix__dates .plan__date[aria-checked="true"] { background: var(--ink); color: var(--paper); }

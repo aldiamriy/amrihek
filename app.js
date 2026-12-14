@@ -395,6 +395,12 @@ function renderTips() {
     ${t.spots?.list?.length ? '<section id="spotBox" class="spot" aria-labelledby="spotTitle"></section>' : ''}
     ${t.plan ? '<div id="planBox" class="plan"></div>' : ''}
     ${t.tickets?.groups?.length ? '<section id="tixBox" class="tix" aria-labelledby="tixTitle"></section>' : ''}
+    ${t.buy ? `<section class="plan__card buy" aria-labelledby="buyTitle">
+      <h3 class="stay__city" id="buyTitle">${esc(t.buy.title)}</h3>
+      <p class="plan__hint">${esc(t.buy.note)}</p>
+      <ol class="buy__list">${t.buy.items.map((x) => `<li><b>${esc(x.head)}.</b> ${esc(x.text)}</li>`).join('')}</ol>
+      <p class="plan__hint">Sumber: ${t.buy.sources.map(link).join(', ')}.</p>
+    </section>` : ''}
     <details class="tips__more"><summary>Data keramaian libur tahun lalu (${t.days.length})</summary>
       <ul class="tips__days">${t.days.map((d) => `
         <li class="tips__day tips__day--${esc(d.level)}">
