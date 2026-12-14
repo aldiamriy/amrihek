@@ -4397,6 +4397,19 @@
           "short": "Alun-alun",
           "lab": {
             "pusat": "r"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alun-Alun_Batu%2C_East_Java.jpg/960px-Alun-Alun_Batu%2C_East_Java.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Alun-Alun_Batu,_East_Java.jpg",
+            "author": "consigliere ivan",
+            "license": "CC BY 2.0"
+          },
+          "park": {
+            "motor": "Rp2.000, libur Rp3.000",
+            "mobil": "Rp3.000, libur Rp5.000",
+            "note": "Tarif resmi tepi jalan (Perda Kota Batu 4/2023); minta karcis, tanpa karcis parkir gratis. Januari 2026 ada jukir liar minta Rp10.000 per mobil",
+            "src": "https://timesindonesia.co.id/peristiwa-daerah/582540/pemkot-batu-buka-posko-pengaduan-getok-parkir",
+            "srcDate": "16 Mar 2026"
           }
         },
         {
@@ -4409,6 +4422,15 @@
           "short": "Museum Angkut",
           "lab": {
             "pusat": "b"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Museum_angkut.jpg/960px-Museum_angkut.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Museum_angkut.jpg",
+            "author": "Fathiya Rahmani",
+            "license": "CC BY-SA 4.0"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4421,6 +4443,13 @@
           "short": "Bukit Bintang",
           "lab": {
             "pusat": "r"
+          },
+          "park": {
+            "motor": "Rp5.000",
+            "mobil": "Rp10.000",
+            "note": "Lahan swasta; malam tahun baru lalu jadi motor Rp10.000 dan mobil Rp50.000 sampai sekitar 01.00",
+            "src": "https://jatimtimes.com/amp/baca/352519/20260105/182800/tarif-parkir-rp50-ribu-di-bukit-bintang-viral-bapenda-kota-batu-panggil-pengelola",
+            "srcDate": "5 Jan 2026"
           }
         },
         {
@@ -4434,6 +4463,9 @@
           "short": "Kusuma",
           "lab": {
             "pusat": "l"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4446,6 +4478,15 @@
           "short": "Jatim Park 1",
           "lab": {
             "pusat": "r"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Wahana_Roller_Coaster_Jatim_Park_1_Indonesia.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Wahana_Roller_Coaster_Jatim_Park_1_Indonesia.jpg",
+            "author": "Fadhilah A",
+            "license": "CC BY-SA 4.0"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4457,6 +4498,9 @@
           "short": "Klub Bunga",
           "lab": {
             "pusat": "l"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4468,6 +4512,9 @@
           "short": "Eco Active",
           "lab": {
             "pusat": "l"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4480,6 +4527,15 @@
           "short": "Jatim Park 2",
           "lab": {
             "pusat": "r"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Batu_Secret_Zoo_entrance_pavilion.jpg/960px-Batu_Secret_Zoo_entrance_pavilion.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Batu_Secret_Zoo_entrance_pavilion.jpg",
+            "author": "Rochelimit",
+            "license": "CC BY-SA 4.0"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4492,6 +4548,15 @@
           "short": "Batu Night Spectacular",
           "lab": {
             "pusat": "l"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Batu_Night_Spectacular_191433.jpg/960px-Batu_Night_Spectacular_191433.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_191433.jpg",
+            "author": "Abdul Hanif Arromy",
+            "license": "CC BY 4.0"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4504,6 +4569,15 @@
           "short": "Jatim Park 3",
           "lab": {
             "semua": "r"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Jatim_Park_III_18122025_02.jpg/960px-Jatim_Park_III_18122025_02.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Jatim_Park_III_18122025_02.jpg",
+            "author": "Rafliyan18",
+            "license": "CC BY 4.0"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4515,6 +4589,15 @@
           "short": "Batu Love Garden",
           "lab": {
             "semua": "r"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Pemandangan_di_Batu_Love_Garden_2.jpg/960px-Pemandangan_di_Batu_Love_Garden_2.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Pemandangan_di_Batu_Love_Garden_2.jpg",
+            "author": "Astari28",
+            "license": "CC BY-SA 4.0"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4527,6 +4610,17 @@
           "short": "Selecta",
           "lab": {
             "semua": "r"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Selecta_Recreational_Park.jpg/960px-Selecta_Recreational_Park.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Selecta_Recreational_Park.jpg",
+            "author": "consigliere ivan",
+            "license": "CC BY 2.0"
+          },
+          "park": {
+            "mobil": "Rp10.000",
+            "note": "Dari situs agregator tanpa tanggal, konfirmasi di lokasi",
+            "src": "https://wanderlog.com/place/details/134293/selecta-recreation-park"
           }
         },
         {
@@ -4538,6 +4632,9 @@
           "short": "Mikutopia",
           "lab": {
             "semua": "r"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4549,6 +4646,16 @@
           "short": "Songgoriti",
           "lab": {
             "semua": "b"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Candi_Sanggariti%2C_Batu%2C_Malang%2C_2017-10-01_01.jpg/960px-Candi_Sanggariti%2C_Batu%2C_Malang%2C_2017-10-01_01.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Candi_Sanggariti,_Batu,_Malang,_2017-10-01_01.jpg",
+            "author": "Crisco 1492",
+            "license": "CC BY-SA 4.0",
+            "alt": "Candi Songgoriti, di kawasan Songgoriti"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4560,6 +4667,20 @@
           "short": "Paralayang",
           "lab": {
             "semua": "r"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+            "author": "Prayitno",
+            "license": "CC BY 2.0",
+            "alt": "Gunung Banyak, lokasi Paralayang"
+          },
+          "park": {
+            "motor": "Rp5.000",
+            "mobil": "Rp10.000",
+            "note": "Data 2024, bisa sudah berubah",
+            "src": "https://www.orami.co.id/magazine/paralayang-malang",
+            "srcDate": "31 Okt 2024"
           }
         },
         {
@@ -4572,6 +4693,15 @@
           "short": "Santerra",
           "lab": {
             "semua": "t"
+          },
+          "photo": {
+            "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Little_Amsterdam_di_Florawisata_Santerra_De_Laponte.jpg/960px-Little_Amsterdam_di_Florawisata_Santerra_De_Laponte.jpg",
+            "page": "https://commons.wikimedia.org/wiki/File:Little_Amsterdam_di_Florawisata_Santerra_De_Laponte.jpg",
+            "author": "Dani Safa Adi Nugraha",
+            "license": "CC BY-SA 3.0"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4583,6 +4713,9 @@
           "short": "BEP",
           "lab": {
             "semua": "r"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
         },
         {
@@ -4594,7 +4727,32 @@
           "short": "Sengkaling",
           "lab": {
             "semua": "t"
+          },
+          "park": {
+            "note": "Tarif belum ditemukan; lahan wisata biasanya swasta, tanyakan tarif dan minta karcis"
           }
+        }
+      ],
+      "parkRules": [
+        {
+          "text": "Tarif resmi parkir tepi jalan Kota Batu: motor Rp2.000, mobil Rp3.000; saat akhir pekan atau libur (insidentil) motor Rp3.000, mobil Rp5.000. Parkir tanpa karcis gratis.",
+          "src": "https://timesindonesia.co.id/peristiwa-daerah/582540/pemkot-batu-buka-posko-pengaduan-getok-parkir",
+          "srcDate": "16 Mar 2026"
+        },
+        {
+          "text": "Lahan parkir swasta (mis. Bukit Bintang, tempat wisata) boleh menetapkan tarif sendiri, wajib diumumkan di lokasi dan memakai karcis.",
+          "src": "https://jatimtimes.com/amp/baca/352519/20260105/182800/tarif-parkir-rp50-ribu-di-bukit-bintang-viral-bapenda-kota-batu-panggil-pengelola",
+          "srcDate": "5 Jan 2026"
+        },
+        {
+          "text": "Dishub menertibkan jukir di lima ruas sekitar Alun-alun Batu (Diponegoro, Agus Salim, Gajah Mada, Munif, Sudiro) setiap akhir pekan sampai akhir tahun.",
+          "src": "https://jatimtimes.com/baca/3331354481/20261129/122300/antisipasi-jukir-nakal-jelang-nataru-dishub-kota-batu-tertibkan-parkir-di-lima-ruas-jalan-kawasan-alun-alun",
+          "srcDate": "29 Nov 2026"
+        },
+        {
+          "text": "Kena tarif tidak wajar: foto jukir dan nomor rompinya, lapor ke WhatsApp Dishub Kota Batu 0851-5063-0523.",
+          "src": "https://timesindonesia.co.id/peristiwa-daerah/582540/pemkot-batu-buka-posko-pengaduan-getok-parkir",
+          "srcDate": "16 Mar 2026"
         }
       ]
     },
@@ -4639,6 +4797,755 @@
         {
           "label": "VOI (Traveloka Year-End Sale 2025)",
           "url": "https://voi.id/en/economy/546866"
+        }
+      ]
+    },
+    "guide": {
+      "title": "Panduan makan dan momen",
+      "note": "Dari berita bertanggal (lihat sumber tiap tempat), dicek 14 Des 2026. Harga bisa naik saat libur; ketuk nomor atau Maps untuk petunjuk jalan. Warna titik = waktu terbaik datang.",
+      "tabs": [
+        {
+          "id": "kuliner",
+          "label": "Kuliner",
+          "note": "Tempat makan legendaris dan murah. Cek hari tutup sebelum berangkat.",
+          "items": [
+            {
+              "id": "pos-ketan-legenda-1967",
+              "name": "Pos Ketan Legenda 1967",
+              "short": "Pos Ketan",
+              "city": "batu",
+              "sub": "Ketan susu keju, ketan durian",
+              "price": "Mulai Rp6.000 per porsi",
+              "hours": null,
+              "tip": "Hampir selalu ramai, terutama malam dan musim libur, siapkan waktu antre. Jl. Kartini 6, sisi Alun-alun Batu.",
+              "slot": "malam",
+              "lat": -7.871009,
+              "lng": 112.523979,
+              "approx": true,
+              "src": "https://jawapos.com/kuliner/2604130111/bingung-cari-makan-ini-15-kuliner-malam-enak-di-kota-batu-pelipur-lapar-di-tengah-dingin-dingin-syahdu",
+              "srcLabel": "Jawa Pos",
+              "srcDate": "13 Apr 2026"
+            },
+            {
+              "id": "ketan-lorong",
+              "name": "Ketan Lorong",
+              "city": "batu",
+              "sub": "Ketan bubuk kedelai",
+              "price": "Rp4.000 sampai Rp5.000 per porsi",
+              "hours": "24 jam",
+              "tip": "Pilihan kalau Pos Ketan terlalu antre. Jl. Munif 5, dekat Alun-alun Batu.",
+              "slot": "malam",
+              "lat": -7.8715766,
+              "lng": 112.5269509,
+              "approx": true,
+              "src": "https://timesindonesia.co.id/kuliner/593726/menikmati-ketan-di-kota-batu-kuliner-sederhana-yang-tak-pernah-kehilangan-penggemar",
+              "srcLabel": "TIMES Indonesia",
+              "srcDate": "Jun 2026"
+            },
+            {
+              "id": "bakso-pak-wajib",
+              "name": "Bakso Pak Wajib",
+              "short": "Bakso Pak Wajib",
+              "city": "batu",
+              "sub": "Bakso pentol kasar, gerobak kaki lima",
+              "price": "Rp3.000 per butir pentol, gorengan Rp1.000",
+              "hours": "Mulai sekitar 22.00 sampai habis",
+              "tip": "Sering habis sebelum tengah malam, datang tak lama setelah jam 22.00. Jl. Semeru, depan Kantor Kelurahan Sisir.",
+              "slot": "malam",
+              "lat": -7.8698241,
+              "lng": 112.5276464,
+              "approx": true,
+              "lab": "t",
+              "src": "https://timesindonesia.co.id/kuliner/588386/buka-jam-10-malam-di-gerobak-sederhana-bakso-legendaris-kota-batu-diburu-pecinta-kuliner",
+              "srcLabel": "TIMES Indonesia",
+              "srcDate": "Mei 2026"
+            },
+            {
+              "id": "warung-bu-ani-batu",
+              "name": "Warung Bu Ani",
+              "city": "batu",
+              "sub": "Nasi prasmanan, nasi jagung",
+              "price": "Nasi prasmanan Rp12.000, mie ayam Rp10.000",
+              "hours": "07.00 sampai 16.00",
+              "tip": "Masuk gang, ikuti peta dengan teliti; parkir muat motor dan mobil. Jl. Samadi 3 No. 54a, Pesanggrahan.",
+              "slot": "pagi",
+              "lat": -7.8699993,
+              "lng": 112.5132679,
+              "approx": true,
+              "src": "https://www.detik.com/jatim/kuliner/d-8143818/warung-bu-ani-batu-sarapan-nasi-prasmanan-rp-12-ribu",
+              "srcLabel": "detikJatim",
+              "srcDate": "4 Okt 2025"
+            },
+            {
+              "id": "sego-empok-prasmanan-mewah",
+              "name": "Sego Empok Prasmanan Mewah",
+              "short": "Sego Empok",
+              "city": "batu",
+              "sub": "Nasi empok, sayur santan",
+              "price": "Rp10.000 (nasi dan dua lauk)",
+              "hours": "07.00 sampai 17.00, Minggu tutup 13.00",
+              "tip": "Masuk gang sempit sekitar 150 m; datang pagi, pemandangan Gunung Panderman. Dusun Suko Rembug, Sidomulyo.",
+              "slot": "pagi",
+              "lat": -7.8484143,
+              "lng": 112.5223668,
+              "approx": true,
+              "src": "https://jatimtimes.com/baca/353449/20260122/163800/sego-empok-prasmanan-mewah-kota-batu-hidden-gem-kuliner-tradisional-dengan-panorama-alam",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "22 Jan 2026"
+            },
+            {
+              "id": "rujak-cingur-bu-any",
+              "name": "Warung Rujak Cingur Bu Any",
+              "short": "Rujak Bu Any",
+              "city": "batu",
+              "sub": "Rujak cingur pedas",
+              "price": "Mulai Rp20.000",
+              "hours": "09.00 sampai 16.30",
+              "tip": "Di dalam gang, tutup 16.30. Jl. Sakura 20D, Pesanggrahan.",
+              "slot": "siang",
+              "lat": -7.8739492,
+              "lng": 112.5103237,
+              "approx": true,
+              "src": "https://jatimtimes.com/baca/341493/20250713/182500/cocok-untuk-pencinta-kuliner-pedas-sensasi-rujak-bu-any-di-kota-batu-bikin-nagih",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "13 Jul 2025"
+            },
+            {
+              "id": "sate-kelinci-rekor-muri",
+              "name": "Warung Sate Kelinci Rekor Muri",
+              "short": "Sate Kelinci",
+              "city": "batu",
+              "sub": "Sate kelinci hot plate",
+              "price": "Rp50.000 per 10 tusuk, gulai kalkun Rp27.000",
+              "hours": "09.00 sampai 21.00, Sabtu sampai 22.00",
+              "tip": "10 tusuk cukup dibagi berdua. Jl. Patimura 126, Temas.",
+              "slot": "siang",
+              "lat": -7.8825776,
+              "lng": 112.5392705,
+              "approx": true,
+              "src": "https://jatimtimes.com/baca/345738/20250914/183300/kuliner-unik-sate-kelinci-rekor-muri-kota-batu-pertahankan-ciri-khas-dan-resep-legendaris",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "14 Sep 2025"
+            },
+            {
+              "id": "warung-pedesan-mak-lia",
+              "name": "Warung Pedesan Mak Lia",
+              "short": "Pedesan Mak Lia",
+              "city": "batu",
+              "sub": "Nasi ceker, sayap pedas",
+              "price": "Rp17.500 sampai Rp22.000 per porsi",
+              "hours": "17.00 sampai 00.00",
+              "tip": "Kuah sangat pedas, tempat luas, dekat area penginapan Oro-oro Ombo. Jl. Gondorejo 132.",
+              "slot": "malam",
+              "lat": -7.8940468,
+              "lng": 112.5291987,
+              "approx": true,
+              "src": "https://jatimtimes.com/baca/3331349676/20260902/150200/menjelajahi-kuliner-malam-kota-batu-sensasi-sayap-hingga-ceker-pedas-di-warung-pedesan-mak-lia",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "2 Sep 2026"
+            },
+            {
+              "id": "pecel-kawi-hj-musilah",
+              "name": "Pecel Kawi Hj. Musilah",
+              "short": "Pecel Kawi",
+              "city": "malang",
+              "sub": "Nasi pecel rempeyek",
+              "price": "Rp10.000 sampai Rp13.000 per porsi",
+              "hours": "06.00 sampai 17.00",
+              "tip": "Sarapan murah sebelum keliling kota. Jl. Kawi Atas 43B.",
+              "slot": "pagi",
+              "lat": -7.9757298,
+              "lng": 112.6199992,
+              "approx": false,
+              "src": "https://www.jawapos.com/kuliner/2604100234/9-spot-nasi-pecel-di-malang-paling-enak-bumbu-kacang-yang-juara-dan-cita-rasa-bintang-lima",
+              "srcLabel": "Jawa Pos",
+              "srcDate": "10 Apr 2026"
+            },
+            {
+              "id": "soto-ayam-lombok",
+              "name": "Soto Ayam Lombok sejak 1955",
+              "short": "Soto Lombok",
+              "city": "malang",
+              "sub": "Soto ayam koya",
+              "price": "Mulai Rp30.000 per porsi",
+              "hours": "07.00 sampai 22.00",
+              "tip": "Ramai saat akhir pekan dan libur; pusatnya di Jl. Lombok 1, ada cabang lain.",
+              "slot": "pagi",
+              "lat": -7.9866979,
+              "lng": 112.6254984,
+              "approx": true,
+              "src": "https://jawapos.com/kuliner/2605170287/12-tempat-kuliner-soto-yang-jadi-favorit-di-malang-soal-rasa-jangan-ditanya-pasti-enak",
+              "srcLabel": "Jawa Pos",
+              "srcDate": "17 Mei 2026"
+            },
+            {
+              "id": "rawon-rampal",
+              "name": "Rawon Rampal",
+              "city": "malang",
+              "sub": "Rawon daging",
+              "price": "Sekitar Rp40.000 per porsi, ada setengah porsi",
+              "hours": "07.00 sampai 14.00",
+              "tip": "Antre panjang jam makan siang, datang pagi. Jl. Panglima Sudirman 71A.",
+              "slot": "pagi",
+              "lat": -7.9691356,
+              "lng": 112.6383205,
+              "approx": true,
+              "src": "https://www.detik.com/jatim/kuliner/d-8145059/rawon-rampal-kuah-hitam-penuh-kenangan-dari-kota-malang",
+              "srcLabel": "detikJatim",
+              "srcDate": "5 Okt 2025"
+            },
+            {
+              "id": "bakso-president",
+              "name": "Bakso President",
+              "city": "malang",
+              "sub": "Bakso urat, bakso bakar",
+              "price": "Mulai Rp15.000 per porsi (sumber lain: Rp24.000 sampai Rp60.000)",
+              "hours": "08.00 sampai 21.30",
+              "tip": "Persis di pinggir rel kereta; saat Nataru antre panjang, datang sebelum jam makan siang. Jl. Batanghari 5.",
+              "slot": "siang",
+              "lat": -7.9624439,
+              "lng": 112.6368008,
+              "approx": false,
+              "src": "https://jawapos.com/kuliner/2606020054/18-spot-kuliner-legendaris-di-malang-sering-diburu-wisatawan-kalau-lagi-liburan",
+              "srcLabel": "Jawa Pos",
+              "srcDate": "2 Jun 2026"
+            },
+            {
+              "id": "depot-hok-lay",
+              "name": "Depot Hok Lay",
+              "city": "malang",
+              "sub": "Lumpia, cwimie, minuman Fosco",
+              "price": "Rp7.000 sampai Rp28.000",
+              "hours": "09.00 sampai 13.00 dan 17.00 sampai 19.30, Selasa tutup",
+              "tip": "Ada jeda 13.00 sampai 17.00, jangan datang sore. Jl. KH Ahmad Dahlan 10.",
+              "slot": "siang",
+              "lat": -7.9845199,
+              "lng": 112.6341136,
+              "approx": false,
+              "src": "https://jawapos.com/kuliner/2605070068/10-spot-depot-makan-paling-legend-di-malang-menu-kuliner-yang-dijamin-kenyang-dan-rasa-bikin-ketagihan",
+              "srcLabel": "Jawa Pos",
+              "srcDate": "7 Mei 2026"
+            },
+            {
+              "id": "sate-gebug-1920",
+              "name": "Warung Sate Gebug 1920",
+              "short": "Sate Gebug",
+              "city": "malang",
+              "sub": "Sate gebug sapi",
+              "price": "Rp25.000 sampai Rp35.000 per tusuk",
+              "hours": "08.00 sampai 16.30, Jumat tutup",
+              "tip": "Tanpa cabang; datang awal saat akhir pekan supaya tidak kehabisan. Jl. Basuki Rahmat 113A, Kayutangan.",
+              "slot": "siang",
+              "lat": -7.974488,
+              "lng": 112.62974,
+              "approx": true,
+              "src": "https://timesindonesia.co.id/kuliner/548295/sate-gebug-1920-malang--kuliner-legendaris-yang-tetap-bertahan-lebih-dari-100-tahun",
+              "srcLabel": "TIMES Indonesia",
+              "srcDate": "Jul 2025"
+            },
+            {
+              "id": "toko-oen",
+              "name": "Toko Oen",
+              "city": "malang",
+              "sub": "Es krim tutti frutti, gedung kolonial",
+              "price": "Mulai Rp22.500",
+              "hours": "10.00 sampai 22.00",
+              "tip": "Dekat Alun-alun Malang, gabungkan dengan jalan kaki di Kayutangan Heritage. Jl. Basuki Rahmat 5.",
+              "slot": "malam",
+              "lat": -7.980703,
+              "lng": 112.6302201,
+              "approx": false,
+              "src": "https://jawapos.com/kuliner/2606020054/18-spot-kuliner-legendaris-di-malang-sering-diburu-wisatawan-kalau-lagi-liburan",
+              "srcLabel": "Jawa Pos",
+              "srcDate": "2 Jun 2026",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Toko_Oen_Kayutangan%2C_Kota_Malang.jpg/960px-Toko_Oen_Kayutangan%2C_Kota_Malang.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Toko_Oen_Kayutangan,_Kota_Malang.jpg",
+                "author": "Annidafattiya",
+                "license": "CC BY 4.0"
+              }
+            },
+            {
+              "id": "ronde-titoni",
+              "name": "Ronde Titoni",
+              "city": "malang",
+              "sub": "Ronde jahe, angsle",
+              "price": "Rp12.000 sampai Rp15.000 per porsi",
+              "hours": "18.00 sampai 23.00 (sumber lain: mulai 17.00 sampai tengah malam)",
+              "tip": "Tempat kecil dan sering penuh; penutup setelah makan malam. Jl. Zainul Arifin 17.",
+              "slot": "malam",
+              "lat": -7.983039,
+              "lng": 112.6338165,
+              "approx": true,
+              "src": "https://www.jawapos.com/kuliner/2512040206/lagi-cari-yang-hangat-ini-7-kuliner-malang-legendaris-paling-cocok-untuk-musim-hujan",
+              "srcLabel": "Jawa Pos",
+              "srcDate": "4 Des 2025"
+            }
+          ]
+        },
+        {
+          "id": "sarapan",
+          "label": "Sarapan",
+          "note": "Buffet hotel yang bisa dibeli tamu luar, plus sarapan lokal murah. Belum ada sumber yang menyebut biaya tambahan Nataru, tetapi telepon hotel dulu karena harga Desember bisa beda.",
+          "items": [
+            {
+              "id": "b21-malang",
+              "name": "Boutique B21 Malang (Azana)",
+              "short": "B21 Malang",
+              "city": "malang",
+              "slot": "pagi",
+              "sub": "Buffet Nusantara: nasi goreng, pecel, soto, mi goreng, ayam kemangi, jajanan pasar, buah, jus",
+              "price": "Rp45.000 per orang, tamu luar (2 orang Rp90.000). Paling murah yang ditemukan",
+              "hours": "Sabtu dan Minggu 07.00 sampai 10.00. Cocok untuk 26, 27 Des dan 2, 3 Jan",
+              "tip": "Artikel April 2026 menyebut bisa jadi tiap hari nanti; tanyakan hotel dulu.",
+              "lat": -7.966198,
+              "lng": 112.626222,
+              "src": "https://malangposcomedia.id/lengkapi-fasilitas-menginap-luncurkan-breakfast-akhir-pekan/",
+              "srcLabel": "Malang Pos",
+              "srcDate": "22 Apr 2026"
+            },
+            {
+              "id": "the-batu-hotel",
+              "name": "The Batu Hotel & Villas",
+              "short": "The Batu Hotel",
+              "city": "batu",
+              "slot": "pagi",
+              "sub": "Sarapan buffet hotel",
+              "price": "Rp109.000 per orang dewasa (listing lain Rp79.000)",
+              "hours": "07.00 sampai 10.00",
+              "tip": "Harga dari listing Trip.com tanpa tanggal, untuk biaya sarapan tamu; tanyakan apakah tamu luar boleh. Jl. Sultan Agung 29, dekat Museum Angkut dan Bukit Bintang.",
+              "lat": -7.879496,
+              "lng": 112.525346,
+              "approx": true,
+              "src": "https://ph.trip.com/hotels/batu-sub-district-hotel-detail-5844071/the-batu-hotel-and-villas",
+              "srcLabel": "Trip.com",
+              "srcDate": "dicek 14 Des 2026"
+            },
+            {
+              "id": "atria-malang",
+              "name": "Atria Hotel Malang",
+              "short": "Atria",
+              "city": "malang",
+              "slot": "pagi",
+              "sub": "Buffet Nusantara, Asia, Western, pastry, jus",
+              "price": "Rp112.000 net per orang saat promo April 2026 (sudah berakhir); harga Desember belum ada",
+              "hours": "06.00 sampai 10.00",
+              "tip": "Disarankan reservasi; tanyakan harga reguler untuk tamu luar.",
+              "lat": -7.949432,
+              "lng": 112.639034,
+              "src": "https://hariansurabaya.com/2026/04/02/cari-tempat-makan-di-malang-saat-hut-ke-112-atria-hotel-malang-hadirkan-buffet-breakfast-rp112-000-net/",
+              "srcLabel": "Harian Surabaya",
+              "srcDate": "2 Apr 2026"
+            },
+            {
+              "id": "rayz-umm",
+              "name": "Rayz UMM Hotel Malang (Sunshine Restaurant)",
+              "short": "Rayz UMM",
+              "city": "malang",
+              "slot": "pagi",
+              "sub": "Sekitar 65 menu: egg corner, pasta, bakso, soto, 17 jenis pastry dan jajanan pasar",
+              "price": "Harga terbaru belum ada (2023: Rp120.000 net untuk tamu luar)",
+              "tip": "Data 2023, telepon dulu untuk harga dan jam terbaru.",
+              "lat": -7.92086,
+              "lng": 112.597162,
+              "approx": true,
+              "src": "https://malang-post.com/2023/09/22/sarapandi-rayz-umm-hotel-malang-banyak-varianya/",
+              "srcLabel": "Malang Post",
+              "srcDate": "22 Sep 2023"
+            },
+            {
+              "id": "favehotel-malang",
+              "name": "favehotel Malang (Breakfave)",
+              "short": "favehotel",
+              "city": "malang",
+              "slot": "pagi",
+              "sub": "Bubur ayam, soto, nasi goreng, waffle, salad, jus, makan sepuasnya",
+              "price": "Harga terbaru belum ada (2022: Rp50.000)",
+              "hours": "06.00 sampai 10.00 (data 2022)",
+              "tip": "Program bisa sudah berhenti; konfirmasi ke hotel.",
+              "lat": -7.932614,
+              "lng": 112.603415,
+              "src": "https://malangposcomedia.id/breakfave-sarapan-berlimpah-harga-murah/",
+              "srcLabel": "Malang Pos",
+              "srcDate": "20 Sep 2022"
+            },
+            {
+              "id": "bu-ani-batu",
+              "name": "Warung Bu Ani (prasmanan, ambil sendiri)",
+              "short": "Bu Ani",
+              "city": "batu",
+              "slot": "pagi",
+              "sub": "Nasi putih atau empok, sayur, sambal, dua gorengan",
+              "price": "Rp12.000 per piring (2 orang Rp24.000)",
+              "hours": "07.00 sampai 16.00",
+              "tip": "Masuk gang, agak sulit dicari; ambil sendiri lalu bayar di kasir. Ramai pagi.",
+              "lat": -7.869999,
+              "lng": 112.513268,
+              "approx": true,
+              "src": "https://www.detik.com/jatim/kuliner/d-8143818/warung-bu-ani-batu-sarapan-nasi-prasmanan-rp-12-ribu",
+              "srcLabel": "detikJatim",
+              "srcDate": "4 Okt 2025"
+            },
+            {
+              "id": "pecel-klojen",
+              "name": "Pecel Klojen Mbak Sri (Pasar Klojen)",
+              "short": "Pecel Klojen",
+              "city": "malang",
+              "slot": "pagi",
+              "sub": "Nasi pecel, bisa dengan paru atau cingur",
+              "price": "Sekitar Rp15.000 per porsi",
+              "hours": "Ramai sejak 06.00",
+              "tip": "Dekat Stasiun Malang Kota Baru, datang pagi.",
+              "lat": -7.972801,
+              "lng": 112.636866,
+              "src": "https://jatimtimes.com/baca/3331345375/20260614/114900/7-rekomendasi-sarapan-kekinian-di-malang-cocok-buat-wisatawan-saat-liburan",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "14 Jun 2026"
+            }
+          ]
+        },
+        {
+          "id": "sun",
+          "label": "Sunrise dan sunset",
+          "note": "Matahari 25 Des sampai 5 Jan: terbit sekitar 05.11 sampai 05.17, terbenam sekitar 17.47 sampai 17.51 WIB (timeanddate, Kota Malang). Desember musim hujan: sering kabut, bawa jaket dan jas hujan.",
+          "items": [
+            {
+              "id": "paralayang-gunung-banyak",
+              "name": "Paralayang Gunung Banyak",
+              "short": "Paralayang",
+              "city": "batu",
+              "slot": "pagi",
+              "sub": "Sunrise dan sunset, 1.326 mdpl, 20 sampai 30 menit dari Alun-alun Batu",
+              "price": "Rp30.000 per orang termasuk minuman (sekitar Jul 2026); detikJatim Des 2025: Rp10.000 hari kerja, Rp15.000 akhir pekan",
+              "hours": "24 jam; satu sumber menyebut Jumat hanya 13.00 sampai 17.00, cek untuk Jumat 1 Jan",
+              "tip": "Untuk sunrise tiba sekitar 04.45. Jalan aspal menanjak dan berkelok.",
+              "park": {
+                "motor": "Rp5.000",
+                "mobil": "Rp10.000",
+                "note": "Data 2024, bisa sudah berubah",
+                "src": "https://www.orami.co.id/magazine/paralayang-malang",
+                "srcDate": "31 Okt 2024"
+              },
+              "lat": -7.854995,
+              "lng": 112.4967,
+              "src": "https://timesindonesia.co.id/wisata/599182/menikmati-keindahan-kota-batu-dari-atas-awan-wisata-paralayang-jadi-destinasi-favorit-liburan-keluarga",
+              "srcLabel": "TIMES Indonesia",
+              "srcDate": "Jul 2026",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+                "author": "Prayitno",
+                "license": "CC BY 2.0",
+                "alt": "Gunung Banyak, lokasi Paralayang"
+              }
+            },
+            {
+              "id": "taman-langit",
+              "name": "Taman Langit Gunung Banyak",
+              "short": "Taman Langit",
+              "city": "batu",
+              "slot": "siang",
+              "lab": "b",
+              "sub": "Sunset lalu lampu kota, ada kafe; di sebelah Paralayang",
+              "price": "Rp10.000 per orang (Jan 2025, bisa sudah naik)",
+              "hours": "07.00 sampai 23.00, jadi sunrise kemungkinan tidak bisa",
+              "lat": -7.85455,
+              "lng": 112.497392,
+              "src": "https://www.liputan6.com/hot/read/5862481/10-tempat-wisata-di-malang-yang-lagi-hits-2025-bikin-kontenmu-makin-aesthetic",
+              "srcLabel": "Liputan6",
+              "srcDate": "3 Jan 2025",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+                "author": "Prayitno",
+                "license": "CC BY 2.0",
+                "alt": "Gunung Banyak, lokasi Taman Langit"
+              }
+            },
+            {
+              "id": "omah-kayu",
+              "name": "Omah Kayu",
+              "city": "batu",
+              "slot": "pagi",
+              "sub": "Rumah pohon di hutan pinus Gunung Banyak; sunrise hanya kalau menginap",
+              "price": "Tiket Rp10.000; menginap Rp350.000 hari kerja, Rp450.000 akhir pekan (Jan 2025)",
+              "hours": "09.00 sampai 17.00 untuk pengunjung harian, jadi sunset terlewat",
+              "lat": -7.854921,
+              "lng": 112.497313,
+              "src": "https://www.liputan6.com/hot/read/5862481/10-tempat-wisata-di-malang-yang-lagi-hits-2025-bikin-kontenmu-makin-aesthetic",
+              "srcLabel": "Liputan6",
+              "srcDate": "3 Jan 2025",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+                "author": "Prayitno",
+                "license": "CC BY 2.0",
+                "alt": "Gunung Banyak, lokasi Omah Kayu"
+              }
+            },
+            {
+              "id": "bukit-bintang-batu",
+              "name": "Bukit Bintang Batu",
+              "short": "Bukit Bintang",
+              "city": "batu",
+              "slot": "siang",
+              "sub": "Sunset lalu lampu kota, Jl. Sultan Agung",
+              "price": "Masuk gratis, bayar parkir",
+              "hours": "17.00 sampai 24.00, jadi datang jam 17.00 untuk sunset",
+              "tip": "Bawa jaket dan uang tunai.",
+              "park": {
+                "motor": "Rp5.000",
+                "mobil": "Rp10.000",
+                "note": "malam tahun baru lalu mobil sempat Rp50.000",
+                "src": "https://jatimtimes.com/baca/352393/20260103/162300/wisatawan-keluhkan-tarif-parkir-tak-wajar-bukit-bintang-saat-malam-tahun-baru-begini-penjelasan-pengelola",
+                "srcDate": "3 Jan 2026"
+              },
+              "lat": -7.878596,
+              "lng": 112.522803,
+              "src": "https://jatimtimes.com/baca/338707/20250605/131200/12-rekomendasi-wisata-murah-di-malang-dan-batu-yang-wajib-dikunjungi",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "5 Jun 2025"
+            },
+            {
+              "id": "kebun-teh-wonosari",
+              "name": "Kebun Teh Wonosari (Lawang)",
+              "short": "Kebun Teh Wonosari",
+              "city": "malang",
+              "slot": "pagi",
+              "sub": "Sunrise di kebun teh, sekitar 1 jam dari Kota Malang",
+              "price": "Rp20.000 hari kerja, Rp25.000 akhir pekan dan libur; Jeep Sunrise Bukit Kuner Rp400.000 per unit",
+              "hours": "Jam buka resmi tidak disebut; untuk sunrise tanyakan paket jeep",
+              "lat": -7.812482,
+              "lng": 112.640279,
+              "src": "https://jatimtimes.com/baca/3331345899/20260623/183400/menepi-sejenak-ke-kebun-teh-wonosari-sejuknya-bikin-enggan-pulang",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "23 Jun 2026",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Kebun_Teh_Wonosari%2C_Lawang_%2824112025%29.jpg/960px-Kebun_Teh_Wonosari%2C_Lawang_%2824112025%29.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Kebun_Teh_Wonosari,_Lawang_(24112025).jpg",
+                "author": "Fishynila",
+                "license": "CC BY-SA 4.0"
+              }
+            },
+            {
+              "id": "gunung-panderman",
+              "name": "Puncak Gunung Panderman (2.045 mdpl)",
+              "short": "Panderman",
+              "city": "batu",
+              "slot": "pagi",
+              "sub": "Sunrise dari puncak; mendaki 3 sampai 4 jam, mulai sekitar 01.00 sampai 02.00",
+              "price": "Tiket basecamp belum ditemukan",
+              "tip": "Jalur via Toyomerto, Pesanggrahan. Musim hujan jalur licin; untuk Des sampai Jan lebih aman pilih Paralayang.",
+              "lat": -7.902561,
+              "lng": 112.49769,
+              "src": "https://koran-jakarta.com/2025-03-21/panderman-gunung-putri-tidur-yang-ramah-didaki",
+              "srcLabel": "Koran Jakarta",
+              "srcDate": "21 Mar 2025",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Gunung_Panderman_02.jpg/960px-Gunung_Panderman_02.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Panderman_02.jpg",
+                "author": "Seeharee",
+                "license": "CC BY-SA 4.0"
+              }
+            }
+          ]
+        },
+        {
+          "id": "nye",
+          "label": "Tahun baru",
+          "note": "Malam 2025/2026 Pemkot Batu dan Pemkot Malang meniadakan kembang api dan konser, diganti doa bersama. Untuk 31 Des 2026 belum ada pengumuman, jadi jangan mengandalkan kembang api resmi.",
+          "items": [
+            {
+              "id": "alun-alun-batu",
+              "name": "Alun-alun Kota Batu",
+              "short": "Alun-alun Batu",
+              "city": "batu",
+              "slot": "malam",
+              "sub": "Titik kumpul utama, buka 24 jam, bianglala dan Pasar Laron",
+              "price": "Masuk gratis; bianglala sekitar Rp5.000 per orang",
+              "tip": "Tahun lalu jalan menuju alun-alun ditutup sejak malam 31 Des (Agus Salim, Sudiro, Kartini, Panderman, Kawi). Datang sebelum 19.00. Parkir masih tunai dengan karcis manual (Des 2025).",
+              "lat": -7.871184,
+              "lng": 112.526898,
+              "src": "https://www.detik.com/jatim/wisata/d-8286104/6-spot-di-kota-batu-yang-bisa-dikunjungi-24-jam-saat-tahun-baru",
+              "srcLabel": "detikJatim",
+              "srcDate": "31 Des 2025",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Alun-Alun_Batu%2C_East_Java.jpg/960px-Alun-Alun_Batu%2C_East_Java.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Alun-Alun_Batu,_East_Java.jpg",
+                "author": "consigliere ivan",
+                "license": "CC BY 2.0"
+              }
+            },
+            {
+              "id": "bukit-bintang-nye",
+              "name": "Bukit Bintang Batu",
+              "short": "Bukit Bintang",
+              "city": "batu",
+              "slot": "malam",
+              "sub": "Lampu kota; sangat padat, ada yang bertahan sampai pagi",
+              "price": "Masuk gratis",
+              "tip": "Tahun lalu antre sejak sore dan masuk ditolak mulai 22.00; jalan berlumpur dan licin. Datang sebelum sekitar 18.00.",
+              "park": {
+                "mobil": "Rp50.000 khusus malam tahun baru (normal lagi setelah 01.00)",
+                "src": "https://jatimtimes.com/baca/352393/20260103/162300/wisatawan-keluhkan-tarif-parkir-tak-wajar-bukit-bintang-saat-malam-tahun-baru-begini-penjelasan-pengelola",
+                "srcDate": "3 Jan 2026"
+              },
+              "lat": -7.878596,
+              "lng": 112.522803,
+              "src": "https://jatimtimes.com/baca/352393/20260103/162300/wisatawan-keluhkan-tarif-parkir-tak-wajar-bukit-bintang-saat-malam-tahun-baru-begini-penjelasan-pengelola",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "3 Jan 2026"
+            },
+            {
+              "id": "paralayang-nye",
+              "name": "Paralayang Gunung Banyak",
+              "short": "Paralayang",
+              "city": "batu",
+              "slot": "malam",
+              "sub": "Lampu kota Batu dan Malang dari ketinggian; kembang api hanya terlihat bila cerah",
+              "price": "Rp30.000 per orang; total parkir, titip helm, dan tiket saat malam tahun baru disebut lebih dari Rp50.000",
+              "tip": "31 Des 2026 hari Kamis. Jalan menanjak, sering kabut; bawa jaket dan senter.",
+              "park": {
+                "motor": "Rp5.000",
+                "mobil": "Rp10.000",
+                "note": "Tarif hari biasa (data 2024); malam tahun baru bisa lebih mahal",
+                "src": "https://www.orami.co.id/magazine/paralayang-malang",
+                "srcDate": "31 Okt 2024"
+              },
+              "lat": -7.854995,
+              "lng": 112.4967,
+              "src": "https://jatimtimes.com/baca/351757/20251222/111400/5-tempat-terbaik-untuk-melihat-kembang-api-tahun-baru-2026-di-kota-batu",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "22 Des 2025",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg/960px-Gunung_Banyak_%28_Swan_Mountain%29%2C_Batu.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Gunung_Banyak_(_Swan_Mountain),_Batu.jpg",
+                "author": "Prayitno",
+                "license": "CC BY 2.0",
+                "alt": "Gunung Banyak, lokasi Paralayang"
+              }
+            },
+            {
+              "id": "bns-nye",
+              "name": "Batu Night Spectacular (BNS)",
+              "short": "BNS",
+              "city": "batu",
+              "slot": "malam",
+              "sub": "Taman hiburan malam dengan lampion dan wahana; acara 31 Des 2026 belum diumumkan",
+              "hours": "Biasanya 15.00 sampai 23.00; cek apakah diperpanjang",
+              "tip": "Jl. Raya Oro-oro Ombo juga jalur alternatif Batu ke Malang, jadi padat. Harga tiket ada di bagian Tiket.",
+              "lat": -7.896505,
+              "lng": 112.534559,
+              "src": "https://jatimtimes.com/baca/351757/20251222/111400/5-tempat-terbaik-untuk-melihat-kembang-api-tahun-baru-2026-di-kota-batu",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "22 Des 2025",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Batu_Night_Spectacular_191433.jpg/960px-Batu_Night_Spectacular_191433.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Batu_Night_Spectacular_191433.jpg",
+                "author": "Abdul Hanif Arromy",
+                "license": "CC BY 4.0"
+              }
+            },
+            {
+              "id": "kayutangan-heritage",
+              "name": "Kayutangan Heritage",
+              "short": "Kayutangan",
+              "city": "malang",
+              "slot": "malam",
+              "sub": "Jalan kaki di koridor heritage dan kuliner kaki lima; ada pasar malam di Jl. Ijen",
+              "price": "Gratis",
+              "tip": "Tahun lalu ramai mulai 18.10, hujan sampai 19.00. Motor parkir di gedung parkir vertikal Pemkot; mobil penuh di Basuki Rahmat. Bawa payung.",
+              "lat": -7.978944,
+              "lng": 112.629212,
+              "src": "https://koran-jakarta.com/2026-01-01/kayutangan-malang-ramai-dikunjungi-wisatawan-di-malam-pergantian-tahun",
+              "srcLabel": "Koran Jakarta",
+              "srcDate": "1 Jan 2026",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Kayutangan_Street_with_Kayutangan_Cathedral_in_the_background%2C_2020_%28cropped%29.jpg/960px-Kayutangan_Street_with_Kayutangan_Cathedral_in_the_background%2C_2020_%28cropped%29.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Kayutangan_Street_with_Kayutangan_Cathedral_in_the_background,_2020_(cropped).jpg",
+                "author": "Mr. Francozzz",
+                "license": "CC BY-SA 4.0"
+              }
+            },
+            {
+              "id": "tugu-balai-kota-malang",
+              "name": "Jalan Tugu dan Balai Kota Malang",
+              "short": "Tugu Malang",
+              "city": "malang",
+              "slot": "malam",
+              "sub": "Dulu lokasi Pesta Rakyat tahun baru; 2025/2026 tanpa acara Pemkot",
+              "tip": "Pola 2024/2025: Jl. Tugu ditutup 31 Des 06.00 sampai 1 Jan 06.00, Kertanegara selatan dan Gajahmada mulai 15.30. Parkir di Kertanegara selatan, Gajahmada, Sultan Agung.",
+              "lat": -7.978134,
+              "lng": 112.633901,
+              "src": "https://jatimtimes.com/baca/328506/20241231/090000/malam-pergantian-tahun-jalan-tugu-kota-malang-ditutup-ini-pengalihan-arus-dan-titik-parkirnya",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "31 Des 2024",
+              "photo": {
+                "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Tugu_Malang.jpg/960px-Tugu_Malang.jpg",
+                "page": "https://commons.wikimedia.org/wiki/File:Tugu_Malang.jpg",
+                "author": "Annisa Alwita",
+                "license": "CC BY-SA 2.0"
+              }
+            },
+            {
+              "id": "santika-premiere-malang",
+              "name": "Hotel Santika Premiere Malang",
+              "short": "Santika Premiere",
+              "city": "malang",
+              "slot": "malam",
+              "sub": "Pola tahun lalu: pesta malam tahun baru di ballroom, makan sepuasnya, live music, door prize",
+              "price": "Tahun lalu Rp425.000 nett per orang (early bird); paket 2026/2027 belum ada",
+              "tip": "Promo hotel biasanya baru muncul mendekati akhir Desember.",
+              "lat": -7.956704,
+              "lng": 112.638606,
+              "approx": true,
+              "src": "https://jatimtimes.com/baca/351772/20251222/150600/hotel-santika-premier-malang-suguhkan-buffet-natal-dan-pesta-tahun-baru",
+              "srcLabel": "JatimTIMES",
+              "srcDate": "22 Des 2025"
+            }
+          ],
+          "tips": [
+            {
+              "text": "Bawa uang tunai. Parkir Alun-alun Batu masih karcis manual (Des 2025) dan tidak semua pedagang Bukit Bintang menerima QRIS.",
+              "src": "https://jatimtimes.com/baca/352002/20251226/133400/gate-parkir-elektronik-terpasang-tapi-tak-berfungsi-wisatawan-di-alun-alun-kota-batu-masih-bayar-karcis-manual",
+              "srcDate": "26 Des 2025"
+            },
+            {
+              "text": "Berangkat pagi sekali. Hari Natal 2025 sekitar 6.000 kendaraan masuk Batu sampai siang, kecepatan 20 sampai 30 km/jam; macet di pintu masuk wisata dan restoran saat jam makan siang.",
+              "src": "https://malang-post.com/?p=88489",
+              "srcDate": "26 Des 2025"
+            },
+            {
+              "text": "Hindari jam padat Exit Tol Singosari 09.00 sampai 13.00 (bisa sampai 18.00). Puncak tahun lalu Sabtu 27 Des dan arus balik Minggu 28 Des; antre di Simpang Masjid Kembar Karangploso.",
+              "src": "https://jatimtimes.com/baca/352477/20260104/200700/liburan-nataru-1000-kendaraan-keluar-masuk-gerbang-tol-singosari-per-jam",
+              "srcDate": "4 Jan 2026"
+            },
+            {
+              "text": "Tujuh titik macet Batu Nataru 2025: Jl. Trunojoyo (exit Songgoriti), Simpang Tiga Bendo, Jl. Diponegoro (toko oleh-oleh), Simpang Empat Arhanud, Alun-alun Batu, Simpang Tiga Suhat, kawasan Santerra. Jatim Park 2 dan 3 juga padat.",
+              "src": "https://www.metrotvnews.com/read/NA0CrMQ6-liburan-ke-kota-batu-macet-ini-jalur-alternatifnya",
+              "srcDate": "26 Des 2025"
+            },
+            {
+              "text": "Jalur alternatif: Malang ke Jatim Park 2 via Krematorium, Tlekung, Oro-oro Ombo; Batu ke Malang via Oro-oro Ombo. Sebagian jalur curam dan berkelok.",
+              "src": "https://www.detik.com/jatim/berita/d-8284303/libur-tahun-baru-ini-jalur-alternatif-hindari-macet-di-kota-batu",
+              "srcDate": "30 Des 2025"
+            },
+            {
+              "text": "Polres Batu memakai contraflow di Pendem (Jl. Dewi Sartika) dan satu arah bila padat; dari Malang di Pertigaan Pendem bisa dialihkan lewat Jl. Ir Soekarno.",
+              "src": "https://jatimtimes.com/baca/351528/20251218/135000/liburan-panjang-polres-batu-perkuat-pengamanan-tempat-ibadah-dan-objek-wisata",
+              "srcDate": "18 Des 2025"
+            },
+            {
+              "text": "Hati-hati berkendara malam: Jl. Ir Soekarno (turunan curam, minim lampu), Jl. Panglima Sudirman, Jl. Rajek Wesi Klemuk termasuk titik rawan kecelakaan saat Nataru.",
+              "src": "https://www.detik.com/jatim/berita/d-8266545/catat-ini-5-titik-rawan-kecelakaan-di-kota-batu-saat-nataru",
+              "srcDate": "18 Des 2025"
+            },
+            {
+              "text": "Musim hujan: bawa jas hujan atau payung, jaket, dan alas kaki tidak licin. Malam tahun baru lalu jalan Bukit Bintang berlumpur sampai mobil selip.",
+              "src": "https://koran-jakarta.com/2026-01-01/kayutangan-malang-ramai-dikunjungi-wisatawan-di-malam-pergantian-tahun",
+              "srcDate": "1 Jan 2026"
+            }
+          ]
         }
       ]
     }

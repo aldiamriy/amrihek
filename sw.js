@@ -1,10 +1,11 @@
 'use strict';
 
-const VERSION = 'v31';
+const VERSION = 'v32';
 const SHELL = 'amrihek-shell-' + VERSION;
 const DATA = 'amrihek-data';
 const FONTS = 'amrihek-fonts';
 const STATE = 'amrihek-state';
+const PHOTOS = 'amrihek-photos';
 const SHELL_FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-32.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -40,6 +41,16 @@ self.addEventListener('fetch', (e) => {
       const hit = await c.match(e.request);
       const net = fetch(e.request).then((res) => { if (res.ok || res.type === 'opaque') c.put(e.request, res.clone()); return res; }).catch(() => hit);
       return hit || net;
+    }));
+    return;
+  }
+
+  // Foto tempat (Wikimedia Commons): cache dulu, supaya foto yang pernah dibuka tetap tampil saat sinyal lemah di lokasi.
+  if (url.hostname === 'upload.wikimedia.org') {
+    e.respondWith(caches.open(PHOTOS).then(async (c) => {
+      const hit = await c.match(e.request);
+      if (hit) return hit;
+      return fetch(e.request).then((res) => { if (res.ok || res.type === 'opaque') c.put(e.request, res.clone()); return res; });
     }));
     return;
   }

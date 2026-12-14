@@ -393,6 +393,7 @@ function renderTips() {
   el.innerHTML = `<h2 class="route__name">${flapHTML('hiburan')} ${esc(t.title)}</h2>
     <p class="stay__note">${esc(t.note)}</p>
     ${t.spots?.list?.length ? '<section id="spotBox" class="spot" aria-labelledby="spotTitle"></section>' : ''}
+    ${t.guide?.tabs?.length ? '<section id="guideBox" class="spot" aria-labelledby="guideTitle"></section>' : ''}
     ${t.plan ? '<div id="planBox" class="plan"></div>' : ''}
     ${t.tickets?.groups?.length ? '<section id="tixBox" class="tix" aria-labelledby="tixTitle"></section>' : ''}
     ${t.buy ? `<section class="plan__card buy" aria-labelledby="buyTitle">
@@ -417,6 +418,7 @@ function renderTips() {
       <p class="stay__note tips__src">${t.sources.map(link).join(', ')}.</p>
     </details>`;
   if (t.spots?.list?.length) renderSpots();
+  if (t.guide?.tabs?.length) renderGuide();
   if (t.plan) renderPlan();
   if (t.tickets?.groups?.length) renderTix();
 }
@@ -484,13 +486,118 @@ function renderSpots(refocus) {
       return `<p class="plan__head">${esc(l)}</p><ol class="spot__list">${rows.map(({ s, n }) => `
         <li class="spot__item">
           <span class="spot__badge spot__dot--${esc(s.slot)}" aria-hidden="true">${n}</span>
-          <span class="spot__body"><b>${esc(s.name)}</b>${s.hint ? `<span class="tips__tip">${esc(s.hint)}</span>` : ''}${price(s) ? `<span class="tix__pax">${esc(price(s))}, ${esc(dayShort(day))}</span>` : ''}</span>
+          <span class="spot__body">${placePhoto(s.photo, s.name)}<b>${esc(s.name)}</b>${s.hint ? `<span class="tips__tip">${esc(s.hint)}</span>` : ''}${price(s) ? `<span class="tix__pax">${esc(price(s))}, ${esc(dayShort(day))}</span>` : ''}${parkLine(s.park)}</span>
           <span class="spot__acts">
             <a class="btn btn--ghost btn--sm" href="${esc(spotMaps(s))}" target="_blank" rel="noopener noreferrer">Maps</a>
             ${tixGroup(s.id) ? `<button type="button" class="btn btn--ghost btn--sm" data-plan="tix" data-val="${esc(s.id)}">Tiket</button>` : ''}
           </span>
         </li>`).join('')}</ol>`;
-    }).join('')}`;
+    }).join('')}
+    ${sp.parkRules?.length ? `<p class="plan__head">Aturan parkir di Batu</p><ul class="buy__list">${sp.parkRules.map((x) => `<li>${esc(x.text)} (<a href="${esc(x.src)}" target="_blank" rel="noopener noreferrer">sumber</a>, ${esc(x.srcDate)})</li>`).join('')}</ul>` : ''}`;
+  if (refocus) $(refocus, box)?.focus({ preventScroll: true });
+}
+
+// Foto tempat dari Wikimedia Commons (lisensi bebas), dengan nama fotografer dan lisensinya sesuai syarat lisensi.
+// Tempat tanpa foto berlisensi bebas tidak diberi gambar pengganti supaya tidak menyesatkan.
+function placePhoto(ph, name) {
+  if (!ph?.thumb) return '';
+  return `<figure class="place__fig"><img class="place__img" src="${esc(ph.thumb)}" alt="Foto ${esc(ph.alt || name)}" loading="lazy" decoding="async"${ph.tw ? ` width="${+ph.tw}" height="${+ph.th}"` : ''}>
+    <figcaption class="place__cap">Foto${ph.alt ? ` ${esc(ph.alt)}` : ''}: <a href="${esc(ph.page)}" target="_blank" rel="noopener noreferrer">${esc(ph.author || 'Wikimedia Commons')}</a>, ${esc(ph.license || 'Wikimedia Commons')}</figcaption></figure>`;
+}
+function parkLine(pk) {
+  if (!pk || (!pk.motor && !pk.mobil && !pk.note)) return '';
+  const fee = [pk.motor && `motor ${pk.motor}`, pk.mobil && `mobil ${pk.mobil}`].filter(Boolean).join(', ');
+  return `<span class="tips__tip"><b>Parkir:</b> ${esc([fee, pk.note].filter(Boolean).join('. '))}${pk.src ? ` (<a href="${esc(pk.src)}" target="_blank" rel="noopener noreferrer">sumber</a>${pk.srcDate ? ', ' + esc(pk.srcDate) : ''})` : ''}</span>`;
+}
+// Panduan (kuliner, sarapan, sunrise/sunset, tahun baru): satu kerangka untuk semua kategori supaya cara bacanya sama.
+// Peta dibuat per kota karena Batu dan Kota Malang berjarak sekitar 15 km; peta gabungan menumpuk titik tiap kota di satu sudut.
+const GUIDE_CITY = { batu: 'Batu', malang: 'Kota Malang' };
+const guideUI = { tab: null, city: null };
+// Titik patokan abu-abu per kota supaya arah peta terbaca walau kategori hanya punya sedikit tempat.
+const GUIDE_REF = { batu: { name: 'Alun-alun Batu', lat: -7.87118, lng: 112.5269 }, malang: { name: 'Alun-alun Malang', lat: -7.98256, lng: 112.63084 } };
+const guideMaps = (p) => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.approx || p.lat == null ? `${p.name} ${GUIDE_CITY[p.city] || 'Malang'}` : `${p.lat},${p.lng}`);
+function guideSVG(rows, label, city) {
+  const ref = GUIDE_REF[city];
+  const pts = rows.filter(({ p }) => p.lat != null && p.lng != null);
+  if (!pts.length) return '';
+  // Patokan hanya dipakai bila tidak ada tempat yang praktis sama dengan alun-alun itu sendiri.
+  if (ref && !pts.some(({ p }) => Math.hypot(p.lat - ref.lat, p.lng - ref.lng) < 0.0008)) pts.push({ p: { ...ref, short: ref.name }, n: 0, ref: true });
+  // Skala dihitung dari sebaran titik kota itu, dengan ruang tepi untuk nama di kiri/kanan titik.
+  const W = 320, padX = 24, padY = 30, maxH = 420;
+  const lats = pts.map(({ p }) => p.lat), lngs = pts.map(({ p }) => p.lng);
+  const top = Math.max(...lats), bottom = Math.min(...lats), left = Math.min(...lngs), right = Math.max(...lngs);
+  const k = Math.min((W - padX * 2) / Math.max(right - left, 0.002), (maxH - padY * 2) / Math.max(top - bottom, 0.002));
+  const H = Math.round(Math.max((top - bottom) * k + padY * 2, 160));
+  const offX = (W - (right - left) * k) / 2;
+  const offY = (H - (top - bottom) * k) / 2;
+  const pos = pts.map(({ p }) => [offX + (p.lng - left) * k, offY + (top - p.lat) * k]);
+  // Tempat yang berjarak beberapa ratus meter bisa bertumpuk; titik yang lebih rapat dari 30 px didorong menjauh
+  // sedikit demi sedikit. Posisinya jadi perkiraan, tetapi tautan Maps tetap memakai koordinat asli.
+  for (let it = 0; it < 60; it++) {
+    for (let i = 0; i < pos.length; i++) for (let j = i + 1; j < pos.length; j++) {
+      const dx = pos[j][0] - pos[i][0], dy = pos[j][1] - pos[i][1], d = Math.hypot(dx, dy) || 0.01;
+      if (d < 30) { const m = (30 - d) / 2, ux = dx / d, uy = dy / d; pos[i][0] -= ux * m; pos[i][1] -= uy * m; pos[j][0] += ux * m; pos[j][1] += uy * m; }
+    }
+    for (const q of pos) { q[0] = Math.min(Math.max(q[0], 14), W - 14); q[1] = Math.min(Math.max(q[1], 14), H - 14); }
+  }
+  // Nama ditaruh di sisi pertama yang tidak menabrak titik atau nama lain dan tidak keluar kanvas.
+  const SIDES = { r: (x, y, w) => [x + 15, y + 4, 'start', x + 15, y - 8, w], l: (x, y, w) => [x - 15, y + 4, 'end', x - 15 - w, y - 8, w], t: (x, y, w) => [x, y - 16, 'middle', x - w / 2, y - 28, w], b: (x, y, w) => [x, y + 24, 'middle', x - w / 2, y + 12, w], bs: (x, y, w) => [x - 10, y + 26, 'start', x - 10, y + 14, w], ts: (x, y, w) => [x - 10, y - 16, 'start', x - 10, y - 28, w] };
+  const boxes = pos.map(([x, y]) => [x - 12, y - 12, 24, 24]);
+  // Nilai tabrakan = luas tumpang tindih; keluar kanvas dihitung sangat besar. Bila semua sisi menabrak, dipilih yang paling sedikit.
+  const over = (b) => (b[0] < 2 || b[0] + b[2] > W - 2 || b[1] < 2 || b[1] + 14 > H - 2 ? 1e6 : 0)
+    + boxes.reduce((t, o) => t + Math.max(0, Math.min(b[0] + b[2], o[0] + o[2]) - Math.max(b[0], o[0])) * Math.max(0, Math.min(b[1] + 14, o[1] + o[3]) - Math.max(b[1], o[1])), 0);
+  const labels = pts.map(({ p }, i) => {
+    const [x, y] = pos[i];
+    const w = String(p.short || p.name).length * 6.3;
+    const order = [p.lab, x > W * 0.55 ? 'l' : 'r', 'r', 'l', 't', 'b', 'bs', 'ts'].filter(Boolean);
+    let pick = null, best = Infinity;
+    for (const sd of order) { const c = SIDES[sd](x, y, w); const v = over([c[3], c[4], c[5], 14]); if (v < best) { best = v; pick = c; } if (!v) break; }
+    boxes.push([pick[3], pick[4], pick[5], 14]);
+    return pick;
+  });
+  return `<svg class="spot__map" viewBox="0 0 ${W} ${H}" role="group" aria-label="Peta ${esc(label)}">
+    <rect class="spot__bg" x="0" y="0" width="${W}" height="${H}" rx="10"/>
+    ${pts.map(({ p, n, ref: isRef }, i) => {
+      const [x, y] = pos[i];
+      const [lx, ly, anchor] = labels[i];
+      if (isRef) return `<g aria-hidden="true"><rect class="spot__ref" x="${x - 6}" y="${y - 6}" width="12" height="12" rx="2"/><text class="spot__area" x="${lx}" y="${ly}" text-anchor="${anchor}">${esc(p.name)}</text></g>`;
+      const slot = SPOT_SLOT[p.slot] ? p.slot : 'siang';
+      return `<a href="${esc(guideMaps(p))}" target="_blank" rel="noopener noreferrer" aria-label="${n}. ${esc(p.name)}, buka di Google Maps">
+        <circle class="spot__dot spot__dot--${slot}" cx="${x}" cy="${y}" r="11"/>
+        <text class="spot__num spot__num--${slot}" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central">${n}</text>
+        <text class="spot__lbl" x="${lx}" y="${ly}" text-anchor="${anchor}">${esc(p.short || p.name)}</text></a>`;
+    }).join('')}
+  </svg>`;
+}
+function renderGuide(refocus) {
+  const box = $('#guideBox');
+  const gd = state.data?.tips?.guide;
+  if (!box || !gd?.tabs?.length) return;
+  const tab = gd.tabs.find((t) => t.id === guideUI.tab) || gd.tabs[0];
+  const cities = Object.keys(GUIDE_CITY).filter((c) => tab.items.some((p) => p.city === c));
+  const city = cities.includes(guideUI.city) ? guideUI.city : cities[0];
+  // Nomor tetap per kategori (bukan per kota) supaya nomor di peta dan daftar tidak berubah saat ganti kota.
+  const rows = tab.items.map((p, i) => ({ p, n: i + 1 })).filter(({ p }) => !cities.length || p.city === city);
+  const line = (lbl, v) => v ? `<span class="tips__tip"><b>${esc(lbl)}:</b> ${esc(v)}</span>` : '';
+  box.innerHTML = `<h2 class="stay__city" id="guideTitle">${esc(gd.title)}</h2>
+    <p class="plan__hint">${esc(gd.note)}</p>
+    <div class="plan__opts" role="radiogroup" aria-label="Kategori panduan">${gd.tabs.map((t) =>
+      `<button type="button" class="plan__opt" role="radio" aria-checked="${t.id === tab.id}" data-plan="guidetab" data-val="${esc(t.id)}">${esc(t.label)}</button>`).join('')}</div>
+    ${tab.note ? `<p class="plan__hint">${esc(tab.note)}</p>` : ''}
+    ${cities.length > 1 ? `<div class="plan__opts" role="radiogroup" aria-label="Kota">${cities.map((c) =>
+      `<button type="button" class="plan__opt" role="radio" aria-checked="${c === city}" data-plan="guidecity" data-val="${c}">${esc(GUIDE_CITY[c])}</button>`).join('')}</div>` : ''}
+    ${guideSVG(rows, `${tab.label}${city ? ', ' + GUIDE_CITY[city] : ''}`, city)}
+    <ol class="spot__list">${rows.map(({ p, n }) => `
+      <li class="spot__item">
+        <span class="spot__badge spot__dot--${SPOT_SLOT[p.slot] ? p.slot : 'siang'}" aria-hidden="true">${n}</span>
+        <span class="spot__body">${placePhoto(p.photo, p.name)}<b>${esc(p.name)}${p.approx ? ' (titik perkiraan)' : ''}</b>
+          ${p.sub ? `<span class="tips__tip">${esc(p.sub)}</span>` : ''}
+          ${p.price ? `<span class="guide__price">${esc(p.price)}</span>` : ''}
+          ${line('Jam', p.hours)}${parkLine(p.park)}${line('Tips', p.tip)}
+          ${p.src ? `<span class="tips__tip">Sumber: <a href="${esc(p.src)}" target="_blank" rel="noopener noreferrer">${esc(p.srcLabel || new URL(p.src).hostname.replace(/^www\./, ''))}</a>${p.srcDate ? `, ${esc(p.srcDate)}` : ''}</span>` : ''}</span>
+        <span class="spot__acts"><a class="btn btn--ghost btn--sm" href="${esc(guideMaps(p))}" target="_blank" rel="noopener noreferrer">Maps</a></span>
+      </li>`).join('')}</ol>
+    ${tab.tips?.length ? `<p class="plan__head">Tips</p><ul class="buy__list">${tab.tips.map((x) => `<li>${esc(x.text)}${x.src ? ` (<a href="${esc(x.src)}" target="_blank" rel="noopener noreferrer">sumber</a>${x.srcDate ? `, ${esc(x.srcDate)}` : ''})` : ''}</li>`).join('')}</ul>` : ''}`;
   if (refocus) $(refocus, box)?.focus({ preventScroll: true });
 }
 
@@ -503,6 +610,8 @@ function planState() {
 function setPlan(kind, val) {
   if (kind === 'tixpick') return pickTix(val, false);
   if (kind === 'tix') return pickTix(val, true);
+  if (kind === 'guidetab') { guideUI.tab = val; guideUI.city = null; return renderGuide(`[data-plan="guidetab"][data-val="${val}"]`); }
+  if (kind === 'guidecity') { guideUI.city = val; return renderGuide(`[data-plan="guidecity"][data-val="${val}"]`); }
   if (kind === 'spotview') { spotView = SPOT_VIEWS[val] ? val : 'semua'; return renderSpots(`[data-plan="spotview"][data-val="${val}"]`); }
   const s = planState();
   // Tanggal tiket dan jumlah orang dipakai juga oleh perencana, jadi keduanya digambar ulang dan fokus dikembalikan ke tombolnya.
@@ -1109,6 +1218,9 @@ function bind() {
     b.disabled = false; b.textContent = 'Perbarui';
     if (!state.error) toast('Papan dan kabar sudah terbaru');
   });
+
+  // Foto yang gagal dimuat (offline pertama kali, server foto sibuk) disembunyikan, supaya tidak tampil kotak kosong.
+  document.addEventListener('error', (e) => { if (e.target.matches?.('.place__img')) e.target.closest('figure').hidden = true; }, true);
 
   document.addEventListener('click', (e) => {
     const cp = e.target.closest('[data-copy]');

@@ -537,6 +537,7 @@ legend .plan__hint { display: inline; margin: 0 0 0 4px; }
 .spot__box { fill: none; stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 3; }
 .spot__area { font: 600 11px var(--f-body); fill: var(--muted); }
 .spot__mini { fill: var(--muted); }
+.spot__ref { fill: var(--muted); }
 /* Garis tepi warna kanvas di belakang nama supaya tetap terbaca bila lewat dekat titik lain. */
 .spot__lbl { font: 600 11px var(--f-body); fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
 .spot__dot { stroke: var(--ink); stroke-width: 1; }
@@ -554,6 +555,12 @@ legend .plan__hint { display: inline; margin: 0 0 0 4px; }
 .spot__item { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 10px; align-items: start; padding: 8px 0; border-top: 1px solid var(--line); }
 .spot__badge { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--ink); display: grid; place-items: center; font: 700 .8rem/1 var(--f-mono); }
 .spot__body { display: grid; gap: 2px; }
+/* Foto tempat selebar kolom isi dengan rasio tetap supaya daftar tidak melompat saat gambar dimuat. */
+.place__fig { margin: 0 0 6px; display: grid; gap: 2px; }
+.place__img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); display: block; }
+.place__cap { font-size: .74rem; color: var(--muted); }
+/* Harga di panduan bisa berupa kalimat (rentang, catatan sumber), jadi memakai huruf isi tebal, bukan mono seperti angka tiket. */
+.guide__price { font-weight: 700; font-size: .95rem; }
 .spot__acts { grid-column: 2; display: flex; flex-wrap: wrap; gap: 8px; }
 /* Saran waktu beli: kartu biasa dengan daftar bernomor, urutan = prioritas saran. */
 .buy { display: grid; gap: 8px; margin: 0 0 12px; }
