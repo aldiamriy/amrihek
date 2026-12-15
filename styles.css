@@ -311,6 +311,11 @@ main { padding: var(--gap); outline: none; }
 .sources { display: grid; gap: 28px; }
 .src h2 { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font: 700 1.3rem var(--f-display); }
 .src ul { list-style: none; padding: 0; margin: 0; border-top: 3px solid var(--ink); }
+/* Logo aplikasi di depan nama: warna merek Shopee (#EE4D2D, kontras 3.6:1 di latar terang, 4.9:1 di gelap). */
+.app-name { display: inline-flex; align-items: center; gap: .3em; }
+.app-ico { width: 1.1em; height: 1.1em; flex: none; }
+.app-ico--shopee { fill: #EE4D2D; }
+.src a span.app-name { color: inherit; font-weight: inherit; font-size: inherit; }
 .src li { border-bottom: 1px solid var(--line); }
 .src a { display: flex; justify-content: space-between; gap: 8px; align-items: center; min-height: 48px; padding: 6px 4px; text-decoration: none; font-weight: 600; }
 .src a:hover { background: var(--surface); }
