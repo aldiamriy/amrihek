@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2254,21 +2254,6 @@
       "addedAt": "2026-12-13"
     },
     {
-      "id": "auto-7pmfkr",
-      "category": "barang",
-      "app": "Indomaret",
-      "title": "Promo Indomaret hingga 16 Desember 2026, Ada Diskon 40%",
-      "detail": "Sumber: MetroTVNews.com, 13 Des. Buka sumber untuk syarat dan periode lengkap.",
-      "code": null,
-      "discount": "Diskon 40%",
-      "minSpend": null,
-      "validUntil": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdzlmelZsNXYzZkdyaVltU2hhYm1EWkoydU1hcG9qanh1ZHNaWFRVQXZQdzVSZGZsNC1Ra3F1d0xRc2JrUmRFZlowOE9kdVk1a0Y5M0lVTC1OajVINUc1b2VHYVRaS3dCWGlwQ1F3WUdYV2RRM0Fwdm92SEN4NHl0RjZpTnFuTTdOdkRJMmNUQkgwdVNWV2VvN1Fkcw?oc=5",
-      "verified": false,
-      "auto": true,
-      "addedAt": "2026-12-14"
-    },
-    {
       "id": "auto-1gz0he",
       "category": "kereta",
       "app": "KAI",
@@ -2357,6 +2342,36 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-16"
+    },
+    {
+      "id": "auto-13pwvll",
+      "category": "pesawat",
+      "app": "Garuda",
+      "title": "Garuda Indonesia Diskon Tiket hingga Rp1,31 Juta, Ini Syaratnya",
+      "detail": "Sumber: MetroTVNews.com, 16 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Hingga Rp1,31 Juta",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjRKak9KVWltcU95NmdfQWxLdmFXV0FjZXZtRXMwcUp5NHQzT083VmxWY1VNREJmeXMwVVU5ZEppTDdBcWJ5NUk2M1ZiaGoxYW5XRURhaFMzVm9tWUtZRUozZEVILWlGV2lOQmNlM19iMDc5Um9kdndRRmw2ajBfM00tM1J1bk1wQ0lxaWU4T3Y4WlhqSUFwY0JZS2RRSXRGNzFzZVp1SQ?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-17"
+    },
+    {
+      "id": "auto-p8qyz9",
+      "category": "barang",
+      "app": "Indomaret",
+      "title": "Promo Indomaret Harga Spesial 15-28 Desember 2026, Lasegar-Emeron BT21 Diskon 50%",
+      "detail": "Sumber: kontan.co.id, 16 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Diskon 50%",
+      "minSpend": null,
+      "validUntil": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcE1DRmxOWDgzTVJ5YXo0Q2htMUExUGpLUDlIVUV2enR3MUNLMElDamRueV96ajRzWUZvVlZOQk5VNDZjZlZENUtkNzY0ejFkaHBteU0wVEszWDMwejk5RHQtQTU0d3NOUGFiZUhSbVpVZ1VjLWRWNEhPcGswZUxQN1JCbm5zazZJd0lVRGJwWWxBX3k2XzNIUXJxc1BMMzNPbi1Qc2JPTkluUFZUVm5KaGJyY3dtUQ?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-17"
     }
   ],
   "sources": [
@@ -3366,7 +3381,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-16T08:43:20.989Z",
+  "autoAt": "2026-12-16T19:31:19.528Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
