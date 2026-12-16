@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2327,6 +2327,36 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-15"
+    },
+    {
+      "id": "auto-qpabuz",
+      "category": "barang",
+      "app": "Blibli",
+      "title": "Promo Blibli BRI Bank Day Diskon hingga Rp2 Juta",
+      "detail": "Sumber: katalogpromosi.com, 16 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Hingga Rp2 Juta",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://katalogpromosi.com/promo-blibli-bri-bank-day-diskon-hingga-rp2-juta/",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-16"
+    },
+    {
+      "id": "auto-dpggzi",
+      "category": "minuman",
+      "app": "Bakmi GM",
+      "title": "Promo Bakmi GM HUT BRI ke-131 Paket Hemat Rp131.000",
+      "detail": "Sumber: katalogpromosi.com, 16 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Diskon Rp131.000",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://katalogpromosi.com/promo-bakmi-gm-hut-bri-ke-131-paket-hemat-rp131-000/",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-16"
     }
   ],
   "sources": [
@@ -3336,7 +3366,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-14T19:41:04.683Z",
+  "autoAt": "2026-12-16T08:43:20.989Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
