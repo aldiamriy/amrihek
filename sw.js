@@ -1,6 +1,6 @@
 'use strict';
 
-const VERSION = 'v36';
+const VERSION = 'v37';
 const SHELL = 'amrihek-shell-' + VERSION;
 const DATA = 'amrihek-data';
 const FONTS = 'amrihek-fonts';

@@ -20,6 +20,13 @@ const catIcon = (k) => CAT[k] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidde
 // Logo dari Simple Icons (CC0).
 const SHOPEE_LOGO = 'M15.9414 17.9633c.229-1.879-.981-3.077-4.1758-4.0969-1.548-.528-2.277-1.22-2.26-2.1719.065-1.056 1.048-1.825 2.352-1.85a5.2898 5.2898 0 0 1 2.8838.89c.116.072.197.06.263-.039.09-.145.315-.494.39-.62.051-.081.061-.187-.068-.281-.185-.1369-.704-.4149-.983-.5319a6.4697 6.4697 0 0 0-2.5118-.514c-1.909.008-3.4129 1.215-3.5389 2.826-.082 1.1629.494 2.1078 1.73 2.8278.262.152 1.6799.716 2.2438.892 1.774.552 2.695 1.5419 2.478 2.6969-.197 1.047-1.299 1.7239-2.818 1.7439-1.2039-.046-2.2878-.537-3.1278-1.19l-.141-.11c-.104-.08-.218-.075-.287.03-.05.077-.376.547-.458.67-.077.108-.035.168.045.234.35.293.817.613 1.134.775a6.7097 6.7097 0 0 0 2.8289.727 4.9048 4.9048 0 0 0 2.0759-.354c1.095-.465 1.8029-1.394 1.9449-2.554zM11.9986 1.4009c-2.068 0-3.7539 1.95-3.8329 4.3899h7.6657c-.08-2.44-1.765-4.3899-3.8328-4.3899zm7.8516 22.5981-.08.001-15.7843-.002c-1.074-.04-1.863-.91-1.971-1.991l-.01-.195L1.298 6.2858a.459.459 0 0 1 .45-.494h4.9748C6.8448 2.568 9.1607 0 11.9996 0c2.8388 0 5.1537 2.5689 5.2757 5.7898h4.9678a.459.459 0 0 1 .458.483l-.773 15.5883-.007.131c-.094 1.094-.979 1.9769-2.0709 2.0059z';
 const isShopee = (p) => /shopee|spaylater/i.test(`${p.app || ''} ${p.title || ''}`);
+// Sub-jenis promo Shopee untuk saringan kecil di panel Shopee.
+const shopeeKind = (p) => {
+  const t = `${p.app || ''} ${p.title || ''}`;
+  if (/shopeefood/i.test(t)) return 'food';
+  if (/shopeepay|spaylater/i.test(t)) return 'pay';
+  return 'shop';
+};
 const catName = (k) => k === 'shopee' ? 'Shopee' : CAT[k].label;
 const flapHTML = (k, extra = '') => `<span class="flap flap--${esc(k)}${extra}">${catIcon(k)}${CAT[k]?.code ?? '?'}</span>`;
 function segHTML(attr) {
@@ -79,6 +86,7 @@ const state = {
   data: null,
   error: null,
   cat: 'all',
+  shopeeSub: 'all',
   q: '',
   sort: 'expiry',
   showExpired: false,
@@ -155,7 +163,7 @@ function markNew() {
 function filtered(list) {
   const q = state.q.trim().toLowerCase();
   return list
-    .filter((p) => state.cat === 'all' || (state.cat === 'shopee' ? isShopee(p) : p.category === state.cat))
+    .filter((p) => state.cat === 'all' || (state.cat === 'shopee' ? isShopee(p) && (state.shopeeSub === 'all' || shopeeKind(p) === state.shopeeSub) : p.category === state.cat))
     .filter((p) => !state.big || isBigPromo(p))
     .filter((p) => !state.route || onMyRoute(p))
     .filter((p) => state.showExpired || statusOf(p).key !== 'expired')
@@ -275,6 +283,7 @@ function renderBoard() {
 
   renderRoutes();
   renderStays();
+  renderShopee();
   renderGoshow();
   renderIntl();
   renderTips();
@@ -319,6 +328,116 @@ function renderRoutes() {
         </li>`).join('')}
       </ol>
     </section>`).join('');
+}
+
+/* ---------- Panel Shopee ---------- */
+// Muncul saat tombol Shopee dipilih. Dibangun sekali lalu hanya diperbarui, supaya isian kalkulator dan fokus tidak hilang saat papan digambar ulang.
+// Panel ini sengaja di luar #board (aria-live) agar hitung mundur tidak dibacakan pembaca layar tiap menit.
+const SHOPEE_SUBS = [['all', 'Semua'], ['shop', 'Belanja'], ['food', 'ShopeeFood'], ['pay', 'ShopeePay & SPayLater']];
+const wibDate = (y, m, d, h = 0, mi = 0) => new Date(Date.UTC(y, m - 1, d, h - 7, mi));
+const wibNow = () => { const n = new Date(Date.now() + 7 * 3600e3); return { y: n.getUTCFullYear(), m: n.getUTCMonth() + 1, d: n.getUTCDate() }; };
+// Momen promo yang berulang. Jam Live XTRA dari detik; tanggal kembar dan tanggal 25 (gajian) adalah pola kampanye, isi promonya tetap cek di aplikasi.
+function shopeeMoments() {
+  const now = Date.now(), { y, m, d } = wibNow();
+  const live = [wibDate(y, m, d, 12), wibDate(y, m, d, 20), wibDate(y, m, d + 1, 12)].find((t) => t > now);
+  let twin = null;
+  for (let k = 0; k < 13 && !twin; k++) { const mm = ((m - 1 + k) % 12) + 1, yy = y + Math.floor((m - 1 + k) / 12), t = wibDate(yy, mm, mm); if (t > now) twin = { t, label: `${mm}.${mm}` }; }
+  const pay = [wibDate(y, m, 25), wibDate(y, m + 1, 25)].find((t) => t > now);
+  return [
+    { id: 'live', name: 'Shopee Live XTRA', t: live, hours: 1, note: 'Promo di Shopee Live tiap hari pukul 12.00 dan 20.00 WIB.', src: 'https://inet.detik.com/cyberlife/d-7209090/serbu-shopee-live-diskon-murah-hingga-80-hadir-2-kali-setiap-hari', srcLabel: 'detik' },
+    { id: 'twin', name: `Tanggal kembar ${twin.label}`, t: twin.t, hours: 2, note: 'Shopee biasa membuat kampanye besar di tanggal kembar, mulai tengah malam. Klaim voucher sejak sehari sebelumnya.' },
+    { id: 'pay', name: 'Tanggal gajian (25)', t: pay, hours: 2, note: 'Promo gajian biasanya mulai tanggal 25, contohnya ShopeeFood Gajian Makan Murah 25 sampai 27 Des di papan ini.' },
+  ];
+}
+const fmtWhen = (t) => new Intl.DateTimeFormat('id-ID', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Jakarta' }).format(t).replace(/\./g, ':').replace(/(\d+):(\d+)$/, '$1.$2') + ' WIB';
+function fmtLeft(ms) {
+  const mins = Math.max(0, Math.round(ms / 60000)), dd = Math.floor(mins / 1440), hh = Math.floor((mins % 1440) / 60), mm = mins % 60;
+  if (dd) return `${dd} hari ${hh} jam lagi`;
+  if (hh) return `${hh} jam ${mm} menit lagi`;
+  return mins ? `${mm} menit lagi` : 'mulai sekarang';
+}
+// Tautan Google Kalender biasa (tanpa data pribadi), supaya pengingat ada di HP walau aplikasi ini tertutup.
+const calLink = (mo) => {
+  const f = (t) => new Date(t).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+  return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(mo.name + ' (Shopee)') + '&dates=' + f(mo.t) + '/' + f(+mo.t + mo.hours * 3600e3) + '&details=' + encodeURIComponent(mo.note);
+};
+const numIn = (v) => Number(String(v || '').replace(/\D/g, '')) || 0;
+function shopeeCalc() {
+  const f = $('#shCalc'); if (!f) return;
+  const v = (n) => numIn(f.elements[n].value);
+  const price = v('price'), disc = v('disc'), cap = v('cap'), extra = v('extra'), ship = v('ship'), shipOff = v('shipOff'), coin = v('coin');
+  const pct = f.elements.discType.value === 'pct';
+  let shopOff = pct ? Math.round(price * Math.min(disc, 100) / 100) : disc;
+  if (pct && cap) shopOff = Math.min(shopOff, cap);
+  shopOff = Math.min(shopOff, price);
+  const goods = Math.max(0, price - shopOff - extra);
+  const total = Math.max(0, goods + Math.max(0, ship - shipOff) - coin);
+  const saved = price + ship - total;
+  const out = $('#shResult');
+  if (!price) { out.innerHTML = 'Isi harga barang untuk melihat total.'; return; }
+  out.innerHTML = `<span class="shopee__total">Bayar ${fmtRp(total)}</span>
+    <span>Hemat ${fmtRp(saved)}${price + ship ? ` (${Math.round(saved / (price + ship) * 100)}%)` : ''}: voucher toko ${fmtRp(shopOff)}, tambahan ${fmtRp(Math.min(extra, price - shopOff))}, ongkir ${fmtRp(Math.min(shipOff, ship))}, koin ${fmtRp(Math.min(coin, goods + Math.max(0, ship - shipOff)))}.</span>`;
+}
+function renderShopee() {
+  const el = $('#shopeeBoard');
+  el.hidden = state.cat !== 'shopee' || !state.data;
+  if (el.hidden) return;
+  if (!el.dataset.built) {
+    el.dataset.built = '1';
+    el.innerHTML = `<h2 class="route__name">Alat Shopee</h2>
+      <div class="shopee__subs" role="radiogroup" aria-label="Jenis promo Shopee" id="shSubs"></div>
+      <h3 class="shopee__h">Jam promo berikutnya</h3>
+      <ol class="shopee__moments" id="shMoments"></ol>
+      <h3 class="shopee__h">Hitung harga akhir</h3>
+      <form class="shopee__calc" id="shCalc" novalidate>
+        <label class="field">Harga barang (Rp)<input name="price" inputmode="numeric" autocomplete="off" placeholder="contoh 134442"></label>
+        <fieldset class="shopee__disc"><legend>Voucher toko</legend>
+          <div class="shopee__row">
+            <input name="disc" inputmode="numeric" autocomplete="off" aria-label="Besar voucher toko" placeholder="0">
+            <select name="discType" aria-label="Satuan voucher toko"><option value="pct">%</option><option value="rp">Rp</option></select>
+          </div>
+        </fieldset>
+        <label class="field">Maks. potongan voucher % (Rp, opsional)<input name="cap" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+        <label class="field">Diskon tambahan / voucher Shopee (Rp)<input name="extra" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+        <label class="field">Ongkir (Rp)<input name="ship" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+        <label class="field">Potongan gratis ongkir (Rp)<input name="shipOff" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+        <label class="field">Koin Shopee dipakai (Rp)<input name="coin" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+        <output class="shopee__result" id="shResult" for="shCalc" aria-live="polite"></output>
+        <button type="reset" class="btn btn--ghost btn--sm">Kosongkan</button>
+      </form>
+      <p class="plan__hint">Kalkulator hanya menjumlah angka yang Anda isi. Syarat voucher (minimal belanja, kuota) tetap ikut ketentuan di aplikasi.</p>`;
+    el.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-shsub]'); if (!b) return;
+      state.shopeeSub = b.dataset.shsub; renderBoard(); $(`[data-shsub="${state.shopeeSub}"]`)?.focus();
+    });
+    el.addEventListener('keydown', (e) => {
+      const b = e.target.closest('[data-shsub]'); if (!b || !['ArrowRight', 'ArrowLeft'].includes(e.key)) return;
+      const i = SHOPEE_SUBS.findIndex(([k]) => k === b.dataset.shsub), n = SHOPEE_SUBS[(i + (e.key === 'ArrowRight' ? 1 : SHOPEE_SUBS.length - 1)) % SHOPEE_SUBS.length][0];
+      state.shopeeSub = n; renderBoard(); $(`[data-shsub="${n}"]`)?.focus();
+    });
+    const f = $('#shCalc');
+    f.addEventListener('input', shopeeCalc);
+    f.addEventListener('change', shopeeCalc);
+    f.addEventListener('reset', () => setTimeout(shopeeCalc));
+    f.addEventListener('submit', (e) => e.preventDefault());
+    shopeeCalc();
+    // Hitung mundur diperbarui tiap 30 detik saja selama panel terlihat.
+    setInterval(() => { if (!el.hidden) renderMoments(); }, 30000);
+  }
+  const live = (state.data.promos || []).filter((p) => isShopee(p) && statusOf(p).key !== 'expired');
+  const count = (k) => k === 'all' ? live.length : live.filter((p) => shopeeKind(p) === k).length;
+  $('#shSubs').innerHTML = SHOPEE_SUBS.map(([k, l]) => `<button type="button" role="radio" class="chip" data-shsub="${k}" aria-checked="${state.shopeeSub === k}" tabindex="${state.shopeeSub === k ? 0 : -1}">${l} <span class="shopee__n">${count(k)}</span></button>`).join('');
+  renderMoments();
+}
+function renderMoments() {
+  const now = Date.now();
+  $('#shMoments').innerHTML = shopeeMoments().map((mo) => `<li class="shopee__moment">
+    <span class="shopee__mname">${esc(mo.name)}</span>
+    <span class="shopee__left">${fmtLeft(mo.t - now)}</span>
+    <span class="shopee__when">${esc(fmtWhen(mo.t))}</span>
+    <span class="shopee__note">${esc(mo.note)}${mo.src ? ` (<a href="${esc(mo.src)}" target="_blank" rel="noopener noreferrer">${esc(mo.srcLabel)}</a>)` : ''}</span>
+    <a class="btn btn--ghost btn--sm" href="${esc(calLink(mo))}" target="_blank" rel="noopener noreferrer">Simpan ke kalender</a>
+  </li>`).join('');
 }
 
 // Papan penginapan hemat per kota: tampil di kategori Penginapan atau saat "Rute & kota saya" aktif.

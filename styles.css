@@ -371,6 +371,30 @@ main { padding: var(--gap); outline: none; }
 .toast.is-on { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
+/* Panel Shopee: sub-filter, jam promo, kalkulator. Kartu memakai pola .route__leg agar sejalan dengan panel kategori lain. */
+.shopee { border-top: 3px solid var(--ink); margin-top: 12px; }
+.shopee__subs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.chip[aria-checked="true"] { border-color: var(--ink); background: var(--ink); color: var(--paper); }
+.shopee__n { font: 600 .8rem var(--f-mono); opacity: .85; }
+.shopee__h { font: 700 1.05rem/1.2 var(--f-display); margin: 6px 0 8px; }
+.shopee__moments { list-style: none; margin: 0 0 16px; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.shopee__moment { display: grid; gap: 4px; align-content: start; padding: 12px; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--r-md); }
+.shopee__moment .btn { justify-self: start; margin-top: 4px; }
+.shopee__mname { font-weight: 700; }
+/* Sisa waktu memakai huruf mono seperti jam papan, karena angkanya berubah dan perlu sejajar. */
+.shopee__left { font: 700 1.1rem var(--f-mono); }
+.shopee__when { font: 500 .88rem var(--f-mono); color: var(--muted); }
+.shopee__note { font-size: .9rem; color: var(--muted); }
+.shopee__calc { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); align-items: end; margin: 0 0 8px; }
+.shopee__disc { border: 0; margin: 0; padding: 0; display: grid; gap: 4px; font-weight: 600; font-size: .92rem; min-width: 0; }
+.shopee__disc legend { padding: 0; margin-bottom: 4px; }
+.shopee__row { display: grid; grid-template-columns: 1fr 5.5em; gap: 6px; }
+.shopee__row input, .shopee__row select { min-height: 44px; padding: 0 10px; border: 1.5px solid var(--line); border-radius: var(--r-md); background: var(--surface); color: var(--ink); font: inherit; font-weight: 400; min-width: 0; }
+.shopee__row input:focus, .shopee__row select:focus { border-color: var(--ink); }
+.shopee__result { grid-column: 1 / -1; display: grid; gap: 4px; padding: 12px; border: 1.5px solid var(--ink); border-radius: var(--r-md); background: var(--surface); font-size: .92rem; }
+.shopee__total { font: 700 1.3rem var(--f-mono); }
+.shopee__calc .btn { justify-self: start; }
+
 /* Papan rute pesawat: satu baris per kaki perjalanan, kode bandara di ubin flap */
 .route { padding: 16px 0 8px; border-bottom: 3px solid var(--ink); }
 .route__trip + .route__trip { margin-top: 20px; }
