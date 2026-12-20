@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2402,6 +2402,36 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-17"
+    },
+    {
+      "id": "auto-1anipn6",
+      "category": "hiburan",
+      "app": "KAI",
+      "title": "Libur Nataru 2026/2027 Makin Seru! KAI Wisata Hadirkan Santa on Train hingga Gratis Tiket Masuk Lawang Sewu",
+      "detail": "Sumber: About Semarang, 20 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Gratis (cek syarat)",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaU9SZTg2d0xZSC1oQlhUSWYwQTdCRENlbXpxNmNGakhOMnh5dGdCRTNZbC1zQmtWa1hyX2lFOHVaR3BUQmJMc3dLRWVveW5NU0N0MEhfN2dMVnZxS0RJcVdnNm9NdXdudnpkcC1wT1l0SVl5SWJSV0FncUlYbGxPV04zNEc5dHR0Y0NhLVYya2RfcG50b3ZEbm5tYWV5M29rQUdNWjRvWEo0WUVuVWM5V3JfeDc2UkhFMU5NV25iLXZ3NDdYb2pZTHNVeUs?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "id": "auto-1kzn7ha",
+      "category": "pakaian",
+      "app": "Uniqlo",
+      "title": "CitraRaya Tangerang Tawarkan Rumah Mulai Rp649 Jutaan, Ada Promo Free PPN hingga Hadiah Uniqlo",
+      "detail": "Sumber: Tribunbanten.com, 20 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Cuma Rp649 Juta",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGJJTU1lVTFQQXNrTndDZ3lyeWhUNHRQNTRScHh2eWw5a245allCcWdoeXVXdURCOWJJQzJhWndPSTNOYVY5dkEyam9PcHBjbWY0WDQtem1VWnl4YjQ4UjBaLTRPaFJOSU1Hb1JBcnhkbTJCSnFMS0JTOGNLdmlnSVVQNUVFTy0wYXJGYUoyTmJ6NDdBdW5rd0RuSjU4YjFjNC1Xd2ZSN045Q3YzQXBIaWxDWjRwemg0MXdRRzlqWWFMT0Z2Y1ctOTdTdU5wc2x4dUhudG85b0hVajc3?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-20"
     }
   ],
   "sources": [
@@ -3411,7 +3441,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-17T10:07:20.737Z",
+  "autoAt": "2026-12-20T05:18:53.587Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
