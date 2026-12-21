@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2432,6 +2432,21 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-20"
+    },
+    {
+      "id": "auto-1qmv821",
+      "category": "makanan",
+      "app": "Richeese",
+      "title": "Promo Richeese Factory Buy 3 Free 1 Combo Mulai Rp118.636",
+      "detail": "Sumber: katalogpromosi.com, 21 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Cuma Rp118.636",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://katalogpromosi.com/promo-richeese-factory-buy-3-free-1-combo-mulai-rp118-636/",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-21"
     }
   ],
   "sources": [
@@ -3441,7 +3456,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-20T05:18:53.587Z",
+  "autoAt": "2026-12-21T10:53:56.625Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
