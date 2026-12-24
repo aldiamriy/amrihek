@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2387,6 +2387,21 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-23"
+    },
+    {
+      "id": "auto-1ut0m11",
+      "category": "pakaian",
+      "app": "Matahari",
+      "title": "Sambut Natal dan Tahun Baru, Matahari Department Store Sorong Tawarkan Diskon hingga 70 Persen",
+      "detail": "Sumber: Radar Sorong, 24 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Hingga 70%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNllwRThMNHFMMkhUakpoSmdocDB4UzBsc05VYXl1U0FyT19MdmFBVE5xS2I5MHpoRWUyV1ROQXRsOUdXNWFUMXdUVWVmdlFIbnFSMnY4VTJ2SHhCWk5FcktnVGxYMHNRQjBwMnNoazVuYkxVLUd1Mmc4ZVhrYUN4SFBlZHJ0ME12LXFiS1JBMlRKZ0d0eDROSnRQUVdKbUhocnJnOXJ3aUFQSkZ5NHlpMFF0aUN6NWpjcHdmWEZ3?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-25"
     }
   ],
   "sources": [
@@ -3396,7 +3411,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-23T19:09:14.857Z",
+  "autoAt": "2026-12-24T18:57:13.327Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
