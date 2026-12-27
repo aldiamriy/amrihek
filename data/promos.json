@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2134,21 +2134,6 @@
       "addedAt": "2026-12-13"
     },
     {
-      "id": "auto-13pwvll",
-      "category": "pesawat",
-      "app": "Garuda",
-      "title": "Garuda Indonesia Diskon Tiket hingga Rp1,31 Juta, Ini Syaratnya",
-      "detail": "Sumber: MetroTVNews.com, 16 Des. Buka sumber untuk syarat dan periode lengkap.",
-      "code": null,
-      "discount": "Hingga Rp1,31 Juta",
-      "minSpend": null,
-      "validUntil": null,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQjRKak9KVWltcU95NmdfQWxLdmFXV0FjZXZtRXMwcUp5NHQzT083VmxWY1VNREJmeXMwVVU5ZEppTDdBcWJ5NUk2M1ZiaGoxYW5XRURhaFMzVm9tWUtZRUozZEVILWlGV2lOQmNlM19iMDc5Um9kdndRRmw2ajBfM00tM1J1bk1wQ0lxaWU4T3Y4WlhqSUFwY0JZS2RRSXRGNzFzZVp1SQ?oc=5",
-      "verified": false,
-      "auto": true,
-      "addedAt": "2026-12-17"
-    },
-    {
       "id": "auto-p8qyz9",
       "category": "barang",
       "app": "Indomaret",
@@ -2159,36 +2144,6 @@
       "minSpend": null,
       "validUntil": "2026-12-28",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcE1DRmxOWDgzTVJ5YXo0Q2htMUExUGpLUDlIVUV2enR3MUNLMElDamRueV96ajRzWUZvVlZOQk5VNDZjZlZENUtkNzY0ejFkaHBteU0wVEszWDMwejk5RHQtQTU0d3NOUGFiZUhSbVpVZ1VjLWRWNEhPcGswZUxQN1JCbm5zazZJd0lVRGJwWWxBX3k2XzNIUXJxc1BMMzNPbi1Qc2JPTkluUFZUVm5KaGJyY3dtUQ?oc=5",
-      "verified": false,
-      "auto": true,
-      "addedAt": "2026-12-17"
-    },
-    {
-      "id": "auto-bwn2vw",
-      "category": "makanan",
-      "app": "Subway",
-      "title": "Promo Subway Gratis Hand Fan Coca-Cola V",
-      "detail": "Sumber: katalogpromosi.com, 17 Des. Buka sumber untuk syarat dan periode lengkap.",
-      "code": null,
-      "discount": "Gratis (cek syarat)",
-      "minSpend": null,
-      "validUntil": null,
-      "url": "https://katalogpromosi.com/promo-subway-gratis-hand-fan-coca-cola-v/",
-      "verified": false,
-      "auto": true,
-      "addedAt": "2026-12-17"
-    },
-    {
-      "id": "auto-81u85n",
-      "category": "bus",
-      "app": "Alfamart",
-      "title": "Alfamart Gelar Mudik Gratis 2027! Tersedia Ribuan Tiket Bus Menanti, Cek Rutenya",
-      "detail": "Sumber: kontan.co.id, 17 Des. Buka sumber untuk syarat dan periode lengkap.",
-      "code": null,
-      "discount": "Gratis (cek syarat)",
-      "minSpend": null,
-      "validUntil": null,
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRXlTM2JHaDRlMEMzTEN4WXdocEJvbmpkVWJKUE9wdzNCWkhpSDVtc01wTXd5MlZxbVJyZmdOUXpWVFpIYzhqLUNYNHd5MFlfY0cyNzdyamE1QWNCbW9BX3JvTXA4NElrRlpfdkYyRm5PTk9rTFlKbjFXYmExWGtqOXlsRld4T2ltUkdGdXRKRURTRHluUl9GTDMtRTlWMDBEUHpUcHhrUzFfOWJpcS1TQmtuU0I?oc=5",
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-17"
@@ -2327,6 +2282,21 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-26"
+    },
+    {
+      "id": "auto-1wr3dqv",
+      "category": "pesawat",
+      "app": "Pelita Air",
+      "title": "Pelita Air Bagikan 100 Tiket Gratis MotoGP Mandalika 2026",
+      "detail": "Sumber: MediaKompeten, 28 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Gratis (cek syarat)",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42eXpwZm1XNmRkc2RSRmpTdmYycEJfT01BMFFsNlNJN3AxbS1tVF9meWh4bmpjRlljdmtmLWZGVlIzVUc1UTRhX0dCdFJ5amFVenpWdDhSeE5YUVVZaktZLWlkNkdxNGtFLUtUdjdGTEFrMm54RlJ6MDJkWDQ?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-28"
     }
   ],
   "sources": [
@@ -3336,7 +3306,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-26T17:45:07.835Z",
+  "autoAt": "2026-12-27T19:53:01.277Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
