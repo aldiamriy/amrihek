@@ -2297,6 +2297,21 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-28"
+    },
+    {
+      "id": "auto-fyidte",
+      "category": "makanan",
+      "app": "Bakmi GM",
+      "title": "Cuma Sampai 7 Januari 2027! Begini Cara Dapat Promo Bakmi GM Gratis Menu Favorit",
+      "detail": "Sumber: kontan.co.id, 28 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Gratis (cek syarat)",
+      "minSpend": null,
+      "validUntil": "2027-01-07",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUTNPZTJrUzAyMURYMlFNTTZCakFlZTF2cndEeVdxR2djR3BXLVFYeElaclJ1ZFhoR2ZiOTFfclJRbWxFcUhncmN4cmtha2ROdk85a21oZ1RuUDRrMHkwd0lfdU0zSDRLaURCS2otRW1wbS1CdFdMNWhYSGotN0pudkI3VEJRdTVQR0VBcWVoMUpORW9aekEyUjhweUdwUXdsOU1YVktjRlRDMWlMVjRkeFotcEIxdw?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-28"
     }
   ],
   "sources": [
@@ -3306,7 +3321,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-27T19:53:01.277Z",
+  "autoAt": "2026-12-28T11:53:25.334Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
