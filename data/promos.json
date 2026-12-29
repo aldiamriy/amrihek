@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2297,6 +2297,21 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-28"
+    },
+    {
+      "id": "auto-42zm90",
+      "category": "barang",
+      "app": "Indomaret",
+      "title": "Promo Indomaret Body & Skin Care Fair Diskon hingga 55%, Berlaku sampai 6 Januari",
+      "detail": "Sumber: TradingView, 29 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Hingga 55%",
+      "minSpend": null,
+      "validUntil": "2027-01-06",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44OVgzOFNYZ3ZUenhnakFLc3JkckRMZW1uM0NPa2JwblVwVjNsYU9MOGN4MWNJamRfcFNDb3ZFWXZ0YjgwMVpQTU9FTlZXT2UtV1E2cmY1NkV1Z1JNU05nYjhOTGV3dUE?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-30"
     }
   ],
   "sources": [
@@ -3306,7 +3321,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-28T22:43:33.978Z",
+  "autoAt": "2026-12-29T17:24:53.677Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
