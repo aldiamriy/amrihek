@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2134,36 +2134,6 @@
       "addedAt": "2026-12-13"
     },
     {
-      "id": "auto-1anipn6",
-      "category": "hiburan",
-      "app": "KAI",
-      "title": "Libur Nataru 2026/2027 Makin Seru! KAI Wisata Hadirkan Santa on Train hingga Gratis Tiket Masuk Lawang Sewu",
-      "detail": "Sumber: About Semarang, 20 Des. Buka sumber untuk syarat dan periode lengkap.",
-      "code": null,
-      "discount": "Gratis (cek syarat)",
-      "minSpend": null,
-      "validUntil": null,
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaU9SZTg2d0xZSC1oQlhUSWYwQTdCRENlbXpxNmNGakhOMnh5dGdCRTNZbC1zQmtWa1hyX2lFOHVaR3BUQmJMc3dLRWVveW5NU0N0MEhfN2dMVnZxS0RJcVdnNm9NdXdudnpkcC1wT1l0SVl5SWJSV0FncUlYbGxPV04zNEc5dHR0Y0NhLVYya2RfcG50b3ZEbm5tYWV5M29rQUdNWjRvWEo0WUVuVWM5V3JfeDc2UkhFMU5NV25iLXZ3NDdYb2pZTHNVeUs?oc=5",
-      "verified": false,
-      "auto": true,
-      "addedAt": "2026-12-20"
-    },
-    {
-      "id": "auto-1kzn7ha",
-      "category": "pakaian",
-      "app": "Uniqlo",
-      "title": "CitraRaya Tangerang Tawarkan Rumah Mulai Rp649 Jutaan, Ada Promo Free PPN hingga Hadiah Uniqlo",
-      "detail": "Sumber: Tribunbanten.com, 20 Des. Buka sumber untuk syarat dan periode lengkap.",
-      "code": null,
-      "discount": "Cuma Rp649 Juta",
-      "minSpend": null,
-      "validUntil": null,
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGJJTU1lVTFQQXNrTndDZ3lyeWhUNHRQNTRScHh2eWw5a245allCcWdoeXVXdURCOWJJQzJhWndPSTNOYVY5dkEyam9PcHBjbWY0WDQtem1VWnl4YjQ4UjBaLTRPaFJOSU1Hb1JBcnhkbTJCSnFMS0JTOGNLdmlnSVVQNUVFTy0wYXJGYUoyTmJ6NDdBdW5rd0RuSjU4YjFjNC1Xd2ZSN045Q3YzQXBIaWxDWjRwemg0MXdRRzlqWWFMT0Z2Y1ctOTdTdU5wc2x4dUhudG85b0hVajc3?oc=5",
-      "verified": false,
-      "auto": true,
-      "addedAt": "2026-12-20"
-    },
-    {
       "id": "auto-1qmv821",
       "category": "makanan",
       "app": "Richeese",
@@ -2312,6 +2282,21 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-30"
+    },
+    {
+      "id": "auto-1y9rr08",
+      "category": "barang",
+      "app": "Lazada",
+      "title": "Lazada memulai \"Tet Super Sale\" dengan 25 hari kesempatan berburu penawaran menarik dengan diskon hingga 90%, dan voucher hingga 20% setiap harinya.",
+      "detail": "Sumber: Vietnam.vn, 30 Des. Buka sumber untuk syarat dan periode lengkap.",
+      "code": null,
+      "discount": "Hingga 90%",
+      "minSpend": null,
+      "validUntil": null,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUN6dERMRC1VbnBkYjhvT0QxOTdTUHpDb1d1NlhCUTVmVVpDX3N6M1M3QjViUzlLWnotNTNwcnlkdENiUm9STDdRc2pkNzBkY0U1cHlOckRPR3JibDREbHZQNWNvOWRLYjhDQkhsSTEyZnBXak5rRFduNW1yQjRCNEt2Y1F6a1RSM2F4S013NEdUUEgwczVuSk9yRzJ1N0RVUzBjanlEZkd4RHd4VVdyT1BYU2dnNkNBQ2UxdUVtVWQ?oc=5",
+      "verified": false,
+      "auto": true,
+      "addedAt": "2026-12-31"
     }
   ],
   "sources": [
@@ -3321,7 +3306,7 @@
       }
     ]
   },
-  "autoAt": "2026-12-29T17:24:53.677Z",
+  "autoAt": "2026-12-30T17:09:18.943Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
