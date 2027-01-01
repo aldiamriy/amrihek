@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "promos": [
     {
       "id": "nataru-ppn-dtp-2026",
@@ -2134,21 +2134,6 @@
       "addedAt": "2026-12-13"
     },
     {
-      "id": "auto-uvdy7n",
-      "category": "bus",
-      "app": "DAMRI",
-      "title": "Dishub Mimika dan Damri Siapkan 12 Bus Gratis Nataru",
-      "detail": "Sumber: seputarpapua.com, 22 Des. Buka sumber untuk syarat dan periode lengkap.",
-      "code": null,
-      "discount": "Gratis (cek syarat)",
-      "minSpend": null,
-      "validUntil": null,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekdUZC05V0Z2c0hjNG1HbVVzWml2REpmZ3ZUNlNyWHRFMV9sZ1F4RUt5M1g3eGZybHItd0ZMcmxwNWlzVmF5NFF3OXRRMkwzWFdBajBkY1V6cThLR2ZwcEswNFRPcWxtT2RYdmVPd3pDdmlkaEZDX0ZKREdscEtXR0RKejVkWmFOVUNwZ1RPdTM?oc=5",
-      "verified": false,
-      "auto": true,
-      "addedAt": "2026-12-22"
-    },
-    {
       "id": "auto-wqwj6d",
       "category": "minuman",
       "app": "Starbucks",
@@ -2267,21 +2252,6 @@
       "verified": false,
       "auto": true,
       "addedAt": "2026-12-31"
-    },
-    {
-      "id": "auto-175uerb",
-      "category": "barang",
-      "app": "Shopee",
-      "title": "BOCORAN KODE VOUCHER Shopee SPESIAL 1.1, 1 Januari 2027, Ada Diskon 100 Persen",
-      "detail": "Sumber: Portal Sulut, 31 Des. Buka sumber untuk syarat dan periode lengkap.",
-      "code": null,
-      "discount": "Diskon 100%",
-      "minSpend": null,
-      "validUntil": "2027-01-01",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOalV4cG1OcG45QV80dXg1QzhfZnFVNm5XNmJTRVNGTGZValZZdkFLMmRma19GREcxVFJBaE9GempJODc3cUNOOEVYY0pqSzI4dllVYU14aGdNVXU1R0Z1d0FmV19UQlNGT0FtcEFtcWJhcnMwcFkzdGNoTEtaeFpoc19oTkN1dWYyQ2p5SmxqeHMzOUplYV9jdVV0S3JpQUNUemhsbXc0ZGpUUlZBUWkwNnREckRlZ0Y4ZTA3UVg1U2MzZ3RfNWpYOGlwMGw0eHRXMmc?oc=5",
-      "verified": false,
-      "auto": true,
-      "addedAt": "2027-01-01"
     },
     {
       "id": "auto-1hg4tqu",
@@ -3321,7 +3291,7 @@
       }
     ]
   },
-  "autoAt": "2027-01-01T07:15:58.800Z",
+  "autoAt": "2027-01-01T17:36:23.118Z",
   "tips": {
     "title": "Tips ke Batu saat Nataru, dari libur tahun lalu",
     "note": "Ringkasan laporan polisi dan media selama libur Natal dan tahun baru 2025/26 (13 Des 2025 sampai 5 Jan 2026). Tahun lalu Batu ramai tapi tidak macet total: 674 ribu pengunjung, turun sekitar 39% dari tahun sebelumnya. Tahun ini 25 Des jatuh hari Jumat, jadi Jumat sampai Minggu 25 sampai 27 Des kemungkinan jadi puncak. Itu perkiraan dari pola tahun lalu, bukan data.",
